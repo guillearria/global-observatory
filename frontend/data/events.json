@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T09:11:04Z",
+  "last_updated": "2026-11-30T09:12:00Z",
   "published": [
     {
       "category": "flood",
@@ -494,7 +494,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-30",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-2-november-2026",
           "text": "PAHO's Natural Hazards Monitoring report for 2 November 2026 states, citing media reports from 1 November 2026 as unofficial figures, that \"the Government declared a National State of Emergency due to drought and risks associated with El Niño,\" covering hazards associated with the 2026-2027 El Niño episode.",
@@ -502,7 +502,7 @@
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-30",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-2-november-2026",
           "text": "The same PAHO report gives, as unofficial figures from media reports covering 1 June-29 October 2026: \"114,048 families were affected across 63 municipalities in six departments,\" of which 78,217 were affected and 35,831 severely affected; 1,486 communities and 167,511 hectares of agricultural land were affected, with 60,106 hectares reported lost; and \"75,013 livestock deaths\" are reported.",
@@ -528,18 +528,18 @@
         "status": "ongoing"
       },
       "id": "bolivia-drought-el-nino-2026",
-      "last_updated": "2026-11-28T09:11:00Z",
+      "last_updated": "2026-11-30T09:11:30Z",
       "name": "National Emergency — El Niño Drought, Bolivia",
       "provenance": {
         "history": [
           {
-            "at": "2026-11-28T09:11:00Z",
+            "at": "2026-11-30T09:11:30Z",
             "layer": "verify",
-            "run_id": "2026-11-28T09-11-00Z-2415e5"
+            "run_id": "2026-11-30T09-11-30Z-2f4241"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-11-28T09-11-00Z-2415e5"
+        "last_run_id": "2026-11-30T09-11-30Z-2f4241"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -2115,6 +2115,14 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-12",
+          "retrieved_date": "2026-11-30",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/11/1168883",
+          "text": "UN News (26 November 2026) reports MONUSCO peacekeepers evacuated 10 trapped health workers, including Ebola responders, from Akwe General Referral Hospital in Ituri after they sheltered there for more than three days; the rescue route had to be changed because of terrain, road and bridge problems. Bangladeshi peacekeepers deployed a mobile operating base in Djugu territory on 22 November after heavy fighting on 18 November around Bule locality and the Savo Plain displacement site (hosting roughly 70,000 people), which triggered further population displacement; 24 civilians, mostly women and children, sought refuge with peacekeepers in Bayoo, and peacekeepers helped 380 civilians return from Fataki to the Savo Plain site days earlier.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-2",
           "retrieved_date": "2026-11-13",
           "source_name": "United Nations",
@@ -2155,12 +2163,12 @@
           "verification_status": "verified"
         }
       ],
-      "description": "Armed-group fighting across North Kivu and Ituri provinces, DR Congo, has displaced tens of thousands since mid-September 2026 and is crippling the region's Ebola response. Fighting in Masisi territory, North Kivu, has displaced more than 24,000 people since mid-September, while clashes near Djugu in Ituri forced over 3,000 people to flee the Rhoe displacement camp on 27 September, killing at least four and injuring seven, with houses burned in Blukwa. WHO has condemned a mid-November attack on Cantine-Aloya, North Kivu, that killed 66 civilians including three health workers, and since 21 November heavy fighting near a hospital in Ituri has trapped WHO staff and Ebola responders sheltering in a maternity ward, with WHO verifying more than 87 attacks on healthcare in the DRC since January. A UNICEF-backed survey across five Ituri health zones found nearly six in ten of 1,062 women and girls interviewed reported violence rising since the outbreak began, as WFP warns nearly 29 million people in the DRC face acute food insecurity.",
+      "description": "Armed-group fighting across North Kivu and Ituri provinces, DR Congo, has displaced tens of thousands since mid-September 2026 and has repeatedly disrupted the region's Ebola response. Fighting in Masisi territory, North Kivu, has displaced more than 24,000 people since mid-September, while clashes near Djugu in Ituri forced over 3,000 people to flee the Rhoe displacement camp on 27 September, killing at least four and injuring seven, with houses burned in Blukwa. WHO condemned a mid-November attack on Cantine-Aloya, North Kivu, that killed 66 civilians including three health workers; a separate attack near Ituri's Savo Plain displacement site (~70,000 people) on 18 November trapped 10 health workers, including Ebola responders, in a hospital for three days until MONUSCO peacekeepers evacuated them on 22 November. A UNICEF-backed survey across five Ituri health zones found nearly six in ten of 1,062 women and girls interviewed reported violence rising since the outbreak began, as WFP warns nearly 29 million people in the DRC face acute food insecurity.",
       "event": {
         "impact": {
           "deaths": 70,
           "displaced": 27000,
-          "summary": "More than 24,000 people have been displaced by fighting in Masisi, North Kivu, since mid-September, and over 3,000 fled Ituri's Rhoe camp on 27 September after clashes killed four and injured seven. WHO says an attack on Cantine-Aloya, North Kivu, in mid-November killed 66 civilians including three health workers. Since 21 November, heavy fighting near a hospital in Ituri has trapped WHO staff and Ebola responders in a maternity ward, with evacuation delayed by conflict and heavy rain; WHO has verified more than 87 attacks on healthcare in the DRC since January. A UNICEF-backed survey of 1,062 women and girls across five Ituri health zones found nearly six in ten reporting violence rising since the outbreak began. WFP warns nearly 29 million people in the DRC face acute food insecurity, projected to reach 30.3 million in crisis levels by mid-2027."
+          "summary": "More than 24,000 people have been displaced by fighting in Masisi, North Kivu, since mid-September, and over 3,000 fled Ituri's Rhoe camp on 27 September after clashes killed four and injured seven. WHO says an attack on Cantine-Aloya, North Kivu, in mid-November killed 66 civilians including three health workers. Heavy fighting on 18 November near Ituri's Savo Plain displacement site (~70,000 people) trapped 10 health workers, including Ebola responders, in Akwe General Referral Hospital; MONUSCO peacekeepers evacuated them on 22 November and deployed a mobile operating base in Djugu to strengthen civilian protection. WHO has verified more than 87 attacks on healthcare in the DRC since January. A UNICEF-backed survey of 1,062 women and girls across five Ituri health zones found nearly six in ten reporting violence rising since the outbreak began. WFP warns nearly 29 million people in the DRC face acute food insecurity, projected to reach 30.3 million in crisis levels by mid-2027."
         },
         "live_source_url": "https://news.un.org/en/focus/democratic-republic-congo",
         "location": {
@@ -2174,18 +2182,18 @@
         "status": "ongoing"
       },
       "id": "drc-north-kivu-ituri-displacement-2026",
-      "last_updated": "2026-11-28T09:10:17Z",
+      "last_updated": "2026-11-30T09:12:00Z",
       "name": "Conflict Displacement Surge — North Kivu & Ituri, DR Congo",
       "provenance": {
         "history": [
           {
-            "at": "2026-11-28T09:10:17Z",
+            "at": "2026-11-30T09:12:00Z",
             "layer": "verify",
-            "run_id": "2026-11-28T09-10-17Z-b5cbdf"
+            "run_id": "2026-11-30T09-12-00Z-f63d10"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-11-28T09-10-17Z-b5cbdf"
+        "last_run_id": "2026-11-30T09-12-00Z-f63d10"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -2194,6 +2202,10 @@
         "recency_rank": 739874
       },
       "updates": [
+        {
+          "date": "2026-11-26",
+          "text": "MONUSCO peacekeepers evacuated the 10 health workers (including Ebola responders) who had sheltered more than three days in Ituri's Akwe General Referral Hospital, and deployed a mobile operating base in Djugu on 22 November after 18 November fighting near the Savo Plain displacement site (~70,000 people) displaced more people and sent 24 civilians to shelter with peacekeepers in Bayoo."
+        },
         {
           "date": "2026-11-24",
           "text": "Heavy fighting near a hospital in Ituri since 21 November has trapped WHO staff and Ebola responders sheltering in a maternity ward, with evacuation delayed by conflict and heavy rain; WHO has verified 87+ attacks on healthcare in the DRC since January. A UNICEF-backed survey of 1,062 women and girls in Ituri found nearly six in ten reporting violence rising since the outbreak began (UN News)."
@@ -2217,7 +2229,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 9 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -3416,7 +3428,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-30",
           "source_name": "Fijian Government",
           "source_url": "https://www.fiji.gov.fj/fiji-declares-national-state-of-disaster-as-el-nino-drought-reaches-crisis-level/",
           "text": "The Fijian Government's press release (18 November 2026) states Cabinet declared \"a National State of Disaster for the whole of Fiji\" under Section 91 of the National Disaster Risk Management Act 2024, on the advice of the National Disaster Risk Management Council, after updated assessments found the El Niño drought had reached crisis thresholds; the declaration remains in force for a period not exceeding 30 days, subject to the Act.",
@@ -3424,10 +3436,18 @@
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-30",
           "source_name": "Fijian Government",
           "source_url": "https://www.fiji.gov.fj/fiji-declares-national-state-of-disaster-as-el-nino-drought-reaches-crisis-level/",
           "text": "The same Fijian Government press release reports the government reallocated FJ$20 million in existing ministerial funds toward emergency water supply, affected communities, and support for farmers and livestock owners; measures include more than two million litres of emergency water already delivered to maritime communities in the preceding month, intensified water carting and public-health/sanitation protection under the National El Niño Preparedness and Response Plan, six farmer-support initiatives from the Ministry of Agriculture, Waterways and Sugar Industry, and higher monthly eTransport top-ups for eligible older persons and persons with disabilities. No death, injury or displacement figure is reported.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-11-30",
+          "source_name": "Fijian Government",
+          "source_url": "https://www.fiji.gov.fj/%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a5%f0%9d%97%9a%f0%9d%97%98%f0%9d%97%a1%f0%9d%97%96%f0%9d%97%ac-%f0%9d%97%96%f0%9d%97%a2%f0%9d%97%a0%f0%9d%97%a0%f0%9d%97%9c%f0%9d%97%a7%f0%9d%97%a7/",
+          "text": "The Fijian Government's 23 November 2026 article reports the Emergency Committee of the National Disaster Risk Management Council, chaired by Permanent Secretary and National Disaster Controller Mitieli Cama, met six days into the National State of Disaster to review the weather/tropical-cyclone outlook, the national water situation from the Water Authority of Fiji, and a national El Niño response briefing (response plan, budget, Incident Action Plan and coordination gaps) from NDRMO Director Napolioni Boseiwaqa. No new casualty, displacement or funding figures were announced; further outcomes were said to follow in a later update.",
           "verification_status": "verified"
         }
       ],
@@ -3450,18 +3470,18 @@
         "status": "ongoing"
       },
       "id": "fiji-drought-el-nino-2026",
-      "last_updated": "2026-11-28T09:10:56Z",
+      "last_updated": "2026-11-30T09:11:31Z",
       "name": "National State of Disaster — El Niño Drought, Fiji",
       "provenance": {
         "history": [
           {
-            "at": "2026-11-28T09:10:56Z",
+            "at": "2026-11-30T09:11:31Z",
             "layer": "verify",
-            "run_id": "2026-11-28T09-10-56Z-c91847"
+            "run_id": "2026-11-30T09-11-31Z-d43887"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-11-28T09-10-56Z-c91847"
+        "last_run_id": "2026-11-30T09-11-31Z-d43887"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -3469,9 +3489,15 @@
         "impact_rank": 1,
         "recency_rank": 739938
       },
+      "updates": [
+        {
+          "date": "2026-11-23",
+          "text": "Six days into the National State of Disaster, the Emergency Committee of the National Disaster Risk Management Council met to review the water situation, the El Niño response plan and budget, and coordination gaps across agencies; no new casualty, displacement or funding figures were announced, with further outcomes to follow in a later government update."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -5369,7 +5395,7 @@
         },
         {
           "id": "claim-19",
-          "retrieved_date": "2026-11-28",
+          "retrieved_date": "2026-11-30",
           "source_name": "UNHCR",
           "source_url": "https://data.unhcr.org/en/situations/middle_eastern",
           "text": "UNHCR's Operational Data Portal for the Middle East situation now records, for movements since 28 February 2026: 636,400 Iranian nationals who have crossed into neighbouring countries (31 October 2026, up from 633,500), with 534,800 having crossed back into Iran (unchanged, 28 September 2026); 379,500 Lebanese refugees now in Syria (31 October 2026, up from 325,400) and 304,520 new IDPs within Lebanon (31 October 2026, down from 329,686) -- a combined 1,320,420 people displaced or newly refugees across Iran and Lebanon -- plus 1,107,600 Afghan returnee movements and 1,233,300 Syrian returnee movements (both 31 October 2026), a combined 2,340,900, up from about 2.1 million.",
@@ -5467,18 +5493,18 @@
         "status": "ongoing"
       },
       "id": "iran-israel-us-war-2026",
-      "last_updated": "2026-11-28T09:09:18Z",
+      "last_updated": "2026-11-30T09:11:57Z",
       "name": "Iran-Israel-US War",
       "provenance": {
         "history": [
           {
-            "at": "2026-11-28T09:09:18Z",
+            "at": "2026-11-30T09:11:57Z",
             "layer": "verify",
-            "run_id": "2026-11-28T09-09-18Z-845c44"
+            "run_id": "2026-11-30T09-11-57Z-be4cff"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-11-28T09-09-18Z-845c44"
+        "last_run_id": "2026-11-30T09-11-57Z-be4cff"
       },
       "schema_version": "1.0",
       "sort_keys": {
