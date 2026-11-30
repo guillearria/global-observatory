@@ -44,3 +44,14 @@ def test_daily_refresh_plans_before_next_run_without_restamping_sources():
     assert "Account for every queued record" in command
     assert "Only a successful source read" in command
     assert "preserve its retrieval date" in command
+
+
+def test_pages_retries_a_failed_deploy_once():
+    workflow = (ROOT / ".github/workflows/pages.yml").read_text()
+    first = workflow.index("- id: deployment\n        uses: actions/deploy-pages@v4\n"
+                           "        continue-on-error: true")
+    retry = workflow.index("- id: deployment_retry", first)
+    assert "if: steps.deployment.outcome == 'failure'" in workflow[first:retry]
+    assert "uses: actions/deploy-pages@v4" in workflow[retry:]
+    assert "continue-on-error" not in workflow[retry:]
+    assert "steps.deployment_retry.outputs.page_url" in workflow
