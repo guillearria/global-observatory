@@ -45,6 +45,7 @@ def test_advisory_does_not_hide_stale_records(report_only, expected, capsys, mon
     assert errors[0] in output
     assert "checks passed" not in output
     assert ("::warning::" in output) == report_only
+    assert ("::error::" in output) == (not report_only)
     assert "Freshness: incomplete" in summary.read_text()
     if report_only:
         assert "does not block valid data publication" in summary.read_text()
@@ -112,7 +113,10 @@ def test_live_checks_both_collections_and_detects_mismatch(monkeypatch, tmp_path
     monkeypatch.setattr(module, "urlopen", fetch)
     errors = module.collect_errors(live=True)
     assert len(calls) == 2
+    assert all("?t=" in url for url, _ in calls)
     assert errors == [f"{kind}: deployed aggregate differs from checked commit; inspect Pages"
+                      f" (deployed last_updated {data['last_updated']},"
+                      f" commit {data['last_updated']})"
                       for kind in module.LIMITS]
 
 

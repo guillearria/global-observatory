@@ -87,6 +87,9 @@ jobs:
       - name: Redeploy Pages and re-run validate (token pushes don't retrigger push workflows)
         if: steps.scope.outputs.skip != 'true'
         run: |
+          # Dispatch only once GitHub reports main at the commit just pushed; dispatching sooner
+          # can deploy the previous main (the 2026-11-26 deploy shipped 2026-11-24 data).
+          for i in $(seq 30); do [ "$(gh api "repos/$GH_REPO/commits/main" --jq .sha)" = "$(git rev-parse HEAD)" ] && break; sleep 2; done
           gh workflow run pages.yml --ref main
           gh workflow run validate.yml --ref main
         env:

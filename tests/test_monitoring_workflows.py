@@ -32,6 +32,9 @@ def test_publisher_checks_actual_merged_tree_without_blocking_valid_updates():
     command = workflow[preflight:].splitlines()[0]
     assert '|| echo "::warning::Freshness preflight could not complete' in command
     assert "gh workflow run pages.yml --ref main" in workflow
+    # The deploy must not start before main shows the pushed commit, or it ships older data.
+    wait = workflow.index('gh api "repos/$GH_REPO/commits/main" --jq .sha', push)
+    assert push < wait < workflow.index("gh workflow run pages.yml --ref main")
     assert "gh workflow run validate.yml --ref main" in workflow
 
 

@@ -38,12 +38,16 @@ def collect_errors(live=False):
         errors.extend(check_data(kind, data, now))
         if live:
             try:
-                request = Request(f"{SITE}data/{kind}.json", headers={"Cache-Control": "no-cache"})
+                # Cache-bust like frontend/app.js does, so a stale CDN copy cannot pass for the deploy.
+                url = f"{SITE}data/{kind}.json?t={int(now.timestamp())}"
+                request = Request(url, headers={"Cache-Control": "no-cache"})
                 with urlopen(request, timeout=30) as response:
                     deployed = json.load(response)
                 errors.extend(check_data(kind, deployed, now))
                 if deployed != data:
-                    errors.append(f"{kind}: deployed aggregate differs from checked commit; inspect Pages")
+                    errors.append(f"{kind}: deployed aggregate differs from checked commit; inspect Pages"
+                                  f" (deployed last_updated {deployed.get('last_updated')},"
+                                  f" commit {data.get('last_updated')})")
             except (OSError, ValueError) as error:
                 errors.append(f"{kind}: cannot verify deployed data: {error}")
     return errors
@@ -89,6 +93,10 @@ def report_review_queue(hours):
 def report(errors, report_only=False):
     message = "\n".join(errors) if errors else "Collection and ongoing-event refresh checks passed"
     print(message)
+    if errors and not report_only:
+        # Annotations reach the run page and the failure email; plain stdout does not.
+        for error in errors:
+            print(f"::error::{error}")
     if errors and report_only:
         print("::warning::Refresh incomplete: valid updates may publish, but stale records remain. "
               "See the freshness summary and the independent staleness check.")
