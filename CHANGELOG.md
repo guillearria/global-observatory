@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-11-30 — World Pulse daily refresh (2026-11-30): source re-verification, 9 ongoing events (`e5eb1ae`)
+
+- **Updated:** china-earthquake-nagqu-2026, colombia-earthquake-choco-2026, ebola-bundibugyo-drc-2026, indonesia-volcano-krakatau-2026, japan-volcano-tokachidake-2026, mindanao-earthquake-philippines-2026, philippines-kanlaon-volcano-eruption-2026, sudan-cholera-outbreak-2026, usa-new-york-measles-outbreak-2026
+
 ## 2026-11-28 — World Pulse daily refresh (2026-11-28): 20 source reviews, 2 new drought events (`4e0941f`)
 
 - **Added:** bolivia-drought-el-nino-2026, fiji-drought-el-nino-2026
