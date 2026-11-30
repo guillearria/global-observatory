@@ -1,0 +1,97 @@
+{
+  "assessment": {
+    "probability": {
+      "estimate": "low",
+      "numeric_annual": null,
+      "window": "next-100-years"
+    },
+    "severity": "continental",
+    "summary": "A low-probability event on any given year but a persistent one over a century, and distinct from a caldera-forming supereruption: the damage mechanism that matters globally is not ash fall but stratospheric sulfur, which can depress temperatures and harvests across the northern hemisphere for several years. One VEI 7 has occurred in the last five centuries, and no VEI 8 appears anywhere in the 10,000-year record the USGS has rated. Monitoring coverage is uneven across the world's potentially active volcanoes, so warning time for an eruption at an unmonitored volcano could be short.",
+    "timeframe": "No forecastable date. The most recent VEI 7 eruption was Tambora in 1815; the four VEI 6 eruptions since A.D. 1500 include Krakatau in 1883."
+  },
+  "category": "geological",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+      "text": "The USGS states that the VEI scale ranges from 0 to 8, that eruptions designated a VEI of 5 or higher are considered 'very large' explosive events, and that these occur worldwide only on an average of about once every 2 decades.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+      "text": "The USGS states that since A.D. 1500, only 21 eruptions with VEI 5 or greater have occurred: one VEI 7 (the 1815 Tambora eruption), four of VEI 6 (including Krakatau in 1883), and sixteen of VEI 5.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+      "text": "The USGS states that the VEI has been determined for more than 5,000 eruptions in the last 10,000 years and that none of these eruptions rates the maximum VEI of 8.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+      "text": "The USGS states that the 1815 Tambora eruption ranks as the largest known explosive eruption in historic times, ejecting about 30 to 80 times more ash than the May 1980 eruption of Mount St. Helens.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-5",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-infamous-mount-tambora-rumbling-again",
+      "text": "The USGS Hawaiian Volcano Observatory reports that the 1815 Tambora eruption was rated 7 on the Volcanic Explosivity Scale of 0-8, that more than 70,000 people died in the surrounding areas — the greatest death toll known for a volcanic eruption — and that the eruption's sulfur led to major temperature drops the following year, with 1816 standing as having one of the coldest summers of the past six centuries.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-6",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://www.usgs.gov/faqs/how-many-active-volcanoes-are-there-earth",
+      "text": "The USGS states that there are about 1,350 potentially active volcanoes worldwide, excluding the continuous belts of volcanoes on the ocean floor, and that about 500 of those 1,350 volcanoes have erupted in historical time.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-11-30",
+      "source_name": "USGS",
+      "source_url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-kilaueas-colleagues-what-other-volcanoes-are-currently",
+      "text": "The USGS Hawaiian Volcano Observatory reports that typically, in a given year, 40-50 volcanoes erupt, or less than 10% of the world's active volcanoes.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "An explosive eruption at the top of the Volcanic Explosivity Index, large enough to inject sulfur into the stratosphere and cool the planet for years. The 1815 eruption of Tambora in Indonesia is the benchmark: USGS rates it VEI 7, the largest known explosive eruption in historic times, with more than 70,000 deaths and a sulfur injection that made 1816 — the 'Year without a Summer' — one of the coldest summers of the past six centuries. Events of that size are rare but not remote: since A.D. 1500 the USGS counts just 21 eruptions of VEI 5 or greater, of which Tambora alone reached VEI 7. The hazard is also diffuse rather than tied to one volcano: the USGS counts about 1,350 potentially active volcanoes worldwide, some 500 of which have erupted in historical time, with 40 to 50 erupting in a typical year.",
+  "id": "large-explosive-volcanic-eruption",
+  "last_updated": "2026-11-30T10:17:53Z",
+  "name": "Large Explosive Volcanic Eruption",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-11-30T10:17:53Z",
+        "layer": "verify",
+        "run_id": "2026-11-30T10-17-53Z-3d888e"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-11-30T10-17-53Z-3d888e"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 22.0,
+    "probability_rank": 2,
+    "severity_rank": 2
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-23T10:17:40Z",
+  "last_updated": "2026-11-30T10:17:53Z",
   "published": [
     {
       "assessment": {
@@ -1331,6 +1331,103 @@
     {
       "assessment": {
         "probability": {
+          "estimate": "low",
+          "numeric_annual": null,
+          "window": "next-100-years"
+        },
+        "severity": "continental",
+        "summary": "A low-probability event on any given year but a persistent one over a century, and distinct from a caldera-forming supereruption: the damage mechanism that matters globally is not ash fall but stratospheric sulfur, which can depress temperatures and harvests across the northern hemisphere for several years. One VEI 7 has occurred in the last five centuries, and no VEI 8 appears anywhere in the 10,000-year record the USGS has rated. Monitoring coverage is uneven across the world's potentially active volcanoes, so warning time for an eruption at an unmonitored volcano could be short.",
+        "timeframe": "No forecastable date. The most recent VEI 7 eruption was Tambora in 1815; the four VEI 6 eruptions since A.D. 1500 include Krakatau in 1883."
+      },
+      "category": "geological",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+          "text": "The USGS states that the VEI scale ranges from 0 to 8, that eruptions designated a VEI of 5 or higher are considered 'very large' explosive events, and that these occur worldwide only on an average of about once every 2 decades.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+          "text": "The USGS states that since A.D. 1500, only 21 eruptions with VEI 5 or greater have occurred: one VEI 7 (the 1815 Tambora eruption), four of VEI 6 (including Krakatau in 1883), and sixteen of VEI 5.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+          "text": "The USGS states that the VEI has been determined for more than 5,000 eruptions in the last 10,000 years and that none of these eruptions rates the maximum VEI of 8.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-4",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://pubs.usgs.gov/gip/msh/comparisons.html",
+          "text": "The USGS states that the 1815 Tambora eruption ranks as the largest known explosive eruption in historic times, ejecting about 30 to 80 times more ash than the May 1980 eruption of Mount St. Helens.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-5",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-infamous-mount-tambora-rumbling-again",
+          "text": "The USGS Hawaiian Volcano Observatory reports that the 1815 Tambora eruption was rated 7 on the Volcanic Explosivity Scale of 0-8, that more than 70,000 people died in the surrounding areas — the greatest death toll known for a volcanic eruption — and that the eruption's sulfur led to major temperature drops the following year, with 1816 standing as having one of the coldest summers of the past six centuries.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-6",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://www.usgs.gov/faqs/how-many-active-volcanoes-are-there-earth",
+          "text": "The USGS states that there are about 1,350 potentially active volcanoes worldwide, excluding the continuous belts of volcanoes on the ocean floor, and that about 500 of those 1,350 volcanoes have erupted in historical time.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-7",
+          "retrieved_date": "2026-11-30",
+          "source_name": "USGS",
+          "source_url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-kilaueas-colleagues-what-other-volcanoes-are-currently",
+          "text": "The USGS Hawaiian Volcano Observatory reports that typically, in a given year, 40-50 volcanoes erupt, or less than 10% of the world's active volcanoes.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "An explosive eruption at the top of the Volcanic Explosivity Index, large enough to inject sulfur into the stratosphere and cool the planet for years. The 1815 eruption of Tambora in Indonesia is the benchmark: USGS rates it VEI 7, the largest known explosive eruption in historic times, with more than 70,000 deaths and a sulfur injection that made 1816 — the 'Year without a Summer' — one of the coldest summers of the past six centuries. Events of that size are rare but not remote: since A.D. 1500 the USGS counts just 21 eruptions of VEI 5 or greater, of which Tambora alone reached VEI 7. The hazard is also diffuse rather than tied to one volcano: the USGS counts about 1,350 potentially active volcanoes worldwide, some 500 of which have erupted in historical time, with 40 to 50 erupting in a typical year.",
+      "id": "large-explosive-volcanic-eruption",
+      "last_updated": "2026-11-30T10:17:53Z",
+      "name": "Large Explosive Volcanic Eruption",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-11-30T10:17:53Z",
+            "layer": "verify",
+            "run_id": "2026-11-30T10-17-53Z-3d888e"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-11-30T10-17-53Z-3d888e"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 22.0,
+        "probability_rank": 2,
+        "severity_rank": 2
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "assessment": {
+        "probability": {
           "estimate": "high",
           "numeric_annual": null,
           "window": "ongoing"
@@ -1700,14 +1797,14 @@
           "window": "next-100-years"
         },
         "severity": "continental",
-        "summary": "A rare, high-consequence impact; no known large object currently threatens Earth, though the catalogue of hazardous-size objects is incomplete — fewer than half of the estimated 140-meter-and-larger population has been found.",
+        "summary": "A rare, high-consequence impact; no known large object currently threatens Earth, though the catalogue of hazardous-size objects is incomplete — fewer than half of the estimated 140-meter-and-larger population has been found, and the survey telescope intended to close that gap does not launch before late 2027.",
         "timeframe": "No known object of concern is on an impact trajectory this century."
       },
       "category": "cosmic",
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-09-07",
+          "retrieved_date": "2026-11-30",
           "source_name": "NASA",
           "source_url": "https://www.nasa.gov/solar-system/near-earth-object-observations-program/",
           "text": "NASA reports that no known asteroid larger than 140 meters has a significant chance of hitting Earth for the next 100 years.",
@@ -1715,7 +1812,7 @@
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-09-07",
+          "retrieved_date": "2026-11-30",
           "source_name": "NASA",
           "source_url": "https://www.nasa.gov/solar-system/near-earth-object-observations-program/",
           "text": "NASA reports that fewer than half of the estimated 25,000 near-Earth objects 140 meters and larger have been found to date.",
@@ -1723,7 +1820,7 @@
         },
         {
           "id": "claim-3",
-          "retrieved_date": "2026-09-07",
+          "retrieved_date": "2026-11-30",
           "source_name": "NASA CNEOS",
           "source_url": "https://cneos.jpl.nasa.gov/faq/new.html",
           "text": "With over 90% of the near-Earth objects larger than one kilometer already discovered, NASA's NEO Observations Program is now focusing on finding 90% of the NEO population larger than 140 meters.",
@@ -1731,7 +1828,7 @@
         },
         {
           "id": "claim-4",
-          "retrieved_date": "2026-09-07",
+          "retrieved_date": "2026-11-30",
           "source_name": "NASA",
           "source_url": "https://science.nasa.gov/blogs/planetary-defense/2025/02/19/dark-skies-bring-new-observations-of-asteroid-2024-yr4-lower-impact-probability/",
           "text": "NASA raised the 2032 Earth-impact probability of asteroid 2024 YR4 to 3.1% on 18 February 2025, stating that this was 'the highest impact probability NASA has ever recorded for an object of this size or larger'; new data collected overnight reduced the impact probability to 1.5% the following day.",
@@ -1739,7 +1836,7 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-09-07",
+          "retrieved_date": "2026-11-30",
           "source_name": "NASA",
           "source_url": "https://science.nasa.gov/solar-system/asteroids/2024-yr4/",
           "text": "NASA states that asteroid 2024 YR4 poses no significant impact risk to Earth in 2032 and beyond, and that observations by the James Webb Space Telescope on 18 and 26 February ruled out any chance of the asteroid impacting the Moon on 22 December 2032, when it will instead fly by the Moon at a distance of 13,200 miles.",
@@ -1747,27 +1844,43 @@
         },
         {
           "id": "claim-6",
-          "retrieved_date": "2026-09-07",
+          "retrieved_date": "2026-11-30",
           "source_name": "NASA",
           "source_url": "https://science.nasa.gov/science-research/planetary-science/planetary-defense/near-earth-asteroids/",
           "text": "NASA's near-Earth asteroid tally as of 3 December 2025 records 39,123 discovered near-Earth asteroids of all sizes, of which 873 are larger than 1 kilometer with an estimated 50 left to be found, and 11,343 are larger than 140 meters with an estimated 14,000 remaining to be found.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-7",
+          "retrieved_date": "2026-11-30",
+          "source_name": "NASA",
+          "source_url": "https://science.nasa.gov/mission/neo-surveyor/",
+          "text": "NASA's NEO Surveyor mission page, updated 3 November 2026, gives the launch date for the infrared survey telescope as no earlier than September 2027.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-8",
+          "retrieved_date": "2026-11-30",
+          "source_name": "NASA JPL",
+          "source_url": "https://www.jpl.nasa.gov/missions/near-earth-object-surveyor/",
+          "text": "NASA JPL states that NEO Surveyor is a 50 centimeter diameter telescope operating in two heat-sensing infrared wavelengths, and that after launch it will carry out a five-year baseline survey to find at least two-thirds of the near-Earth objects larger than 140 meters.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A sufficiently large near-Earth object striking Earth would cause regional to continental devastation. NASA's Planetary Defense effort catalogues and tracks the larger near-Earth object population to assess impact hazards decades in advance, and reports that no known asteroid larger than 140 meters has a significant chance of hitting Earth for the next 100 years. The catalogue is still incomplete: as of December 2025 NASA counted 39,123 discovered near-Earth asteroids, including 873 larger than 1 kilometer with about 50 left to find, but only 11,343 larger than 140 meters with an estimated 14,000 still undiscovered. The system was tested in 2024-2026 by asteroid 2024 YR4, whose Earth-impact probability peaked at 3.1% in February 2025 — the highest NASA has ever recorded for an object of that size or larger — before follow-up observations, including from the James Webb Space Telescope, ruled out any impact of Earth or the Moon.",
+      "description": "A sufficiently large near-Earth object striking Earth would cause regional to continental devastation. NASA's Planetary Defense effort catalogues and tracks the larger near-Earth object population to assess impact hazards decades in advance, and reports that no known asteroid larger than 140 meters has a significant chance of hitting Earth for the next 100 years. The catalogue is still incomplete: as of December 2025 NASA counted 39,123 discovered near-Earth asteroids, including 873 larger than 1 kilometer with about 50 left to find, but only 11,343 larger than 140 meters with an estimated 14,000 still undiscovered. Closing that gap is the job of NEO Surveyor, a 50-centimetre infrared survey telescope now scheduled to launch no earlier than September 2027 and designed to find at least two-thirds of the objects above 140 meters in a five-year survey. The system was tested in 2024-2026 by asteroid 2024 YR4, whose Earth-impact probability peaked at 3.1% in February 2025 — the highest NASA has ever recorded for an object of that size or larger — before follow-up observations, including from the James Webb Space Telescope, ruled out any impact of Earth or the Moon.",
       "id": "near-earth-asteroid-impact",
-      "last_updated": "2026-09-07T10:09:18Z",
+      "last_updated": "2026-11-30T10:17:53Z",
       "name": "Near-Earth Asteroid Impact",
       "provenance": {
         "history": [
           {
-            "at": "2026-09-07T10:09:18Z",
+            "at": "2026-11-30T10:17:53Z",
             "layer": "verify",
-            "run_id": "2026-09-07T10-09-18Z-17d522"
+            "run_id": "2026-11-30T10-17-53Z-1776c0"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-09-07T10-09-18Z-17d522"
+        "last_run_id": "2026-11-30T10-17-53Z-1776c0"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -1777,7 +1890,7 @@
       },
       "verification": {
         "confidence": "high",
-        "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -1964,6 +2077,103 @@
       "verification": {
         "confidence": "high",
         "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "assessment": {
+        "probability": {
+          "estimate": "medium",
+          "numeric_annual": null,
+          "window": "next-100-years"
+        },
+        "severity": "regional",
+        "summary": "A high-consequence industrial accident whose consequences are severe but geographically bounded — long-term contamination and displacement rather than civilizational effects. Two Level 7 releases in roughly 20,500 reactor-years imply a per-reactor rate near one in ten thousand reactor-years, which across a fleet of 413 units makes another Level 7-scale accident somewhere in the world a realistic prospect over a century, even though the two on record involved designs and operating practices since superseded. An ageing fleet is the main factor keeping the risk from falling further.",
+        "timeframe": "No forecastable date. Two Level 7 accidents have occurred since civil nuclear power began, in 1986 and 2011."
+      },
+      "category": "nuclear",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+          "text": "The IAEA's 2026 INES User's Manual states that the International Nuclear and Radiological Event Scale rates the safety significance of events on a scale from Level 0 to Level 7, with Level 7 being the highest.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+          "text": "The IAEA's general criteria for rating events on INES set Level 7 at a 'release into the atmosphere of more than approximately 30 000 TBq in terms of radiologically equivalent release', the scale's open-ended top band.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+          "text": "The IAEA's table of examples of past events rated on INES lists only two at Level 7 — the Chernobyl accident, USSR, 1986 and the Fukushima Daiichi accident, Japan, 2011 — with Kyshtym, USSR, 1957 at Level 6 and Windscale Pile, UK, 1957 and Three Mile Island, USA, 1979 at Level 5.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-4",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2_46web.pdf",
+          "text": "The IAEA reports that as of the end of December 2025, global operational nuclear power capacity was 377.1 GW(e), provided by 413 reactors across 31 Member States, with a further 23 reactors licensed for operation in suspended operation and 72 reactors under construction.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-5",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2_46web.pdf",
+          "text": "The IAEA records total cumulative operating experience of 20,514 years and 11 months for the world's 656 operating and shut-down power reactors up to 31 December 2025.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-6",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2_46web.pdf",
+          "text": "The IAEA reports that about 66.5% of global operational reactor capacity (263.9 GW(e), 293 reactors) has been in operation for over 30 years and 190 reactors for over 40 years, stating that 'the ageing fleet underscores the need for new or uprated nuclear capacity to offset planned retirements'.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-7",
+          "retrieved_date": "2026-11-30",
+          "source_name": "IAEA",
+          "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+          "text": "The IAEA states that the 2026 INES User's Manual reflects lessons learned from past events, in particular from the accident at the Fukushima Daiichi nuclear power plant in 2011, during which provisional ratings for the affected units were updated several times within one month, from Level 3 to Level 7, as more information became available.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "A severe accident at a civil nuclear power reactor that melts the core and releases radioactive material into the environment, forcing evacuation and leaving long-term contamination. Two such accidents have reached Level 7, the top of the IAEA's International Nuclear and Radiological Event Scale: Chernobyl in 1986 and Fukushima Daiichi in 2011. The exposure base is large and ageing: 413 reactors were in operation across 31 IAEA Member States at the end of 2025, about 66.5% of global operational capacity has been running for more than 30 years, and 190 reactors for more than 40. Against that, the accumulated record is 20,514 reactor-years of operating experience, so events of Level 7 severity are rare in frequency terms while remaining among the highest-consequence industrial accidents on record — and the IAEA's Level 7 threshold, an atmospheric release above roughly 30,000 TBq, is open-ended at the top, so a worse accident would still be rated 7.",
+      "id": "nuclear-reactor-accident",
+      "last_updated": "2026-11-30T10:17:53Z",
+      "name": "Nuclear Reactor Accident",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-11-30T10:17:53Z",
+            "layer": "verify",
+            "run_id": "2026-11-30T10-17-53Z-f10895"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-11-30T10-17-53Z-f10895"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 13.0,
+        "probability_rank": 3,
+        "severity_rank": 1
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },

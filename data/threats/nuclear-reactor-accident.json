@@ -1,0 +1,97 @@
+{
+  "assessment": {
+    "probability": {
+      "estimate": "medium",
+      "numeric_annual": null,
+      "window": "next-100-years"
+    },
+    "severity": "regional",
+    "summary": "A high-consequence industrial accident whose consequences are severe but geographically bounded — long-term contamination and displacement rather than civilizational effects. Two Level 7 releases in roughly 20,500 reactor-years imply a per-reactor rate near one in ten thousand reactor-years, which across a fleet of 413 units makes another Level 7-scale accident somewhere in the world a realistic prospect over a century, even though the two on record involved designs and operating practices since superseded. An ageing fleet is the main factor keeping the risk from falling further.",
+    "timeframe": "No forecastable date. Two Level 7 accidents have occurred since civil nuclear power began, in 1986 and 2011."
+  },
+  "category": "nuclear",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+      "text": "The IAEA's 2026 INES User's Manual states that the International Nuclear and Radiological Event Scale rates the safety significance of events on a scale from Level 0 to Level 7, with Level 7 being the highest.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+      "text": "The IAEA's general criteria for rating events on INES set Level 7 at a 'release into the atmosphere of more than approximately 30 000 TBq in terms of radiologically equivalent release', the scale's open-ended top band.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+      "text": "The IAEA's table of examples of past events rated on INES lists only two at Level 7 — the Chernobyl accident, USSR, 1986 and the Fukushima Daiichi accident, Japan, 2011 — with Kyshtym, USSR, 1957 at Level 6 and Windscale Pile, UK, 1957 and Three Mile Island, USA, 1979 at Level 5.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2_46web.pdf",
+      "text": "The IAEA reports that as of the end of December 2025, global operational nuclear power capacity was 377.1 GW(e), provided by 413 reactors across 31 Member States, with a further 23 reactors licensed for operation in suspended operation and 72 reactors under construction.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-5",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2_46web.pdf",
+      "text": "The IAEA records total cumulative operating experience of 20,514 years and 11 months for the world's 656 operating and shut-down power reactors up to 31 December 2025.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-6",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/publications/PDF/RDS-2_46web.pdf",
+      "text": "The IAEA reports that about 66.5% of global operational reactor capacity (263.9 GW(e), 293 reactors) has been in operation for over 30 years and 190 reactors for over 40 years, stating that 'the ageing fleet underscores the need for new or uprated nuclear capacity to offset planned retirements'.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-11-30",
+      "source_name": "IAEA",
+      "source_url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PubID-15803-26-15123E_INES2026_web_2.pdf",
+      "text": "The IAEA states that the 2026 INES User's Manual reflects lessons learned from past events, in particular from the accident at the Fukushima Daiichi nuclear power plant in 2011, during which provisional ratings for the affected units were updated several times within one month, from Level 3 to Level 7, as more information became available.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "A severe accident at a civil nuclear power reactor that melts the core and releases radioactive material into the environment, forcing evacuation and leaving long-term contamination. Two such accidents have reached Level 7, the top of the IAEA's International Nuclear and Radiological Event Scale: Chernobyl in 1986 and Fukushima Daiichi in 2011. The exposure base is large and ageing: 413 reactors were in operation across 31 IAEA Member States at the end of 2025, about 66.5% of global operational capacity has been running for more than 30 years, and 190 reactors for more than 40. Against that, the accumulated record is 20,514 reactor-years of operating experience, so events of Level 7 severity are rare in frequency terms while remaining among the highest-consequence industrial accidents on record — and the IAEA's Level 7 threshold, an atmospheric release above roughly 30,000 TBq, is open-ended at the top, so a worse accident would still be rated 7.",
+  "id": "nuclear-reactor-accident",
+  "last_updated": "2026-11-30T10:17:53Z",
+  "name": "Nuclear Reactor Accident",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-11-30T10:17:53Z",
+        "layer": "verify",
+        "run_id": "2026-11-30T10-17-53Z-f10895"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-11-30T10-17-53Z-f10895"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 13.0,
+    "probability_rank": 3,
+    "severity_rank": 1
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

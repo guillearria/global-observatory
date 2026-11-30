@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-11-30 — World Pulse daily refresh (2026-11-30): DRC displacement update, Yemen/West Bank re-verification (`4c03542`)
+
+- **Updated:** drc-north-kivu-ituri-displacement-2026, west-bank-settler-violence-surge-2026, yemen-conflict-escalation-2026
+
 ## 2026-11-30 — World Pulse daily refresh (2026-11-30): source re-verification, 4 more ongoing events (`94688cf`)
 
 - **Updated:** bolivia-drought-el-nino-2026, fiji-drought-el-nino-2026, iran-israel-us-war-2026, somalia-baidoa-clashes-displacement-2026
