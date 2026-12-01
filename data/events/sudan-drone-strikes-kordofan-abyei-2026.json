@@ -50,6 +50,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-15",
+      "retrieved_date": "2026-12-01",
+      "source_name": "IOM Displacement Tracking Matrix (DTM)",
+      "source_url": "https://dtm.iom.int/sudan",
+      "text": "IOM's DTM Sudan Focused Flash Alert: Kordofan Region (8), published 16 November 2026, estimates 383,252 individuals displaced from the Kordofan region, recorded across 1,571 locations in 103 localities in 16 states, for the reporting period 25 October 2025 to 25 October 2026 -- up from 310,956 in Flash Alert (7), published 24 September 2026 (period to 1 September), and 219,319 in Flash Alert (6), published 30 June 2026 (period to 23 June).",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-26",
       "source_name": "United Nations",
@@ -114,12 +122,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Drone strikes have hit displacement shelters, a gold-mining site, a transport convoy, markets and power infrastructure across West Kordofan, Blue Nile, Abyei, South Darfur, White Nile and Khartoum state, Sudan, since October 2026, killing hundreds of civilians. OHCHR's newest report (17 November) puts Sudan's confirmed civilian toll at at least 2,230 killed nationally from January through October, with drones causing over 80% of casualties in the first half of the year and Kordofan accounting for more than two-thirds of documented deaths. The UN documented at least 306 killed in the first three weeks of October alone, including strikes in Ghubeish/El Nuhud, Abu Shendi and Dibab; the 19 October Abyei strikes, the first of their kind there, killed at least 30. Strikes on power and fuel infrastructure also cripple hospitals and aid logistics, including blackouts from strikes on Ed Damazine's grid and the Ar Rusayris Dam; UNICEF said 15 power stations nationwide were hit in October alone and two in three child casualties this year were caused by drones. Geneva peace talks on 21 October produced no ceasefire. This surge is distinct from the separate siege of El Obeid in North Kordofan.",
+  "description": "Drone strikes have hit displacement shelters, a gold-mining site, a transport convoy, markets and power infrastructure across West Kordofan, Blue Nile, Abyei, South Darfur, White Nile and Khartoum state, Sudan, since October 2026, killing hundreds of civilians. OHCHR's newest report (17 November) puts Sudan's confirmed civilian toll at at least 2,230 killed nationally from January through October, with drones causing over 80% of casualties in the first half of the year and Kordofan accounting for more than two-thirds of documented deaths. IOM's DTM Kordofan Flash Alert (8), published 16 November, puts displacement from the Kordofan region at 383,252 people over the year to 25 October 2026, up from 310,956 in late September. The UN documented at least 306 killed in the first three weeks of October alone; the 19 October Abyei strikes, the first of their kind there, killed at least 30. Strikes on power and fuel infrastructure also cripple hospitals and aid logistics. Geneva peace talks on 21 October produced no ceasefire. This surge is distinct from the separate siege of El Obeid in North Kordofan.",
   "event": {
     "impact": {
       "deaths": 2230,
-      "displaced": null,
-      "summary": "OHCHR's newest report (UN News, 17 November) puts Sudan's confirmed civilian death toll at at least 2,230 nationally between January and the end of October 2026, with drone strikes causing more than 80% of casualties in the first half of the year; Kordofan accounts for more than two-thirds of documented non-combatant deaths, Darfur most of the rest, and at least 41 civilians were killed in White Nile state. This supersedes the prior standing count of 306 killed in the first three weeks of October alone, which remains the most granular incident-level breakdown on file (25 dead in Ghubeish/El Nuhud, 31 in Abu Shendi, 139 in Dibab). UN peacekeeping chief Jean-Pierre Lacroix told the Security Council on 5 November that the 19 October Abyei strikes -- the first of their kind there -- killed at least 30 and injured about 59. UNICEF said on 10 November that up to 15 power stations nationwide were struck in October alone and two in three child casualties this year were caused by armed drones."
+      "displaced": 383252,
+      "summary": "OHCHR's newest report (UN News, 17 November) puts Sudan's confirmed civilian death toll at at least 2,230 nationally between January and the end of October 2026, with drone strikes causing more than 80% of casualties in the first half of the year; Kordofan accounts for more than two-thirds of documented non-combatant deaths, Darfur most of the rest, and at least 41 civilians were killed in White Nile state. This supersedes the prior standing count of 306 killed in the first three weeks of October alone, which remains the most granular incident-level breakdown on file (25 dead in Ghubeish/El Nuhud, 31 in Abu Shendi, 139 in Dibab). UN peacekeeping chief Jean-Pierre Lacroix told the Security Council on 5 November that the 19 October Abyei strikes -- the first of their kind there -- killed at least 30 and injured about 59. UNICEF said on 10 November that up to 15 power stations nationwide were struck in October alone and two in three child casualties this year were caused by armed drones. IOM's DTM Kordofan Flash Alert (8), published 16 November, puts displacement from the Kordofan region at 383,252 people over the year to 25 October 2026, up from 310,956 in late September."
     },
     "live_source_url": "https://reliefweb.int/country/sdn",
     "location": {
@@ -133,18 +141,18 @@
     "status": "ongoing"
   },
   "id": "sudan-drone-strikes-kordofan-abyei-2026",
-  "last_updated": "2026-11-30T09:10:39Z",
+  "last_updated": "2026-12-01T09:14:53Z",
   "name": "Drone-Strike Escalation — West Kordofan, Blue Nile & Abyei, Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-11-30T09:10:39Z",
+        "at": "2026-12-01T09:14:53Z",
         "layer": "verify",
-        "run_id": "2026-11-30T09-10-39Z-570219"
+        "run_id": "2026-12-01T09-14-53Z-512c5d"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-11-30T09-10-39Z-570219"
+    "last_run_id": "2026-12-01T09-14-53Z-512c5d"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -156,6 +164,10 @@
     {
       "date": "2026-11-17",
       "text": "OHCHR's newest Sudan report puts the confirmed national civilian death toll at at least 2,230 from January through October, with drone strikes causing over 80% of casualties in the first half of the year; Kordofan accounts for more than two-thirds of documented deaths, and at least 41 civilians were killed in White Nile state. The true toll is likely higher, OHCHR said."
+    },
+    {
+      "date": "2026-11-16",
+      "text": "IOM's DTM Kordofan Flash Alert (8) put displacement from the Kordofan region at 383,252 people for the year to 25 October 2026, up from 310,956 in Flash Alert (7) (period to 1 September) -- the first cumulative displacement total on file for this record."
     },
     {
       "date": "2026-11-10",
@@ -180,7 +192,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 14 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 15 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

@@ -2,6 +2,11 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-11-30 — Threat refresh (2026-11-30): nuclear reactor accident, large explosive volcanic eruption, asteroid re-verification (`63f06e6`)
+
+- **Added:** large-explosive-volcanic-eruption, nuclear-reactor-accident
+- **Updated:** near-earth-asteroid-impact
+
 ## 2026-11-30 — World Pulse daily refresh (2026-11-30): DRC displacement update, Yemen/West Bank re-verification (`4c03542`)
 
 - **Updated:** drc-north-kivu-ituri-displacement-2026, west-bank-settler-violence-surge-2026, yemen-conflict-escalation-2026
