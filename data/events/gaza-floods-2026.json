@@ -32,14 +32,22 @@
       "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
       "text": "OCHA oPt's Humanitarian Situation Report (26 November 2026, covering 17-23 November): flooding affected 150 tents at Moumania School in Gaza City, prompting repairs to stormwater channels; the Sheikh Radwan Lagoon pumping station is operating at under 40% of design capacity and an estimated 4,000 manholes lack covers, raising further flood risk. Shelter partners reached 10,780 households with shelter and household items that week, including 251 tents, but the Shelter Cluster's minimum winter response ($283 million) remains only 35% funded; about 1.36 million people (65% of Gaza's population) live in tents or makeshift shelters.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-5",
+      "retrieved_date": "2026-12-03",
+      "source_name": "OCHA oPt",
+      "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026",
+      "text": "OCHA oPt's Humanitarian Situation Report (18 November 2026, published 20 November): Gaza's Ministry of Health reported the death of a nine-month-old infant from hypothermia on 13 November 2026, amid continuing cold and wet conditions at displacement sites -- a death distinct from the infant reported to have drowned at a displacement site around 7-8 November.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Heavy rain and flash flooding struck the Gaza Strip beginning 6 November 2026, flooding displacement camps, collapsing shelters and disrupting services already strained by the ongoing war. A sandy hill collapsed onto tents at Al Berka Reservoir near Deir al-Balah, killing five displaced people and injuring one, and an infant reportedly drowned at another displacement site. UN OCHA's Site Management Cluster recorded about 487 alerts by 18 November and holds the overall estimate at roughly 46,000 households (226,000 people) affected, with more than 40,000 shelters damaged -- including over 9,000 destroyed beyond repair -- 960 latrines and at least 12 health facilities and service delivery points affected. Localized flooding continues: OCHA reported 150 tents flooded at a Gaza City school in the week of 17-23 November, with the Shelter Cluster's winter response only 35% funded and about 1.36 million people still living in tents or makeshift shelters.",
+  "description": "Heavy rain and flash flooding struck the Gaza Strip beginning 6 November 2026, flooding displacement camps, collapsing shelters and disrupting services already strained by the ongoing war. Seven deaths have been reported: five people when a sandy hill collapsed onto tents near Deir al-Balah, one infant who reportedly drowned at a displacement site around 7-8 November, and a separate nine-month-old infant who died of hypothermia on 13 November. UN OCHA's Site Management Cluster recorded about 487 alerts by 18 November and holds the overall estimate at roughly 46,000 households (226,000 people) affected, with more than 40,000 shelters damaged -- including over 9,000 destroyed beyond repair -- 960 latrines and at least 12 health facilities and service delivery points affected. Localized flooding continues: OCHA's 26 November report describes a sand dune collapse at a Deir al-Balah displacement site and 150 tents flooded at a Gaza City school, with the Shelter Cluster's winter response only 35% funded and about 1.36 million people still living in tents or makeshift shelters.",
   "event": {
     "impact": {
-      "deaths": 6,
+      "deaths": 7,
       "displaced": null,
-      "summary": "OCHA oPt reports five deaths and one injury after a sandy hill collapsed onto tents at Al Berka Reservoir near Deir al-Balah, plus one infant who reportedly drowned at a displacement site. As of 18 November, the Site Management Cluster's roughly 487 alerts still point to about 46,000 households (226,000 people) affected, with more than 40,000 shelters damaged (over 9,000 destroyed), 960 latrines damaged and at least 12 health facilities and service delivery points affected. IOM reports at least 60,000 of its more than 90,000 supplied tents now need replacement. Localized flooding is still occurring: OCHA's 26 November report cites 150 tents flooded at a Gaza City school, and the Shelter Cluster's $283 million winter response is only 35% funded."
+      "summary": "OCHA oPt reports seven deaths since flooding began in early November: five people when a sandy hill collapsed onto tents near Deir al-Balah, one infant reportedly drowned at a displacement site around 7-8 November, and a separate nine-month-old infant who died of hypothermia on 13 November. As of 18 November, the Site Management Cluster's roughly 487 alerts still point to about 46,000 households (226,000 people) affected, with more than 40,000 shelters damaged (over 9,000 destroyed), 960 latrines damaged and at least 12 health facilities and service delivery points affected. IOM reports at least 60,000 of its more than 90,000 supplied tents now need replacement. Localized flooding is still occurring: OCHA's 26 November report cites a sand dune collapse at a Deir al-Balah displacement site and 150 tents flooded at a Gaza City school, and the Shelter Cluster's $283 million winter response is only 35% funded."
     },
     "live_source_url": "https://www.ochaopt.org/page/updates",
     "location": {
@@ -53,18 +61,18 @@
     "status": "ongoing"
   },
   "id": "gaza-floods-2026",
-  "last_updated": "2026-12-01T09:15:29Z",
+  "last_updated": "2026-12-03T09:10:27Z",
   "name": "Heavy Rain & Flooding — Gaza Strip",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-01T09:15:29Z",
+        "at": "2026-12-03T09:10:27Z",
         "layer": "verify",
-        "run_id": "2026-12-01T09-15-29Z-68113f"
+        "run_id": "2026-12-03T09-10-27Z-8e1574"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-01T09-15-29Z-68113f"
+    "last_run_id": "2026-12-03T09-10-27Z-8e1574"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -83,6 +91,10 @@
     },
     {
       "date": "2026-11-13",
+      "text": "Gaza's Ministry of Health reported a separate, previously uncounted death: a nine-month-old infant who died of hypothermia on 13 November amid continuing cold and wet conditions at displacement sites, raising the event's confirmed death toll to seven."
+    },
+    {
+      "date": "2026-11-13",
       "text": "OCHA's Site Management Cluster raised its estimate to over 46,000 households (about 226,000 people) affected and more than 40,000 shelters damaged, including over 9,000 destroyed beyond repair, up from roughly 26,000 households as of 7 November."
     },
     {
@@ -92,7 +104,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
