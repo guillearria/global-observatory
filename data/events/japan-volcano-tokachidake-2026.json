@@ -10,6 +10,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-10",
+      "retrieved_date": "2026-12-04",
+      "source_name": "Japan Meteorological Agency (JMA)",
+      "source_url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261204160000_108.html",
+      "text": "JMA's Tokachidake Explanatory Information Bulletin No. 39, issued 4 December 2026 at 16:00 JST (Sapporo Regional Meteorological Observatory), continues Alert Level 2 (crater-vicinity restriction); an eruption could still affect the area within approximately 1.5 km of crater 62-2. Seismicity near crater 62-2 has occasionally intensified, and thermal activity (crater 62-2 and the Furikosawa fumarole group) remains elevated. Inflation-related ground deformation near the edifice, ongoing since March, is now reported as showing signs of slowing since around August.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-08",
       "source_name": "Japan Meteorological Agency (JMA)",
@@ -93,18 +101,18 @@
     "status": "ongoing"
   },
   "id": "japan-volcano-tokachidake-2026",
-  "last_updated": "2026-12-03T09:11:40Z",
+  "last_updated": "2026-12-04T09:09:54Z",
   "name": "Volcanic Unrest — Mount Tokachidake, Japan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-03T09:11:40Z",
+        "at": "2026-12-04T09:09:54Z",
         "layer": "verify",
-        "run_id": "2026-12-03T09-11-40Z-5383b9"
+        "run_id": "2026-12-04T09-09-54Z-233c8f"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-03T09-11-40Z-5383b9"
+    "last_run_id": "2026-12-04T09-09-54Z-233c8f"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -113,6 +121,10 @@
     "recency_rank": 739871
   },
   "updates": [
+    {
+      "date": "2026-12-04",
+      "text": "JMA's Bulletin No. 39 (4 December) keeps Tokachidake at Alert Level 2, with the ~1.5km hazard zone around crater 62-2 unchanged. Thermal activity remains elevated, but inflation-related ground deformation -- ongoing since March -- is now reported as slowing since around August."
+    },
     {
       "date": "2026-11-06",
       "text": "The location label is corrected from five warning municipalities to Biei, Kamifurano and Shintoku, matching JMA's 16 October warning and current status page; this is not a new restriction change. JMA's 6 November bulletin maintains Level 2 and the approximately 1.5 km warning around crater 62-2."
@@ -132,7 +144,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 9 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 10 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
