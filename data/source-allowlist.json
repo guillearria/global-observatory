@@ -501,6 +501,12 @@
     },
     {
       "category": "event",
+      "domain": "gov.ca.gov",
+      "justification": "gov.ca.gov is the State of California's own official Office of the Governor domain, publishing the Governor's proclamations declaring a state of emergency for specific counties along with the storm dates, affected jurisdictions and state-resource response; it is the authoritative primary source for California's own emergency declarations, the same institutional tier as the other US state-government emergency-management domains already allowlisted (governor.wa.gov, gov.nv.gov, governor.hawaii.gov, in.gov, governor.wv.gov, nj.gov, governor.ny.gov, flgov.com, governor.alabama.gov, gov.georgia.gov).",
+      "label": "Office of the Governor of California"
+    },
+    {
+      "category": "event",
       "domain": "asmc.asean.org",
       "label": "ASEAN Specialised Meteorological Centre (ASMC)",
       "justification": "ASMC is the designated regional centre for ASEAN weather, climate and transboundary haze monitoring. Its own advisories establish regional haze alert levels and assessed transboundary risk; these are primary institutional evidence, distinct from local fire counts or containment."

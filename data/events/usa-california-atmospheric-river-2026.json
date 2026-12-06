@@ -1,0 +1,64 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-06",
+      "source_name": "Office of the Governor of California",
+      "source_url": "https://www.gov.ca.gov/?p=115774",
+      "text": "Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 \"to support ongoing recovery\" from \"the early December 2026 storm\" that began on 1 December, which brought heavy rain, flash flooding, and mud and debris flows that damaged infrastructure; the release notes seven full and 16 partial state park closures in the two counties during the storm's peak and that eight swift water rescue teams were positioned in advance.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-06",
+      "source_name": "National Weather Service (NWS)",
+      "source_url": "https://forecast.weather.gov/product.php?site=LOX&issuedby=LAX&product=CLI&format=CI&version=6&glossary=0",
+      "text": "NWS Los Angeles/Oxnard's climate summary for Los Angeles International Airport shows month-to-date precipitation of 2.37 inches through 3 December 2026, against a normal of 0.14 inches for the same period (a departure of +2.23 inches), with 5.46 inches recorded since 1 October against a normal of 1.45 inches.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "A powerful atmospheric river storm struck Southern California on 1–2 December 2026, bringing record daily rainfall, flash flooding and mud and debris flows to Los Angeles and Ventura counties. Governor Gavin Newsom proclaimed a state of emergency for both counties on 2 December 2026 to support recovery and infrastructure repair. National Weather Service records show downtown Los Angeles received far more rain in the first days of December than is normal for the whole month. No authoritative death or displacement figure has yet been confirmed for the storm.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": null,
+      "summary": "Governor Newsom's 2 December 2026 proclamation covers Los Angeles and Ventura counties, where the storm brought heavy rain, flash flooding and mud and debris flows that damaged infrastructure, closing seven state parks fully and 16 partially at the storm's peak. NWS data for Los Angeles International Airport shows 2.37 inches of rain fell in the first three days of December against a normal of 0.14 inches for the same period. No authoritative death or displacement figure has yet been confirmed."
+    },
+    "live_source_url": "https://www.weather.gov/lox/",
+    "location": {
+      "country": "United States",
+      "lat": 34.05,
+      "lon": -118.24,
+      "region": "Los Angeles and Ventura Counties, California"
+    },
+    "occurrence_date": "2026-12-01",
+    "scale": "State of Emergency (LA & Ventura Counties); record daily rainfall",
+    "status": "contained"
+  },
+  "id": "usa-california-atmospheric-river-2026",
+  "last_updated": "2026-12-06T09:10:42Z",
+  "name": "Atmospheric River Flooding — Los Angeles & Ventura Counties, California, USA",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-06T09:10:42Z",
+        "layer": "verify",
+        "run_id": "2026-12-06T09-10-42Z-c1eab2"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-06T09-10-42Z-c1eab2"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399511.0,
+    "impact_rank": 1,
+    "recency_rank": 739951
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}
