@@ -50,6 +50,22 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-15",
+      "retrieved_date": "2026-12-06",
+      "source_name": "CDC",
+      "source_url": "https://www.cdc.gov/measles/data-research/index.html",
+      "text": "CDC's measles data page (last updated/reviewed 4 December 2026) states: \"As of December 3, 2026, 6,943 confirmed measles cases were reported in the United States in 2026,\" up from 6,039 as of November 24; the cumulative 'Total Deaths' figure for the same data cut holds at 12, footnoted as subject to change.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-16",
+      "retrieved_date": "2026-12-06",
+      "source_name": "State of New York",
+      "source_url": "https://www.governor.ny.gov/executive-order/no-652-extending-disaster-emergency-state-new-york-due-ongoing-measles-outbreak",
+      "text": "Executive Order No. 65.2 (signed 4 December 2026) extends New York's measles State Disaster Emergency, in effect through January 2, 2027, and further authorizes licensed midwives to administer MMR vaccine to any patient under a non-patient-specific order without physician, physician assistant or nurse practitioner supervision, and to order throat/nasopharyngeal swab or blood specimen testing for suspected or past measles.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-15",
       "source_name": "CDC",
@@ -114,12 +130,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Governor Kathy Hochul declared a statewide disaster emergency on 5 October 2026 over a measles outbreak concentrated in under-immunized rural communities. On 2 November, Hochul announced that a child in Lewis County had died after contracting measles — New York State's first measles-related death in 30 years — and on 4 November she signed Executive Order No. 65.1 extending the disaster emergency through 4 December 2026, citing a continued rise in cases. As of 3 October, New York had recorded 108 confirmed cases in 2026 (7 in New York City, 101 elsewhere), 92 of them since 15 July across 18 rural counties. The New York outbreak is part of a wider US measles resurgence: CDC's dashboard shows 6,039 confirmed cases nationwide as of 24 November 2026, with the cumulative national death toll for that data cut revised up to 12 (from 9), a figure CDC flags as subject to change.",
+  "description": "Governor Kathy Hochul declared a statewide disaster emergency on 5 October 2026 over a measles outbreak concentrated in under-immunized rural communities. On 2 November, Hochul announced that a child in Lewis County had died after contracting measles — New York State's first measles-related death in 30 years — and the disaster emergency has since been extended twice, most recently via Executive Order No. 65.2 (signed 4 December 2026) through 2 January 2027, which also authorizes midwives to administer MMR vaccine and order measles testing without physician supervision. As of 3 October, New York had recorded 108 confirmed cases in 2026 (7 in New York City, 101 elsewhere), 92 of them since 15 July across 18 rural counties. The New York outbreak is part of a wider US measles resurgence: CDC's dashboard shows 6,943 confirmed cases nationwide as of 3 December 2026, with the cumulative national death toll holding at 12, a figure CDC flags as subject to change.",
   "event": {
     "impact": {
       "deaths": 1,
       "displaced": null,
-      "summary": "Governor Hochul announced on 2 November 2026 that a child in Lewis County died after contracting measles, New York State's first measles-related death in 30 years, and on 4 November she signed Executive Order No. 65.1 extending the state's measles disaster emergency through 4 December 2026. As of 3 October 2026, New York had recorded 108 confirmed measles cases in 2026 (7 in New York City, 101 elsewhere), 92 of them since 15 July concentrated in under-immunized rural communities across 18 counties; local health departments have administered over 1,000 MMR doses in response. Nationally, CDC's dashboard shows 6,039 confirmed US measles cases as of 24 November 2026, and the cumulative national death toll for that same data cut has been revised up to 12 (from 9), a figure CDC continues to flag as subject to change."
+      "summary": "Governor Hochul announced on 2 November 2026 that a child in Lewis County died after contracting measles, New York State's first measles-related death in 30 years. The statewide disaster emergency has been extended twice, most recently via Executive Order No. 65.2 (signed 4 December 2026) through 2 January 2027, which also lets midwives administer MMR vaccine and order measles testing without physician supervision. As of 3 October 2026, New York had recorded 108 confirmed measles cases in 2026 (7 in New York City, 101 elsewhere), 92 of them since 15 July concentrated in under-immunized rural communities across 18 counties; local health departments have administered over 1,000 MMR doses in response. Nationally, CDC's dashboard shows 6,943 confirmed US measles cases as of 3 December 2026, up from 6,039 a week earlier, and the cumulative national death toll holds at 12, a figure CDC continues to flag as subject to change."
     },
     "live_source_url": "https://www.cdc.gov/measles/data-research/index.html",
     "location": {
@@ -129,22 +145,22 @@
       "region": "New York State (statewide; concentrated in 18 rural counties)"
     },
     "occurrence_date": "2026-10-05",
-    "scale": "Statewide disaster emergency, extended via EO No. 65.1 through 4 Dec 2026",
+    "scale": "Statewide disaster emergency; EO 65.2 through 2 Jan 2027",
     "status": "ongoing"
   },
   "id": "usa-new-york-measles-outbreak-2026",
-  "last_updated": "2026-12-04T09:09:25Z",
+  "last_updated": "2026-12-06T09:09:40Z",
   "name": "Measles State Disaster Emergency — New York, USA",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-04T09:09:25Z",
+        "at": "2026-12-06T09:09:40Z",
         "layer": "verify",
-        "run_id": "2026-12-04T09-09-25Z-f59521"
+        "run_id": "2026-12-06T09-09-40Z-b6c0df"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-04T09-09-25Z-f59521"
+    "last_run_id": "2026-12-06T09-09-40Z-b6c0df"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -153,6 +169,10 @@
     "recency_rank": 739894
   },
   "updates": [
+    {
+      "date": "2026-12-04",
+      "text": "Hochul signed Executive Order No. 65.2, extending New York's measles disaster emergency through 2 January 2027 and newly authorizing midwives to administer MMR vaccine and order measles testing without physician supervision. CDC's dashboard shows 6,943 confirmed US cases as of 3 December 2026, up from 6,039 a week earlier; the cumulative national death toll holds at 12."
+    },
     {
       "date": "2026-12-03",
       "text": "CDC revised its cumulative national measles death toll for the same 24 November 2026 data cut up to 12, from 9; the national case count (6,039) is unchanged. New York's own case count, the Lewis County death, and the statewide disaster emergency (EO 65.1, through 4 December) are unchanged; no EO 65.2 or further extension has been published."
@@ -192,7 +212,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 14 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 16 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
