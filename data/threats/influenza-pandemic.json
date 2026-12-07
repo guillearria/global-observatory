@@ -6,14 +6,14 @@
       "window": "next-100-years"
     },
     "severity": "continental",
-    "summary": "A recurrent biological threat whose severe-pandemic form could greatly exceed the already-large annual burden of seasonal influenza; the main watch item is H5N1, which kills roughly half of the people it is confirmed to infect but has not acquired sustained human-to-human transmission.",
+    "summary": "A recurrent biological threat whose severe-pandemic form could greatly exceed the already-large annual burden of seasonal influenza. The main watch item is H5N1, which has killed nearly half of the people it is confirmed to infect but has not acquired sustained human-to-human transmission; WHO holds that the zoonotic threat remains elevated while the overall A(H5) pandemic risk is unchanged from previous years, which is what keeps this a standing watch rather than an emergency.",
     "timeframe": "Pandemics recur on the order of every few decades; timing is not predictable."
   },
   "category": "biological",
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-09-14",
+      "retrieved_date": "2026-12-07",
       "source_name": "WHO",
       "source_url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
       "text": "The WHO states seasonal influenza causes 290,000 to 650,000 respiratory deaths annually.",
@@ -21,7 +21,7 @@
     },
     {
       "id": "claim-2",
-      "retrieved_date": "2026-09-14",
+      "retrieved_date": "2026-12-07",
       "source_name": "WHO",
       "source_url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
       "text": "The WHO states there are around a billion cases of seasonal influenza annually worldwide, including 3-5 million cases of severe illness.",
@@ -29,35 +29,51 @@
     },
     {
       "id": "claim-3",
-      "retrieved_date": "2026-09-14",
+      "retrieved_date": "2026-12-07",
       "source_name": "WHO",
-      "source_url": "https://cdn.who.int/media/docs/default-source/influenza/h5n1-human-case-cumulative-table/cumulative-number-of-confirmed-human-cases-for-avian-influenza-a(h5n1)-reported-to-who--2003-20267f2be8b2-0de2-43f6-9d81-7d7c8c2b7670.pdf?sfvrsn=8cdec10c_3",
-      "text": "WHO's cumulative table of confirmed human cases of avian influenza A(H5N1) reported to WHO for 2003-2026 records 1,002 cases and 479 deaths across 25 reporting countries, with data in WHO headquarters as of 7 August 2026.",
+      "source_url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf",
+      "text": "WHO reports that globally, from 1 January 2003 to 7 October 2026, 1,005 cases of human infection with avian influenza A(H5N1) virus were reported from 25 countries, of which 479 were fatal — a case fatality rate of 47.6%.",
       "verification_status": "verified"
     },
     {
       "id": "claim-4",
-      "retrieved_date": "2026-09-14",
+      "retrieved_date": "2026-12-07",
       "source_name": "WHO",
-      "source_url": "https://www.who.int/news/item/20-07-2026-who-member-states-continue-negotiations-on-the-pathogen-access-and-benefit-sharing-annex",
-      "text": "WHO states the World Health Assembly adopted the WHO Pandemic Agreement in May 2025, and that at the close of the seventh meeting of the Intergovernmental Working Group on 17 July 2026 member states were still negotiating the agreement's Pathogen Access and Benefit Sharing annex, with an eighth meeting scheduled for 14-18 September 2026.",
+      "source_url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf",
+      "text": "WHO states that no sustained human-to-human transmission has been identified in association with recent human infections with avian influenza A(H5), that available evidence suggests circulating A(H5) viruses have not acquired the ability to transmit efficiently between people so sustained human-to-human transmission is currently considered unlikely, and that while the zoonotic threat remains elevated due to spread among birds, the overall pandemic risk associated with A(H5) is considered to have not significantly changed compared with previous years.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-5",
+      "retrieved_date": "2026-12-07",
+      "source_name": "WHO",
+      "source_url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf",
+      "text": "WHO reports that since 2014 a total of 93 laboratory-confirmed human cases of influenza A(H5N6), including 58 deaths (CFR 62.4%), have been reported in the Western Pacific Region, and that since early 2013 a total of 1,568 laboratory-confirmed human infections with avian influenza A(H7N9), including 616 fatal cases (CFR 39.3%), have been reported to WHO.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-6",
+      "retrieved_date": "2026-12-07",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
+      "text": "WHO states that the ninth meeting of the Intergovernmental Working Group on the WHO Pandemic Agreement, held 2-13 November 2026, advanced negotiations on the Pathogen Access and Benefit Sharing Annex without concluding the text; that the Annex is to be finalised for consideration by the World Health Assembly in May 2027; and that formal negotiations resume 11-15 January 2027 with further rounds on 15-19 February and 15-25 March 2027.",
       "verification_status": "verified"
     }
   ],
-  "description": "A novel influenza strain to which the population has little immunity could spread worldwide and cause mortality far exceeding ordinary seasonal influenza, as in 1918. Pandemics have recurred several times per century, and the ordinary seasonal burden — around a billion cases and 290,000 to 650,000 respiratory deaths a year — is the floor a pandemic strain would build on. Highly pathogenic avian influenza A(H5N1) remains the most closely watched candidate: WHO has logged just over a thousand confirmed human infections since 2003, almost half of them fatal, but these are sporadic cases tied to animal exposure rather than sustained human-to-human transmission. The international response framework is still being completed — the WHO Pandemic Agreement was adopted in May 2025, but its Pathogen Access and Benefit Sharing annex, which would govern how samples and countermeasures are shared during a pandemic, is still under negotiation.",
+  "description": "A novel influenza strain to which the population has little immunity could spread worldwide and kill far more people than ordinary seasonal influenza, as in 1918. Pandemics have recurred several times per century, and the ordinary seasonal burden — around a billion cases and 290,000 to 650,000 respiratory deaths a year — is the floor a pandemic strain would build on. Highly pathogenic A(H5N1) avian influenza is the most closely watched candidate: WHO has logged 1,005 confirmed human infections from 25 countries since 2003, 479 of them fatal, but these are sporadic cases tied to animal exposure, and WHO assesses that circulating A(H5) viruses have not acquired the ability to transmit efficiently between people, leaving overall pandemic risk unchanged from previous years. Other avian subtypes are comparably lethal on smaller case counts. The response framework is still incomplete: the WHO Pandemic Agreement was adopted in May 2025, but its Pathogen Access and Benefit Sharing annex, governing how samples and countermeasures would be shared during a pandemic, is still under negotiation, with Member States now aiming to finalise it for the World Health Assembly in May 2027.",
   "id": "influenza-pandemic",
-  "last_updated": "2026-09-14T10:10:11Z",
+  "last_updated": "2026-12-07T10:17:25Z",
   "name": "Influenza Pandemic",
   "provenance": {
     "history": [
       {
-        "at": "2026-09-14T10:10:11Z",
+        "at": "2026-12-07T10:17:25Z",
         "layer": "verify",
-        "run_id": "2026-09-14T10-10-11Z-d8bf93"
+        "run_id": "2026-12-07T10-17-25Z-162abe"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-09-14T10-10-11Z-d8bf93"
+    "last_run_id": "2026-12-07T10-17-25Z-162abe"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -67,7 +83,7 @@
   },
   "verification": {
     "confidence": "high",
-    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

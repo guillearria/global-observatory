@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-07 — World Pulse daily refresh (2026-12-07): Sudan cholera re-verified, no change (`34110d8`)
+
+- **Updated:** sudan-cholera-outbreak-2026
+
 ## 2026-12-06 — World Pulse daily refresh (2026-12-06): West Bank toll rises; add California atmospheric river (`e812127`)
 
 - **Added:** usa-california-atmospheric-river-2026

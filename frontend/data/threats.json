@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T10:17:53Z",
+  "last_updated": "2026-12-07T10:17:25Z",
   "published": [
     {
       "assessment": {
@@ -1077,14 +1077,14 @@
           "window": "next-100-years"
         },
         "severity": "continental",
-        "summary": "A recurrent biological threat whose severe-pandemic form could greatly exceed the already-large annual burden of seasonal influenza; the main watch item is H5N1, which kills roughly half of the people it is confirmed to infect but has not acquired sustained human-to-human transmission.",
+        "summary": "A recurrent biological threat whose severe-pandemic form could greatly exceed the already-large annual burden of seasonal influenza. The main watch item is H5N1, which has killed nearly half of the people it is confirmed to infect but has not acquired sustained human-to-human transmission; WHO holds that the zoonotic threat remains elevated while the overall A(H5) pandemic risk is unchanged from previous years, which is what keeps this a standing watch rather than an emergency.",
         "timeframe": "Pandemics recur on the order of every few decades; timing is not predictable."
       },
       "category": "biological",
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "WHO",
           "source_url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
           "text": "The WHO states seasonal influenza causes 290,000 to 650,000 respiratory deaths annually.",
@@ -1092,7 +1092,7 @@
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "WHO",
           "source_url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
           "text": "The WHO states there are around a billion cases of seasonal influenza annually worldwide, including 3-5 million cases of severe illness.",
@@ -1100,35 +1100,51 @@
         },
         {
           "id": "claim-3",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "WHO",
-          "source_url": "https://cdn.who.int/media/docs/default-source/influenza/h5n1-human-case-cumulative-table/cumulative-number-of-confirmed-human-cases-for-avian-influenza-a(h5n1)-reported-to-who--2003-20267f2be8b2-0de2-43f6-9d81-7d7c8c2b7670.pdf?sfvrsn=8cdec10c_3",
-          "text": "WHO's cumulative table of confirmed human cases of avian influenza A(H5N1) reported to WHO for 2003-2026 records 1,002 cases and 479 deaths across 25 reporting countries, with data in WHO headquarters as of 7 August 2026.",
+          "source_url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf",
+          "text": "WHO reports that globally, from 1 January 2003 to 7 October 2026, 1,005 cases of human infection with avian influenza A(H5N1) virus were reported from 25 countries, of which 479 were fatal — a case fatality rate of 47.6%.",
           "verification_status": "verified"
         },
         {
           "id": "claim-4",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "WHO",
-          "source_url": "https://www.who.int/news/item/20-07-2026-who-member-states-continue-negotiations-on-the-pathogen-access-and-benefit-sharing-annex",
-          "text": "WHO states the World Health Assembly adopted the WHO Pandemic Agreement in May 2025, and that at the close of the seventh meeting of the Intergovernmental Working Group on 17 July 2026 member states were still negotiating the agreement's Pathogen Access and Benefit Sharing annex, with an eighth meeting scheduled for 14-18 September 2026.",
+          "source_url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf",
+          "text": "WHO states that no sustained human-to-human transmission has been identified in association with recent human infections with avian influenza A(H5), that available evidence suggests circulating A(H5) viruses have not acquired the ability to transmit efficiently between people so sustained human-to-human transmission is currently considered unlikely, and that while the zoonotic threat remains elevated due to spread among birds, the overall pandemic risk associated with A(H5) is considered to have not significantly changed compared with previous years.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-5",
+          "retrieved_date": "2026-12-07",
+          "source_name": "WHO",
+          "source_url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/avian-influenza/ai_20261204.pdf",
+          "text": "WHO reports that since 2014 a total of 93 laboratory-confirmed human cases of influenza A(H5N6), including 58 deaths (CFR 62.4%), have been reported in the Western Pacific Region, and that since early 2013 a total of 1,568 laboratory-confirmed human infections with avian influenza A(H7N9), including 616 fatal cases (CFR 39.3%), have been reported to WHO.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-6",
+          "retrieved_date": "2026-12-07",
+          "source_name": "WHO",
+          "source_url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
+          "text": "WHO states that the ninth meeting of the Intergovernmental Working Group on the WHO Pandemic Agreement, held 2-13 November 2026, advanced negotiations on the Pathogen Access and Benefit Sharing Annex without concluding the text; that the Annex is to be finalised for consideration by the World Health Assembly in May 2027; and that formal negotiations resume 11-15 January 2027 with further rounds on 15-19 February and 15-25 March 2027.",
           "verification_status": "verified"
         }
       ],
-      "description": "A novel influenza strain to which the population has little immunity could spread worldwide and cause mortality far exceeding ordinary seasonal influenza, as in 1918. Pandemics have recurred several times per century, and the ordinary seasonal burden — around a billion cases and 290,000 to 650,000 respiratory deaths a year — is the floor a pandemic strain would build on. Highly pathogenic avian influenza A(H5N1) remains the most closely watched candidate: WHO has logged just over a thousand confirmed human infections since 2003, almost half of them fatal, but these are sporadic cases tied to animal exposure rather than sustained human-to-human transmission. The international response framework is still being completed — the WHO Pandemic Agreement was adopted in May 2025, but its Pathogen Access and Benefit Sharing annex, which would govern how samples and countermeasures are shared during a pandemic, is still under negotiation.",
+      "description": "A novel influenza strain to which the population has little immunity could spread worldwide and kill far more people than ordinary seasonal influenza, as in 1918. Pandemics have recurred several times per century, and the ordinary seasonal burden — around a billion cases and 290,000 to 650,000 respiratory deaths a year — is the floor a pandemic strain would build on. Highly pathogenic A(H5N1) avian influenza is the most closely watched candidate: WHO has logged 1,005 confirmed human infections from 25 countries since 2003, 479 of them fatal, but these are sporadic cases tied to animal exposure, and WHO assesses that circulating A(H5) viruses have not acquired the ability to transmit efficiently between people, leaving overall pandemic risk unchanged from previous years. Other avian subtypes are comparably lethal on smaller case counts. The response framework is still incomplete: the WHO Pandemic Agreement was adopted in May 2025, but its Pathogen Access and Benefit Sharing annex, governing how samples and countermeasures would be shared during a pandemic, is still under negotiation, with Member States now aiming to finalise it for the World Health Assembly in May 2027.",
       "id": "influenza-pandemic",
-      "last_updated": "2026-09-14T10:10:11Z",
+      "last_updated": "2026-12-07T10:17:25Z",
       "name": "Influenza Pandemic",
       "provenance": {
         "history": [
           {
-            "at": "2026-09-14T10:10:11Z",
+            "at": "2026-12-07T10:17:25Z",
             "layer": "verify",
-            "run_id": "2026-09-14T10-10-11Z-d8bf93"
+            "run_id": "2026-12-07T10-17-25Z-162abe"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-09-14T10-10-11Z-d8bf93"
+        "last_run_id": "2026-12-07T10-17-25Z-162abe"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -1138,7 +1154,7 @@
       },
       "verification": {
         "confidence": "high",
-        "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -2622,38 +2638,38 @@
           "window": "ongoing"
         },
         "severity": "continental",
-        "summary": "A steadily growing, already-tracked debris population in Earth orbit carries a real and rising risk of a self-sustaining collision cascade severe enough to disable critical satellite infrastructure.",
+        "summary": "A steadily growing, already-tracked debris population in Earth orbit carries a real and rising risk of a self-sustaining collision cascade severe enough to disable critical satellite infrastructure. The cataloged population passed 34,000 objects in August 2026 and the growth is driven by new spacecraft rather than fragmentation, so the near-term damage mechanism is untrackable millimetre-sized debris striking critical systems rather than a cascade already under way.",
         "timeframe": "Debris accumulation is continuous and tracked in real time; a runaway cascade has no predicted date but becomes more likely as orbital object density rises."
       },
       "category": "technological",
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "NASA",
           "source_url": "https://orbitaldebris.jsc.nasa.gov/faq/",
-          "text": "NASA's Orbital Debris Program Office states more than 25,000 tracked objects larger than 10 cm orbit Earth, with an estimated 500,000 objects between 1 and 10 cm, and more than 100 million objects larger than 1 mm; as of January 2022 the total mass of orbiting material exceeded 9,000 metric tons.",
+          "text": "NASA's Orbital Debris Program Office states that approximately 50,000 large, trackable objects orbit Earth, along with an estimated 100 million pieces of millimeter-sized orbital debris, and that as of August 2026 the U.S. Space Surveillance Network had cataloged more than 34,000 objects in Earth orbit.",
           "verification_status": "verified"
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "NASA",
           "source_url": "https://orbitaldebris.jsc.nasa.gov/faq/",
-          "text": "NASA states the International Space Station maneuvers to avoid a tracked object when the estimated collision probability exceeds 1 in 10,000, which occurs about once a year on average.",
+          "text": "NASA states that if a tracked object is projected to come within a few miles of the International Space Station, the station normally maneuvers away from it if the chance of a collision exceeds 1 in 10,000, and that the International Space Station has performed such collision avoidance maneuvers 41 times since 1999.",
           "verification_status": "verified"
         },
         {
           "id": "claim-3",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "NASA",
-          "source_url": "https://www.earthdata.nasa.gov/news/feature-articles/rubble-trouble",
-          "text": "NASA describes the Kessler syndrome as a domino effect that can result when objects in intersecting orbits collide at thousands of miles per hour, generating debris that raises the odds of further collisions.",
+          "source_url": "https://www.nasa.gov/centers-and-facilities/white-sands/micrometeoroids-and-orbital-debris-mmod/",
+          "text": "NASA describes the Kessler Syndrome as collisional cascading, in which 'collisions create more debris creating a runaway chain reaction of collisions and more debris', and states that Kessler demonstrated that 'once the amount of debris in a particular orbit reaches critical mass, collision cascading begins' and that once it begins 'the risk to satellites and spacecraft increases until the orbit is no longer usable'; NASA adds that some experts think low Earth orbit is already at critical mass at about 560 to 620 miles (900 to 1,000 kilometers) altitude.",
           "verification_status": "verified"
         },
         {
           "id": "claim-4",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "NASA",
           "source_url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv30i1.pdf",
           "text": "The Satellite Box Score in NASA's Orbital Debris Quarterly News (Volume 30, Issue 1 & 2, July 2026) lists 33,098 objects in Earth orbit cataloged by the U.S. Space Surveillance Network as of 4 May 2026 — 18,189 spacecraft, active and defunct, and 14,909 spent rocket bodies and other cataloged debris.",
@@ -2661,27 +2677,51 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "NASA",
           "source_url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv30i1.pdf",
           "text": "NASA's Orbital Debris Program Office states that because the orbital debris population follows a power-law size distribution, there is far more millimeter-sized debris (on the order of 100 million) than large, trackable objects (approximately 50,000), so the likelihood of non-catastrophic but mission-ending damage from millimeter-sized debris is orders of magnitude greater than that of an accidental collision with a large, trackable object.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-6",
+          "retrieved_date": "2026-12-07",
+          "source_name": "NASA",
+          "source_url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv30i3.pdf",
+          "text": "The Satellite Box Score in NASA's Orbital Debris Quarterly News (Volume 30, Issue 3, September 2026) lists 34,054 objects in Earth orbit cataloged by the U.S. Space Surveillance Network as of 4 August 2026 — 19,154 spacecraft, active and defunct, and 14,900 spent rocket bodies and other cataloged debris.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-7",
+          "retrieved_date": "2026-12-07",
+          "source_name": "NASA",
+          "source_url": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv30i3.pdf",
+          "text": "NASA's Orbital Debris Quarterly News reports that U.S. Space Forces - Space identified a breakup associated with China's ZhuQue-2E upper stage at 08:47 GMT on 9 June 2026 at apogee and perigee altitudes of approximately 416 km and 327 km, and that as of 16 July 2026 seven fragments had been added to the U.S. Satellite Catalog, four of which had reentered.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-8",
+          "retrieved_date": "2026-12-07",
+          "source_name": "NASA",
+          "source_url": "https://orbitaldebris.jsc.nasa.gov/faq/",
+          "text": "NASA states that debris in orbits below 373 miles (600 kilometers) normally falls back to Earth within several years, that at 497 miles (800 kilometers) orbital decay often takes centuries, and that above 621 miles (1,000 kilometers) orbital debris normally continues orbiting Earth for 1,000 years or more.",
+          "verification_status": "verified"
         }
       ],
-      "description": "Decades of launches, spent rocket stages, defunct satellites, and past collisions have left a large and growing population of debris in Earth orbit. As the density of objects in low Earth orbit rises, so does the risk of a cascading chain reaction of collisions — the 'Kessler syndrome' — that could render whole orbital bands too hazardous for satellites and crewed spacecraft for generations, threatening the GPS, communications, weather, and scientific infrastructure the world now depends on. The US Space Surveillance Network now catalogs more than 33,000 objects in orbit, over half of them spacecraft, and NASA estimates on the order of 100 million fragments larger than a millimetre that are too small to track yet still capable of ending a mission. Spacecraft including the International Space Station maneuver away from tracked objects when the collision probability exceeds 1 in 10,000.",
+      "description": "Decades of launches, spent rocket stages, defunct satellites and past collisions have left a large and growing population of debris in Earth orbit. As the density of objects in low Earth orbit rises, so does the risk of a cascading chain reaction of collisions — the Kessler syndrome — that could render whole orbital bands too hazardous for satellites and crewed spacecraft; NASA notes some experts consider low Earth orbit already at critical mass around 900 to 1,000 kilometres. The U.S. Space Surveillance Network had cataloged 34,054 objects by 4 August 2026, up from 33,098 three months earlier, with the increase almost entirely new spacecraft. About 50,000 objects are large enough to track; an estimated 100 million millimetre-sized fragments are not, and NASA rates those the highest mission-ending penetration risk for robotic missions in low Earth orbit. Debris above 1,000 kilometres normally stays up for a thousand years or more, and breakups keep adding to it — a Chinese ZhuQue-2E upper stage fragmented in June 2026. The International Space Station has manoeuvred to avoid tracked objects 41 times since 1999.",
       "id": "space-debris-kessler-syndrome",
-      "last_updated": "2026-09-14T10:10:11Z",
+      "last_updated": "2026-12-07T10:17:25Z",
       "name": "Space Debris and Kessler Syndrome",
       "provenance": {
         "history": [
           {
-            "at": "2026-09-14T10:10:11Z",
+            "at": "2026-12-07T10:17:25Z",
             "layer": "verify",
-            "run_id": "2026-09-14T10-10-11Z-b780c9"
+            "run_id": "2026-12-07T10-17-25Z-eb9ad9"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-09-14T10-10-11Z-b780c9"
+        "last_run_id": "2026-12-07T10-17-25Z-eb9ad9"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -2691,7 +2731,7 @@
       },
       "verification": {
         "confidence": "high",
-        "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -2881,14 +2921,14 @@
           "window": "next-100-years"
         },
         "severity": "continental",
-        "summary": "A continent-scale disaster with extremely low annual probability, continuously monitored, and with no current signs of unrest beyond background levels.",
+        "summary": "A continent-scale disaster with an extremely low annual probability — the USGS approximates it as 1 in 730,000 a year — continuously monitored, and currently at Volcano Alert Level NORMAL with no signs of unrest beyond background levels.",
         "timeframe": "No reliable short-term forecast. The three largest past eruptions occurred ~2.1M, ~1.3M, and ~0.64M years ago."
       },
       "category": "geological",
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "USGS",
           "source_url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-supervolcanoes",
           "text": "The USGS estimates the yearly probability of another Yellowstone caldera-forming eruption at roughly 1 in 730,000 (0.00014%), based on averaging the intervals between the three past major eruptions.",
@@ -2896,7 +2936,7 @@
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "USGS",
           "source_url": "https://www.usgs.gov/volcanoes/yellowstone",
           "text": "USGS states Yellowstone's three caldera-forming eruptions were the Huckleberry Ridge Tuff (~2.1 million years ago), the Mesa Falls Tuff (~1.3 million years ago), and the Lava Creek Tuff (~640,000 years ago).",
@@ -2904,7 +2944,7 @@
         },
         {
           "id": "claim-3",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "USGS",
           "source_url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-supervolcanoes",
           "text": "The USGS states there is no evidence that a catastrophic eruption at Yellowstone is imminent, and that such events are unlikely to occur in the next few centuries.",
@@ -2912,27 +2952,35 @@
         },
         {
           "id": "claim-4",
-          "retrieved_date": "2026-09-14",
+          "retrieved_date": "2026-12-07",
           "source_name": "USGS",
           "source_url": "https://www.usgs.gov/volcanoes/yellowstone/volcano-updates",
-          "text": "The Yellowstone Volcano Observatory's 1 September 2026 monthly update gives the current Volcano Alert Level as NORMAL and the current Aviation Color Code as GREEN, and reports 61 earthquakes located in the Yellowstone National Park region during August 2026, the largest a magnitude 2.0 micro earthquake.",
+          "text": "The Yellowstone Volcano Observatory's monthly update of 1 December 2026 gives the current Volcano Alert Level as NORMAL and the current Aviation Color Code as GREEN, and reports 56 located earthquakes in November 2026, the largest a magnitude 2.2 micro earthquake about 7 miles north-northwest of West Yellowstone, Montana, with no significant uplift or subsidence of the caldera or north caldera rim and little net deformation since early 2026.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-5",
+          "retrieved_date": "2026-12-07",
+          "source_name": "USGS",
+          "source_url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-supervolcanoes",
+          "text": "The USGS defines a supervolcano as a volcanic center that has had an eruption of magnitude 8 on the Volcano Explosivity Index, meaning its deposits must exceed 1,000 cubic kilometers (240 cubic miles); it gives the volume of Yellowstone's Huckleberry Ridge Tuff eruption as greater than 2,450 cubic kilometers (588 cubic miles).",
           "verification_status": "verified"
         }
       ],
-      "description": "A large caldera system beneath Yellowstone National Park capable of a 'supereruption' that would blanket much of North America in ash and inject climate-altering aerosols into the stratosphere. Eruptions on that scale are extraordinarily rare: the USGS puts the yearly probability of another caldera-forming eruption at roughly 1 in 730,000 and states there is no evidence one is imminent, or likely within the next few centuries. The Yellowstone Volcano Observatory holds the volcano at its lowest status — Volcano Alert Level NORMAL, Aviation Color Code GREEN — with seismicity at background levels and caldera uplift of about a centimetre or less over recent months.",
+      "description": "A large caldera system beneath Yellowstone National Park capable of an eruption big enough to blanket much of North America in ash. The USGS defines a supervolcano as a centre that has produced a magnitude-8 eruption on the Volcano Explosivity Index, meaning deposits above 1,000 cubic kilometres; Yellowstone's Huckleberry Ridge Tuff, about 2.1 million years ago, exceeded 2,450. Eruptions on that scale are extraordinarily rare: the USGS puts the yearly probability of another caldera-forming eruption at roughly 1 in 730,000 and states there is no evidence one is imminent, or likely within the next few centuries. The Yellowstone Volcano Observatory holds the volcano at its lowest status — Volcano Alert Level NORMAL, Aviation Color Code GREEN — with 56 located earthquakes in November 2026, the largest a magnitude 2.2 micro earthquake, and continuous GPS stations showing little net deformation of the caldera since early 2026.",
       "id": "yellowstone-supervolcano",
-      "last_updated": "2026-09-14T10:10:11Z",
+      "last_updated": "2026-12-07T10:17:25Z",
       "name": "Yellowstone Supervolcano",
       "provenance": {
         "history": [
           {
-            "at": "2026-09-14T10:10:11Z",
+            "at": "2026-12-07T10:17:25Z",
             "layer": "verify",
-            "run_id": "2026-09-14T10-10-11Z-1c0310"
+            "run_id": "2026-12-07T10-17-25Z-455d46"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-09-14T10-10-11Z-1c0310"
+        "last_run_id": "2026-12-07T10-17-25Z-455d46"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -2942,7 +2990,7 @@
       },
       "verification": {
         "confidence": "high",
-        "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     }
