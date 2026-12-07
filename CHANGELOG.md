@@ -2,6 +2,12 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-06 — World Pulse daily refresh (2026-12-06): West Bank toll rises; add California atmospheric river (`e812127`)
+
+- **Added:** usa-california-atmospheric-river-2026
+- **Updated:** drc-north-kivu-ituri-displacement-2026, haiti-gang-violence-displacement-2026, iran-israel-us-war-2026, west-bank-settler-violence-surge-2026, yemen-conflict-escalation-2026
+- **Newly allowlisted domains:** gov.ca.gov
+
 ## 2026-12-06 — World Pulse daily refresh (2026-12-06): Gaza floods sewage risk, droughts/Somalia re-verified (`d051670`)
 
 - **Updated:** bolivia-drought-el-nino-2026, ebola-bundibugyo-drc-2026, fiji-drought-el-nino-2026, gaza-floods-2026, somalia-baidoa-clashes-displacement-2026, usa-new-york-measles-outbreak-2026
