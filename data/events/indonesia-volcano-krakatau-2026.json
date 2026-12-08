@@ -3,10 +3,10 @@
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-12-06",
+      "retrieved_date": "2026-12-08",
       "source_name": "GDACS",
       "source_url": "https://gdacs.org/report.aspx?eventid=1000148&episodeid=2&eventtype=VO",
-      "text": "GDACS's report for this event (event ID VO 1000148) rates the Krakatau eruption an Orange alert, \"unlikely to require external humanitarian assistance based on the exposed population and coping capacity,\" with about 2,000 people within 30km and no people affected within 100km; it records a Volcanic Explosivity Index of 6 for the episode, running from 04 Sep 2026 21:00 UTC to 05 Sep 2026 14:30 UTC. Re-checked 1 November 2026: the report page is unchanged, still showing episode 2 as the latest and no updated exposure or casualty figures; geologi.esdm.go.id could not be reached to confirm the press-reported Level III status.",
+      "text": "GDACS's report for this event (event ID VO 1000148) rates the Krakatau eruption an Orange alert, \"unlikely to require external humanitarian assistance based on the exposed population and coping capacity,\" with about 2,000 people within 30km and no people affected within 100km; it records a Volcanic Explosivity Index of 6 for the episode, running from 04 Sep 2026 21:00 UTC to 05 Sep 2026 14:30 UTC. Re-checked 8 December 2026: the report page is unchanged, still showing episode 2 as the latest and no updated exposure or casualty figures; geologi.esdm.go.id could not be reached to confirm the press-reported Level II status.",
       "verification_status": "verified"
     },
     {
@@ -46,16 +46,24 @@
       "retrieved_date": "2026-12-01",
       "source_name": "Government of Lampung Province",
       "source_url": "https://lampungprov.go.id/detail-post/pemprov-lampung-perkuat-kesiapsiagaan-hadapi-bencana-alam",
-      "text": "The Government of Lampung Province's notice published on 4 November 2026 reports a disaster-preparedness meeting involving BPBD, PVMBG and BMKG. BPBD head Aswarodi states that Anak Krakatau remains at Level III (Siaga) and advises residents, fishers and tourists to stay at least 5km from the crater. This provincial statement supports the status and safety advice as of 4 November; it does not establish the October escalation date, the additional island exclusion zone reported by the press, or continuous eruption through the retrieval date.",
+      "text": "The Government of Lampung Province's notice published on 4 November 2026 reports a disaster-preparedness meeting involving BPBD, PVMBG and BMKG. BPBD head Aswarodi states that Anak Krakatau remains at Level III (Siaga) and advises residents, fishers and tourists to stay at least 5km from the crater. This provincial statement supports the status and safety advice as of 4 November; re-checked 8 December 2026, the page is unchanged and still shows no mention of a Level II downgrade. It does not establish the October escalation date, the additional island exclusion zone reported by the press, or continuous eruption through the retrieval date.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-12-08",
+      "source_name": "RRI (Radio Republik Indonesia)",
+      "source_url": "https://rri.co.id/en/archipelago/2752257/alert-level-ii-declared-following-a-drop-in-anak-krakataus-activity",
+      "text": "RRI (Radio Republik Indonesia, Indonesia's state public broadcaster) reports Badan Geologi downgraded Gunung Anak Krakatau's activity level from Level III (Siaga) to Level II (Waspada), effective 26 November 2026 at 11:00 WIB, based on an evaluation of activity from 18-25 November 2026 that found no eruptions and a significant decline in shallow, magmatic-related seismicity compared with 1-17 November; the exclusion zone was correspondingly reduced to 2km from the eruption center. This figure has not been independently confirmed via Badan Geologi's own geologi.esdm.go.id site, which did not return the relevant special report (laporan khusus) to direct requests during this check, nor by Lampung provincial government's own notices, which as of 4 November still listed Level III.",
+      "verification_status": "unverified"
     }
   ],
-  "description": "Indonesia's Krakatau volcano, in the Sunda Strait, began an eruption on 4 September 2026 that GDACS classified under an Orange alert. PVMBG downgraded it to Level II on 21 September; Indonesian press subsequently reported a return to Level III on 9 October. Lampung's provincial government reported Level III (Siaga) and advised a 5km exclusion radius on 4 November. The precise October escalation date and additional restrictions around new islands remain supported only by unverified press reporting in this record.",
+  "description": "Indonesia's Krakatau volcano, in the Sunda Strait, began an eruption on 4 September 2026 that GDACS classified under an Orange alert. PVMBG downgraded it to Level II on 21 September; Indonesian press subsequently reported a return to Level III on 9 October. Lampung's provincial government's most recent notice, published 4 November, reports Level III (Siaga) and advises a 5km exclusion radius. Indonesian press (RRI and other outlets) separately reported Badan Geologi downgraded the volcano again, to Level II (Waspada) with a 2km exclusion zone, effective 26 November 2026 11:00 WIB, based on an 18-25 November evaluation showing no eruptions and declining shallow seismicity; this later downgrade has not been corroborated by Badan Geologi's own site or by Lampung's provincial government directly. The precise October escalation date, the additional restrictions around new islands, and now the November downgrade remain supported only by unverified press reporting in this record.",
   "event": {
     "impact": {
       "deaths": null,
       "displaced": null,
-      "summary": "Casualty and displacement totals are not established in the cited evidence. Lampung's 4 November notice reports Level III (Siaga) and advises residents, fishers and tourists to remain at least 5km from the crater."
+      "summary": "Casualty and displacement totals are not established in the cited evidence. Lampung's 4 November notice reports Level III (Siaga) and advises residents, fishers and tourists to remain at least 5km from the crater; that remains the most recent status directly confirmed by Indonesian government sources. Indonesian press separately reported Badan Geologi downgraded the volcano to Level II (Waspada), with a 2km exclusion zone, effective 26 November 2026, citing declining seismicity and no eruptions in the preceding week, but this has not been confirmed on Badan Geologi's own site."
     },
     "live_source_url": "https://gdacs.org/report.aspx?eventid=1000148&eventtype=VO",
     "location": {
@@ -65,22 +73,22 @@
       "region": "Sunda Strait (Lampung / Banten provinces)"
     },
     "occurrence_date": "2026-09-04",
-    "scale": "GDACS Orange alert; Level III (Lampung, 4 Nov)",
+    "scale": "GDACS Orange alert; Level III (Lampung, 4 Nov); press-reported Level II (26 Nov, unconfirmed)",
     "status": "ongoing"
   },
   "id": "indonesia-volcano-krakatau-2026",
-  "last_updated": "2026-12-06T09:07:59Z",
+  "last_updated": "2026-12-08T09:10:15Z",
   "name": "Volcanic Eruption — Krakatau, Indonesia",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-06T09:07:59Z",
+        "at": "2026-12-08T09:10:15Z",
         "layer": "verify",
-        "run_id": "2026-12-06T09-07-59Z-cf289d"
+        "run_id": "2026-12-08T09-10-15Z-8c1265"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-06T09-07-59Z-cf289d"
+    "last_run_id": "2026-12-08T09-10-15Z-8c1265"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -89,6 +97,10 @@
     "recency_rank": 739863
   },
   "updates": [
+    {
+      "date": "2026-11-26",
+      "text": "Indonesian press (RRI and other outlets) reported Badan Geologi downgraded Anak Krakatau from Level III (Siaga) to Level II (Waspada), effective 26 November 2026 11:00 WIB, with the exclusion zone reduced to 2km, citing no eruptions and declining seismicity over 18-25 November; this has not yet been corroborated on Badan Geologi's own site or by Lampung's provincial government directly."
+    },
     {
       "date": "2026-11-04",
       "text": "Lampung's provincial government reports Anak Krakatau at Level III (Siaga), with advice to stay at least 5km from the crater. The notice supports those conditions on 4 November, without establishing the date of the October escalation."
@@ -112,7 +124,7 @@
   ],
   "verification": {
     "confidence": "medium",
-    "notes": "gate: 5 verified, 0 disputed, 1 unverified -> partial",
+    "notes": "gate: 5 verified, 0 disputed, 2 unverified -> partial",
     "status": "partial"
   }
 }

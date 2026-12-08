@@ -290,6 +290,22 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-48",
+      "retrieved_date": "2026-12-08",
+      "source_name": "IOM Displacement Tracking Matrix (DTM)",
+      "source_url": "https://dtm.iom.int/datasets/yemen-displacement-caused-escalation-western-yemen-update-dataset-6-december-2026",
+      "text": "IOM's DTM 'Yemen - Displacement Caused by Escalation in Western Yemen' update dataset (6 December 2026, tracker through 5 December) records displacement for the period 1 August-5 December 2026 at 396,514 individuals (66,083 households), up from 382,306 (63,704 households) as of 29 November; the cumulative-since-June figure rose to 397,570 individuals (66,259 households). Ta'iz remains the largest governorate with 147,966 (37%), followed by Lahj (109,380, 28%) and Aden (88,824, 22%).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-49",
+      "retrieved_date": "2026-12-08",
+      "source_name": "UNHCR",
+      "source_url": "https://data.unhcr.org/en/country/yem",
+      "text": "UNHCR's Yemen operational data portal now records 396,514 people newly internally displaced since 1 August 2026 (source: DTM, IOM; page last updated 5 December 2026), up from 360,622 as of the 19 November update, consistent with IOM's DTM dataset of the same date. WHO's emro.who.int Yemen conflict-escalation situation report page again returned HTTP 502 on retest; no newer confirmed casualty figure beyond the Health Cluster's 9,730 cumulative casualties (1,771 deaths) as of 3 November was found via any accessible allowlisted source.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-5",
       "retrieved_date": "2026-09-14",
       "source_name": "United Nations",
@@ -330,12 +346,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Houthi (DFA) forces have encircled Taiz and expanded fighting into Marib and Shabwah governorates amid Yemen's conflict escalation that began in June 2026. UNICEF's newest situation update puts the Health Cluster's cumulative casualty count at 9,730 (1,771 deaths, 7,959 injured) as of 3 November; emro.who.int remains unreachable. IOM's DTM now records 382,306 people displaced for the period 1 August-29 November, up from about 375,022 as of 24 November; the cumulative-since-June total has risen to 383,362, up from 376,078 as of 24 November (Ta'izz the largest governorate at 38%). UNICEF's 18 November update reports at least 64 children killed and 64 injured since the escalation began, plus 28 health facilities and 1,160 schools damaged or closed. A 2 November attack on a UNICEF-supported health centre in Lahj killed five people, and UNFPA reports more than 13,000 pregnant women are in the Taiz area, with only five of 27 maternal/newborn hospitals even partially functioning. The UN human rights chief demanded an investigation after a UN staff member held in Houthi detention since 2024 died in custody; 71 UN personnel remain detained.",
+  "description": "Houthi (DFA) forces have encircled Taiz and expanded fighting into Marib and Shabwah governorates amid Yemen's conflict escalation that began in June 2026. UNICEF's newest situation update puts the Health Cluster's cumulative casualty count at 9,730 (1,771 deaths, 7,959 injured) as of 3 November; emro.who.int remains unreachable. IOM's DTM now records 396,514 people displaced for the period 1 August-5 December, up from 382,306 as of 29 November; the cumulative-since-June total has risen to 397,570 (Ta'iz the largest governorate at 37%). UNICEF's 18 November update reports at least 64 children killed and 64 injured since the escalation began, plus 28 health facilities and 1,160 schools damaged or closed. A 2 November attack on a UNICEF-supported health centre in Lahj killed five people, and UNFPA reports more than 13,000 pregnant women are in the Taiz area, with only five of 27 maternal/newborn hospitals even partially functioning. The UN human rights chief demanded an investigation after a UN staff member held in Houthi detention since 2024 died in custody; 71 UN personnel remain detained.",
   "event": {
     "impact": {
       "deaths": 1771,
-      "displaced": 382306,
-      "summary": "UNICEF's Humanitarian Situation Update #2 (covering 18 October-9 November 2026) puts the Health Cluster's cumulative casualty count at 9,730 (1,771 deaths, 7,959 injured) as of 3 November 2026, up from WHO Situation Report #9's 1,677 deaths as of 25 October; emro.who.int has remained unreachable (HTTP 502) since 14 November, so WHO's own series could not be checked further. IOM's DTM now records displacement for 1 August-29 November 2026 at 382,306 individuals (63,704 households), up from about 375,022 as of 24 November; the cumulative-since-June total has risen to 383,362 individuals (63,880 households) as of 29 November, up from 376,078 as of 24 November. UNICEF's 18 November update separately reports at least 64 children killed and 64 injured since the escalation began, plus 28 health facilities and 1,160 schools damaged or closed. More than 800,000 people in Taiz were cut off from assistance as of 23 October, and a 2 November attack on a UNICEF-supported health centre in Lahj killed five people."
+      "displaced": 396514,
+      "summary": "UNICEF's Humanitarian Situation Update #2 (covering 18 October-9 November 2026) puts the Health Cluster's cumulative casualty count at 9,730 (1,771 deaths, 7,959 injured) as of 3 November 2026, up from WHO Situation Report #9's 1,677 deaths as of 25 October; emro.who.int has remained unreachable (HTTP 502) since 14 November, so WHO's own series could not be checked further. IOM's DTM now records displacement for 1 August-5 December 2026 at 396,514 individuals (66,083 households), up from 382,306 as of 29 November; the cumulative-since-June total has risen to 397,570 individuals (66,259 households). UNICEF's 18 November update separately reports at least 64 children killed and 64 injured since the escalation began, plus 28 health facilities and 1,160 schools damaged or closed. More than 800,000 people in Taiz were cut off from assistance as of 23 October, and a 2 November attack on a UNICEF-supported health centre in Lahj killed five people."
     },
     "live_source_url": "https://www.emro.who.int/yemen/information-resources/yemen-conflict-escalation-situation-report.html",
     "location": {
@@ -345,11 +361,11 @@
       "region": "Ta'izz Governorate (Mocha, Al-Mokha) and Yemen's West Coast; attacks also in the Bab el-Mandeb Strait and against Saudi Arabia"
     },
     "occurrence_date": "2026-08-07",
-    "scale": "DFA (Houthi) forces control the entire west coast except Midi district and have largely encircled Taiz; Health Cluster records 9,730 cumulative casualties (1,771 deaths) as of 3 November and IOM 383,362 displaced since the escalation began in June, as of 29 November 2026",
+    "scale": "DFA (Houthi) forces control the entire west coast except Midi district and have largely encircled Taiz; Health Cluster records 9,730 cumulative casualties (1,771 deaths) as of 3 November and IOM 397,570 displaced since the escalation began in June, as of 5 December 2026",
     "status": "ongoing"
   },
   "id": "yemen-conflict-escalation-2026",
-  "last_updated": "2026-12-06T09:10:08Z",
+  "last_updated": "2026-12-08T09:09:55Z",
   "name": "Yemen Conflict Escalation",
   "provenance": {
     "history": [
@@ -357,10 +373,15 @@
         "at": "2026-12-06T09:10:08Z",
         "layer": "verify",
         "run_id": "2026-12-06T09-10-08Z-562977"
+      },
+      {
+        "at": "2026-12-08T09:09:55Z",
+        "layer": "verify",
+        "run_id": "2026-12-08T09-09-55Z-f64857"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-06T09-10-08Z-562977"
+    "last_run_id": "2026-12-08T09-09-55Z-f64857"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -370,8 +391,8 @@
   },
   "updates": [
     {
-      "date": "2026-12-03",
-      "text": "IOM's DTM update dataset (29 November) put displacement for 1 August-29 November at 382,306 individuals (63,704 households), up from about 375,022 as of 24 November per Update #20; the cumulative-since-June total also rose to 383,362 (63,880 households) as of 29 November, up from 376,078 as of 24 November. Ta'izz remains largest (147,462, 38%)."
+      "date": "2026-12-08",
+      "text": "IOM's DTM update dataset (6 December, tracker through 5 December) put displacement for 1 August-5 December at 396,514 individuals (66,083 households), up from 382,306 as of 29 November; the cumulative-since-June total rose to 397,570 (66,259 households). Ta'iz remains largest (147,966, 37%)."
     },
     {
       "date": "2026-11-26",
@@ -420,7 +441,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 41 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 43 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
