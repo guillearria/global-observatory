@@ -38,7 +38,7 @@
       "retrieved_date": "2026-07-17",
       "source_name": "United Nations",
       "source_url": "https://news.un.org/en/story/2026/07/1167939",
-      "text": "UN News report (14 July 2026), citing OCHA, reconfirms WHO's count of 1,330 confirmed cholera cases and 114 deaths as of 7 July 2026, and describes the outbreak's continued spread: new confirmed and suspected cases in Kalma/Kampala displacement camp (South Darfur) and Tawila (North Darfur); West Kordofan reporting the highest caseload with new suspected cases and deaths; and North Kordofan reporting 32 new suspected cases in Gharb Bara locality in a single day. WHO delivered 8.5 tonnes of medical supplies to Kadugli and Dilling, South Kordofan — its first shipment there since December 2024 — and UNICEF delivered health supplies to El Fula, West Kordofan, serving about 429,000 people.",
+      "text": "UN News report (14 July 2026), citing OCHA, reconfirms WHO's count of 1,330 confirmed cholera cases and 114 deaths as of 7 July 2026, and describes the outbreak's continued spread: new confirmed and suspected cases in Kalma/Kampala displacement camp (South Darfur) and Tawila (North Darfur); West Kordofan reporting the highest caseload with new suspected cases and deaths; and North Kordofan reporting 32 new suspected cases in Gharb Bara locality in a single day. WHO delivered 8.5 tonnes of medical supplies to Kadugli and Dilling, South Kordofan -- its first shipment there since December 2024 -- and UNICEF delivered health supplies to El Fula, West Kordofan, serving about 429,000 people.",
       "verification_status": "verified"
     },
     {
@@ -130,6 +130,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-30",
+      "retrieved_date": "2026-12-09",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/countries/sdn",
+      "text": "Re-checked 9 December 2026: reliefweb.int and ecdc.europa.eu's cholera-monthly page both returned HTTP 403 Forbidden, and emro.who.int (sudan-news index) returned HTTP 502, all unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) and WHO's global Disease Outbreak News listing were fetched successfully and still carry no Sudan cholera item newer than the 24 September 2026 press release already on file; the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-07-25",
       "source_name": "ReliefWeb",
@@ -150,7 +158,7 @@
       "retrieved_date": "2026-10-18",
       "source_name": "ECDC",
       "source_url": "https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly",
-      "text": "ECDC's cholera-monthly page (updated 27 July 2026) reports for Sudan: 'Since 11 January 2026 and as of 12 July 2026, 1 502 new cases, including 153 new deaths' and, year-to-date, 'Since 1 January 2026 and as of 12 July 2026, 1 511 cases, including 153 deaths' — compared with 32,230 cases and 774 deaths in the equivalent 2025 timeframe (1 January-8 July 2025). This is a later data cutoff (12 July 2026) than WHO's Representative to Sudan's 10 July 2026 Geneva briefing figure (1,330 cases, 114 deaths) and is treated here as the most current published national aggregate.",
+      "text": "ECDC's cholera-monthly page (updated 27 July 2026) reports for Sudan: 'Since 11 January 2026 and as of 12 July 2026, 1 502 new cases, including 153 new deaths' and, year-to-date, 'Since 1 January 2026 and as of 12 July 2026, 1 511 cases, including 153 deaths' -- compared with 32,230 cases and 774 deaths in the equivalent 2025 timeframe (1 January-8 July 2025). This is a later data cutoff (12 July 2026) than WHO's Representative to Sudan's 10 July 2026 Geneva briefing figure (1,330 cases, 114 deaths) and is treated here as the most current published national aggregate.",
       "verification_status": "verified"
     }
   ],
@@ -173,18 +181,18 @@
     "status": "ongoing"
   },
   "id": "sudan-cholera-outbreak-2026",
-  "last_updated": "2026-12-07T09:06:56Z",
+  "last_updated": "2026-12-09T09:05:38Z",
   "name": "Cholera Outbreak — Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-07T09:06:56Z",
+        "at": "2026-12-09T09:05:38Z",
         "layer": "verify",
-        "run_id": "2026-12-07T09-06-56Z-a2e961"
+        "run_id": "2026-12-09T09-05-38Z-b87572"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-07T09-06-56Z-a2e961"
+    "last_run_id": "2026-12-09T09-05-38Z-b87572"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -216,7 +224,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 19 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 20 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

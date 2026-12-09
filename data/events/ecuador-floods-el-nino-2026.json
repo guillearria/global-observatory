@@ -1,0 +1,64 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-09",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-3-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 3 December 2026 states that, per a media report citing Ecuador's National Secretariat for Risk Management (SNGR), the country's El Nino floods have reported 36 deaths and 24 injured people, with 83,346 directly affected people and 27,942 affected families since the red alert was declared. A total of 2,416 adverse events were reported across 24 provinces, 179 cantons and 628 parishes, primarily floods (59.06%), landslides (17.59%) and heavy rainfall (6.37%).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-09",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-13-november-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 13 November 2026 states that, per Ecuador's National Secretariat for Risk Management (SNGR), heavy rain and flooding between 29 August and 13 November 2026 had resulted in 12 deaths and six injuries, with 46,785 affected people including 26,490 severely affected people; 15,200 families were affected, and 20,312 houses were damaged and 93 destroyed.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Niño-driven heavy rain has triggered floods and landslides across the country. PAHO, citing Ecuador's National Secretariat for Risk Management (SNGR), reported on 3 December 2026 that 2,416 adverse events -- mostly floods, landslides and heavy rainfall -- had been recorded across 24 provinces, 179 cantons and 628 parishes since the alert began, killing 36 people, injuring 24 and directly affecting 83,346 people and 27,942 families. Ecuador's National ERFEN Committee has said the strongest impacts are expected to continue into early 2027, and the red alert remains in force.",
+  "event": {
+    "impact": {
+      "deaths": 36,
+      "displaced": 83346,
+      "summary": "PAHO, citing Ecuador's SNGR, reported on 3 December 2026 that since the 29 August nationwide red alert, El Nino-driven floods, landslides and heavy rain have caused 2,416 adverse events across 24 provinces, 179 cantons and 628 parishes, killing 36 people, injuring 24 and directly affecting 83,346 people and 27,942 families. A PAHO report three weeks earlier, on 13 November, had put the toll at 12 deaths, 6 injured and 46,785 affected people (26,490 of them severely affected), with 20,312 houses damaged and 93 destroyed -- showing the toll roughly tripling over three weeks. The red alert remains in force and Ecuador's National ERFEN Committee expects impacts to continue into early 2027."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Ecuador",
+      "lat": -2.19,
+      "lon": -79.89,
+      "region": "Nationwide, concentrated on coastal provinces (Guayas, Manabi, Los Rios, Esmeraldas, El Oro, Santa Elena)"
+    },
+    "occurrence_date": "2026-08-29",
+    "scale": "Nationwide red alert (SNGR Resolution SNGR-238-2026, declared 29 Aug 2026)",
+    "status": "ongoing"
+  },
+  "id": "ecuador-floods-el-nino-2026",
+  "last_updated": "2026-12-09T09:08:23Z",
+  "name": "El Niño Floods & Landslides — Ecuador",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-09T09:08:23Z",
+        "layer": "verify",
+        "run_id": "2026-12-09T09-08-23Z-f71610"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-09T09-08-23Z-f71610"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7398572.0,
+    "impact_rank": 2,
+    "recency_rank": 739857
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

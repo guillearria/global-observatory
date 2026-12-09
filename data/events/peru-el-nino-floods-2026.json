@@ -1,0 +1,64 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-09",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/sites/default/files/2026/11/monitoreo-elnino-informe3-ops-18nov2026-es.pdf",
+      "text": "PAHO's Regional Situation Report #3 on El Niño in the Americas (data cutoff 18 November 2026) states: 'En la costa norte de Peru y en Ecuador, las lluvias intensas generan afectaciones que exigen reforzar la respuesta sanitaria: Peru declaro la emergencia en 1.380 distritos.' Its regional infographic lists official selected death tolls including 'Peru 70, Ecuador 14, Guatemala 23, Chile 13.' The Peru country section states, under previously reported situation: 'El Nino costero con lluvias e inundaciones desde febrero; estados de emergencia por lluvias (893 distritos) y por deficit hidrico (607 distritos); mas de 280 incendios forestales en Cusco al 10 de octubre' and, under public-health impact: 'Al menos 70 fallecidos por lluvias e inundaciones (diciembre de 2025-agosto de 2026) y 5 fallecidos por incendios forestales en Cusco al 10 de octubre.'",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-09",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/sites/default/files/2026/11/monitoreo-elnino-informe3-ops-18nov2026-es.pdf",
+      "text": "The same PAHO report cites Peru's Presidencia de la Republica, Decreto Supremo No. 149-2026-PCM, which 'declara el Estado de Emergencia en varios distritos de algunas provincias de 24 departamentos y de la Provincia Constitucional del Callao, por peligro inminente ante intensas precipitaciones pluviales asociadas al Fenomeno El Nino 2026-2027', published in the Diario Oficial El Peruano on 3 November 2026. It also reports that Peru's ENFEN committee (Comunicado Oficial No. 20-2026, 13 November 2026) 'mantiene la alerta de El Nino costero, que conservaria una magnitud extraordinaria hasta febrero de 2027 y se debilitaria progresivamente hasta julio de 2027', and that Senamhi registered 'nivel inedito' rainfall in Tumbes and Piura in early November, with a field hospital installed and 80 additional beds at the Tumbes regional hospital.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "A coastal El Niño event has brought heavy rain and flooding to Peru's northern coast since February 2026, prompting a series of nationwide states of emergency. PAHO reported on 18 November 2026 that Peru's government had declared a state of emergency in parts of 24 departments and the Constitutional Province of Callao on 3 November, covering 1,380 districts at risk from intense El Niño rainfall, on top of an earlier emergency covering 893 districts for rain and 607 for water deficit. PAHO's official count stands at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco; Peru's national weather service recorded record rainfall in Tumbes and Piura in early November, where a field hospital was installed. Peru's El Niño committee (ENFEN) expects the extraordinary-magnitude event to persist through February 2027.",
+  "event": {
+    "impact": {
+      "deaths": 70,
+      "displaced": null,
+      "summary": "PAHO's Regional Situation Report #3 (18 November 2026) records at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Niño. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall, after an earlier emergency covering 893 districts for rain and 607 for water deficit. Peru's national weather service (Senamhi) recorded record-level rainfall in Tumbes and Piura in early November; the health ministry installed a field hospital and added 80 beds at the regional hospital in Tumbes. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
+    },
+    "live_source_url": "https://www.paho.org/es/temas/fenomeno-nino",
+    "location": {
+      "country": "Peru",
+      "lat": -5.0,
+      "lon": -80.5,
+      "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts across 24 departments nationwide"
+    },
+    "occurrence_date": "2026-02-01",
+    "scale": "Nationwide El Niño emergency; 1,380 districts under rain state of emergency (Supreme Decree 149-2026-PCM, 3 Nov 2026)",
+    "status": "ongoing"
+  },
+  "id": "peru-el-nino-floods-2026",
+  "last_updated": "2026-12-09T09:11:03Z",
+  "name": "El Niño Floods, Rains & Wildfires — Peru",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-09T09:11:03Z",
+        "layer": "verify",
+        "run_id": "2026-12-09T09-11-03Z-3779fc"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-09T09-11-03Z-3779fc"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7396482.0,
+    "impact_rank": 2,
+    "recency_rank": 739648
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}
