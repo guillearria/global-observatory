@@ -35,7 +35,7 @@
     },
     {
       "id": "claim-13",
-      "retrieved_date": "2026-12-08",
+      "retrieved_date": "2026-12-10",
       "source_name": "United Nations",
       "source_url": "https://news.un.org/en/story/2026/12/1168945",
       "text": "UN News (7 December 2026): the UN Commission of Human Rights Experts on the DRC voiced alarm over an escalation of hostilities in South Kivu and deep concern about violence involving armed groups in North Kivu, particularly Rutshuru territory, including alleged deliberate attacks on civilians; clashes between Congolese forces and the M23 armed group have \"forced thousands of people to flee their homes.\" Commission Chair Arnauld Akodjenou said \"Protecting civilians and preventing further human rights violations and abuses cannot wait\" and \"the people of the DRC have suffered enough.\"",
@@ -80,14 +80,22 @@
       "source_url": "https://news.un.org/en/focus/democratic-republic-congo",
       "text": "Re-checked 22 November 2026: UN News's DR Congo topic page lists no item newer than 13 November 2026 (the Cantine-Aloya attack/WFP food-insecurity story already on file) covering Ituri, North Kivu or displacement; its only other November item is a 5 November Ebola-vaccine-trial story. UNHCR's and IOM's own press-release pages (unhcr.org, iom.int) returned HTTP 403 on this check, and reliefweb.int's search also returned HTTP 403, so a press-reported 8 November attack on the Plaine Savo displacement site in Ituri (local civil society figures of 3-5 killed, 15 wounded, among a camp of more than 76,000) and a mid-November ADF attack reported by news agencies at roughly 44 dead could not be confirmed against any accessible allowlisted source and are not treated as verified here.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-un-dec9-adf",
+      "retrieved_date": "2026-12-10",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/story/2026/12/1168970",
+      "text": "UN News (9 December 2026): MONUSCO head James Swan told the Security Council that violence in North Kivu displaced nearly 34,000 people in November, including 5 Ebola patients and more than 1,000 people identified as contacts of infected individuals, and that Allied Democratic Forces (ADF) attacks killed more than 200 civilians in November alone.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Armed-group fighting across North Kivu and Ituri provinces, DR Congo, has displaced tens of thousands since mid-September 2026 and has repeatedly disrupted the region's Ebola response. Fighting in Masisi, North Kivu, has displaced more than 24,000 people since mid-September, while clashes near Djugu in Ituri forced over 3,000 people to flee the Rhoe displacement camp on 27 September. WHO condemned a mid-November attack on Cantine-Aloya, North Kivu, that killed 66 civilians including three health workers; a separate attack near Ituri's Savo Plain displacement site (~70,000 people) trapped 10 health workers, including Ebola responders, until MONUSCO evacuated them on 22 November. On 7 December, the UN Commission of Human Rights Experts on the DRC voiced alarm over renewed Congolese forces-M23 clashes in North Kivu's Rutshuru territory and an escalation in South Kivu, saying thousands more people have been forced to flee.",
+  "description": "Armed-group fighting across North Kivu and Ituri provinces, DR Congo, has displaced tens of thousands since mid-September 2026 and has repeatedly disrupted the region's Ebola response. MONUSCO head James Swan told the UN Security Council on 9 December that ADF attacks killed more than 200 civilians in North Kivu in November alone and that violence there displaced nearly 34,000 people that month, including 5 Ebola patients and over 1,000 contacts of infected people. Earlier fighting in Masisi displaced more than 24,000 people since mid-September, and clashes near Djugu in Ituri forced over 3,000 people to flee the Rhoe camp on 27 September. WHO condemned a mid-November attack on Cantine-Aloya, North Kivu, that killed 66 civilians including three health workers; a separate attack near Ituri's Savo Plain site (~70,000 people) trapped 10 health workers, including Ebola responders, until MONUSCO evacuated them on 22 November. On 7 December, the UN Commission of Human Rights Experts on the DRC voiced alarm over renewed Congolese forces-M23 clashes in Rutshuru and an escalation in South Kivu, saying thousands more have been forced to flee.",
   "event": {
     "impact": {
-      "deaths": 70,
-      "displaced": 27000,
-      "summary": "More than 24,000 people have been displaced by fighting in Masisi, North Kivu, since mid-September, and over 3,000 fled Ituri's Rhoe camp on 27 September. WHO says an attack on Cantine-Aloya, North Kivu, in mid-November killed 66 civilians including three health workers. Fighting near Ituri's Savo Plain displacement site (~70,000 people) trapped 10 health workers, including Ebola responders, until MONUSCO evacuated them on 22 November. WHO has verified more than 87 attacks on healthcare in the DRC since January. WFP warns nearly 29 million people in the DRC face acute food insecurity, projected to reach 30.3 million by mid-2027. On 7 December, the UN Commission of Human Rights Experts on the DRC voiced alarm over renewed Congolese forces-M23 clashes in North Kivu's Rutshuru territory and an escalation in South Kivu, saying thousands more have been forced to flee."
+      "deaths": 200,
+      "displaced": 34000,
+      "summary": "MONUSCO head James Swan told the Security Council on 9 December that Allied Democratic Forces (ADF) attacks killed more than 200 civilians in North Kivu in November alone, and that violence there displaced nearly 34,000 people in November, including 5 Ebola patients and more than 1,000 people identified as contacts of infected individuals. More than 24,000 people were earlier displaced by fighting in Masisi since mid-September, and over 3,000 fled Ituri's Rhoe camp on 27 September. WHO says a mid-November attack on Cantine-Aloya, North Kivu, killed 66 civilians including three health workers; a separate attack near Ituri's Savo Plain displacement site (~70,000 people) trapped 10 health workers, including Ebola responders, until MONUSCO evacuated them on 22 November. WFP warns nearly 29 million people in the DRC face acute food insecurity, projected to reach 30.3 million by mid-2027. On 7 December, the UN Commission of Human Rights Experts on the DRC voiced alarm over renewed Congolese forces-M23 clashes in North Kivu's Rutshuru territory and an escalation in South Kivu, saying thousands more have been forced to flee."
     },
     "live_source_url": "https://news.un.org/en/focus/democratic-republic-congo",
     "location": {
@@ -101,26 +109,30 @@
     "status": "ongoing"
   },
   "id": "drc-north-kivu-ituri-displacement-2026",
-  "last_updated": "2026-12-08T09:09:02Z",
+  "last_updated": "2026-12-10T09:10:38Z",
   "name": "Conflict Displacement Surge — North Kivu & Ituri, DR Congo",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-08T09:09:02Z",
+        "at": "2026-12-10T09:10:38Z",
         "layer": "verify",
-        "run_id": "2026-12-08T09-09-02Z-af0d11"
+        "run_id": "2026-12-10T09-10-38Z-12f8ef"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-08T09-09-02Z-af0d11"
+    "last_run_id": "2026-12-10T09-10-38Z-12f8ef"
   },
   "schema_version": "1.0",
   "sort_keys": {
-    "composite": 7398742.0,
-    "impact_rank": 2,
+    "composite": 7398743.0,
+    "impact_rank": 3,
     "recency_rank": 739874
   },
   "updates": [
+    {
+      "date": "2026-12-09",
+      "text": "MONUSCO head James Swan told the UN Security Council that ADF attacks killed more than 200 civilians in North Kivu in November alone, and that violence there displaced nearly 34,000 people that month, including 5 Ebola patients and over 1,000 contacts of infected people."
+    },
     {
       "date": "2026-12-07",
       "text": "The UN Commission of Human Rights Experts on the DRC voiced alarm over renewed Congolese forces-M23 clashes in North Kivu's Rutshuru territory, deep concern over alleged deliberate attacks on civilians, and an escalation of hostilities in South Kivu; the fighting has \"forced thousands of people to flee their homes.\""
@@ -152,7 +164,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 10 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 11 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
