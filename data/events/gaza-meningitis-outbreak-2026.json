@@ -1,0 +1,64 @@
+{
+  "category": "outbreak",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-11",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/story/2026/12/1168934",
+      "text": "UN News (4 December 2026), reporting WHO's oPt Representative Dr Reinhilde Van De Weerdt speaking in Geneva: more than 570 suspected meningitis cases have been reported in Gaza since mid-October 2026, four times the number in the same period last year ('That's four times more [infections] than last year in the same period'), with three deaths over the same period and babies making up 70% of cases. Van De Weerdt said the surge is 'extremely worrying because meningitis develops very quickly.'",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-11",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/story/2026/12/1168934",
+      "text": "The same UN News report (4 December 2026) states WHO describes Gaza's health system as 'at a breaking point': about 40 hospitals are close to losing fuel due to limits on fuel and spare-parts imports and a lack of funding, WHO spends roughly $1.5 million a month on fuel for health facilities, back-up generators have run continuously for three years, Israel's dual-use policy limits entry of equipment needed for lab analysis to confirm diagnoses, more than 700 people depend on dialysis machines, and, per WHO's latest monitoring report, not a single hospital in Gaza remains fully functional.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "A meningitis outbreak has surged across the Gaza Strip since mid-October 2026, with WHO reporting more than 570 suspected cases and three deaths as of early December — about four times as many infections as the same period last year, with babies making up 70% of cases. WHO's oPt Representative, Dr Reinhilde Van De Weerdt, said the surge is 'extremely worrying because meningitis develops very quickly,' warning that Gaza's health system is 'at a breaking point' as around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional. Limits on importing fuel, spare parts and dual-use equipment are also hampering the laboratory testing needed to confirm diagnoses.",
+  "event": {
+    "impact": {
+      "deaths": 3,
+      "displaced": null,
+      "summary": "WHO reported on 4 December 2026 that Gaza has recorded more than 570 suspected meningitis cases and 3 deaths since mid-October 2026 — about four times the infection rate of the same period last year — with babies accounting for 70% of cases. WHO's oPt Representative Dr Reinhilde Van De Weerdt called the health system 'at a breaking point': around 40 hospitals are close to losing fuel (WHO spends about $1.5 million a month on fuel for health facilities), backup generators have run continuously for three years, and no hospital in Gaza remains fully functional. Restrictions on fuel, spare parts and dual-use equipment imports are also hampering lab confirmation of cases, and more than 700 people depend on dialysis machines."
+    },
+    "live_source_url": "https://www.who.int/countries/pse",
+    "location": {
+      "country": "Palestine",
+      "lat": 31.42,
+      "lon": 34.37,
+      "region": "Gaza Strip"
+    },
+    "occurrence_date": "2026-10-15",
+    "scale": "570+ suspected cases since mid-October 2026, ~4x last year's rate",
+    "status": "ongoing"
+  },
+  "id": "gaza-meningitis-outbreak-2026",
+  "last_updated": "2026-12-11T09:12:08Z",
+  "name": "Meningitis Outbreak — Gaza Strip",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-11T09:12:08Z",
+        "layer": "verify",
+        "run_id": "2026-12-11T09-12-08Z-a7d9f3"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-11T09-12-08Z-a7d9f3"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399041.0,
+    "impact_rank": 1,
+    "recency_rank": 739904
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

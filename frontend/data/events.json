@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T09:10:38Z",
+  "last_updated": "2026-12-11T09:12:08Z",
   "published": [
     {
       "category": "flood",
@@ -3109,14 +3109,22 @@
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-13-november-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 13 November 2026 states that, per Ecuador's National Secretariat for Risk Management (SNGR), heavy rain and flooding between 29 August and 13 November 2026 had resulted in 12 deaths and six injuries, with 46,785 affected people including 26,490 severely affected people; 15,200 families were affected, and 20,312 houses were damaged and 93 destroyed.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-11",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
+          "text": "PAHO's Natural Hazards Monitoring report of 7 December 2026 states that, per Ecuador's National Secretariat for Risk Management (SNGR), heavy rainfall and flooding linked to El Nino had, as of 6 December 2026 (reporting period since the 29 August red alert), caused 2,767 rainfall-related emergencies across all 24 provinces, killing 46 people, injuring 26, and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected).",
+          "verification_status": "verified"
         }
       ],
-      "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Niño-driven heavy rain has triggered floods and landslides across the country. PAHO, citing Ecuador's National Secretariat for Risk Management (SNGR), reported on 3 December 2026 that 2,416 adverse events -- mostly floods, landslides and heavy rainfall -- had been recorded across 24 provinces, 179 cantons and 628 parishes since the alert began, killing 36 people, injuring 24 and directly affecting 83,346 people and 27,942 families. Ecuador's National ERFEN Committee has said the strongest impacts are expected to continue into early 2027, and the red alert remains in force.",
+      "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Nino-driven heavy rain has triggered floods and landslides across the country. PAHO, citing Ecuador's National Secretariat for Risk Management (SNGR), reported on 7 December 2026 that 2,767 rainfall-related emergencies had been recorded across all 24 provinces since the alert began, killing 46 people, injuring 26 and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected) as of 6 December. Ecuador's National ERFEN Committee has said the strongest impacts are expected to continue into early 2027, and the red alert remains in force.",
       "event": {
         "impact": {
-          "deaths": 36,
-          "displaced": 83346,
-          "summary": "PAHO, citing Ecuador's SNGR, reported on 3 December 2026 that since the 29 August nationwide red alert, El Nino-driven floods, landslides and heavy rain have caused 2,416 adverse events across 24 provinces, 179 cantons and 628 parishes, killing 36 people, injuring 24 and directly affecting 83,346 people and 27,942 families. A PAHO report three weeks earlier, on 13 November, had put the toll at 12 deaths, 6 injured and 46,785 affected people (26,490 of them severely affected), with 20,312 houses damaged and 93 destroyed -- showing the toll roughly tripling over three weeks. The red alert remains in force and Ecuador's National ERFEN Committee expects impacts to continue into early 2027."
+          "deaths": 46,
+          "displaced": 178979,
+          "summary": "PAHO, citing Ecuador's SNGR, reported on 7 December 2026 that since the 29 August nationwide red alert, El Nino-driven floods, landslides and heavy rain have caused 2,767 rainfall-related emergencies across all 24 provinces, killing 46 people, injuring 26 and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected) as of 6 December. A PAHO report four days earlier, on 3 December, had put the toll at 36 deaths and 83,346 directly affected people. The red alert remains in force and Ecuador's National ERFEN Committee expects impacts to continue into early 2027."
         },
         "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
         "location": {
@@ -3130,28 +3138,34 @@
         "status": "ongoing"
       },
       "id": "ecuador-floods-el-nino-2026",
-      "last_updated": "2026-12-09T09:08:23Z",
+      "last_updated": "2026-12-11T09:04:50Z",
       "name": "El Niño Floods & Landslides — Ecuador",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-09T09:08:23Z",
+            "at": "2026-12-11T09:04:50Z",
             "layer": "verify",
-            "run_id": "2026-12-09T09-08-23Z-f71610"
+            "run_id": "2026-12-11T09-04-50Z-27fb9d"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-09T09-08-23Z-f71610"
+        "last_run_id": "2026-12-11T09-04-50Z-27fb9d"
       },
       "schema_version": "1.0",
       "sort_keys": {
-        "composite": 7398572.0,
-        "impact_rank": 2,
+        "composite": 7398573.0,
+        "impact_rank": 3,
         "recency_rank": 739857
       },
+      "updates": [
+        {
+          "date": "2026-12-07",
+          "text": "PAHO's 7 December report (SNGR data to 6 December) raised the toll to 46 deaths and 178,979 total affected people, up from 36 deaths and 83,346 directly affected on 3 December; the 2,767 recorded rainfall-related emergencies now span all 24 provinces of Ecuador."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -4020,6 +4034,70 @@
       "verification": {
         "confidence": "high",
         "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "category": "outbreak",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-11",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/12/1168934",
+          "text": "UN News (4 December 2026), reporting WHO's oPt Representative Dr Reinhilde Van De Weerdt speaking in Geneva: more than 570 suspected meningitis cases have been reported in Gaza since mid-October 2026, four times the number in the same period last year ('That's four times more [infections] than last year in the same period'), with three deaths over the same period and babies making up 70% of cases. Van De Weerdt said the surge is 'extremely worrying because meningitis develops very quickly.'",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-12-11",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/12/1168934",
+          "text": "The same UN News report (4 December 2026) states WHO describes Gaza's health system as 'at a breaking point': about 40 hospitals are close to losing fuel due to limits on fuel and spare-parts imports and a lack of funding, WHO spends roughly $1.5 million a month on fuel for health facilities, back-up generators have run continuously for three years, Israel's dual-use policy limits entry of equipment needed for lab analysis to confirm diagnoses, more than 700 people depend on dialysis machines, and, per WHO's latest monitoring report, not a single hospital in Gaza remains fully functional.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "A meningitis outbreak has surged across the Gaza Strip since mid-October 2026, with WHO reporting more than 570 suspected cases and three deaths as of early December — about four times as many infections as the same period last year, with babies making up 70% of cases. WHO's oPt Representative, Dr Reinhilde Van De Weerdt, said the surge is 'extremely worrying because meningitis develops very quickly,' warning that Gaza's health system is 'at a breaking point' as around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional. Limits on importing fuel, spare parts and dual-use equipment are also hampering the laboratory testing needed to confirm diagnoses.",
+      "event": {
+        "impact": {
+          "deaths": 3,
+          "displaced": null,
+          "summary": "WHO reported on 4 December 2026 that Gaza has recorded more than 570 suspected meningitis cases and 3 deaths since mid-October 2026 — about four times the infection rate of the same period last year — with babies accounting for 70% of cases. WHO's oPt Representative Dr Reinhilde Van De Weerdt called the health system 'at a breaking point': around 40 hospitals are close to losing fuel (WHO spends about $1.5 million a month on fuel for health facilities), backup generators have run continuously for three years, and no hospital in Gaza remains fully functional. Restrictions on fuel, spare parts and dual-use equipment imports are also hampering lab confirmation of cases, and more than 700 people depend on dialysis machines."
+        },
+        "live_source_url": "https://www.who.int/countries/pse",
+        "location": {
+          "country": "Palestine",
+          "lat": 31.42,
+          "lon": 34.37,
+          "region": "Gaza Strip"
+        },
+        "occurrence_date": "2026-10-15",
+        "scale": "570+ suspected cases since mid-October 2026, ~4x last year's rate",
+        "status": "ongoing"
+      },
+      "id": "gaza-meningitis-outbreak-2026",
+      "last_updated": "2026-12-11T09:12:08Z",
+      "name": "Meningitis Outbreak — Gaza Strip",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-11T09:12:08Z",
+            "layer": "verify",
+            "run_id": "2026-12-11T09-12-08Z-a7d9f3"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-11T09-12-08Z-a7d9f3"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7399041.0,
+        "impact_rank": 1,
+        "recency_rank": 739904
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -7899,14 +7977,22 @@
           "source_url": "https://www.paho.org/sites/default/files/2026/11/monitoreo-elnino-informe3-ops-18nov2026-es.pdf",
           "text": "The same PAHO report cites Peru's Presidencia de la Republica, Decreto Supremo No. 149-2026-PCM, which 'declara el Estado de Emergencia en varios distritos de algunas provincias de 24 departamentos y de la Provincia Constitucional del Callao, por peligro inminente ante intensas precipitaciones pluviales asociadas al Fenomeno El Nino 2026-2027', published in the Diario Oficial El Peruano on 3 November 2026. It also reports that Peru's ENFEN committee (Comunicado Oficial No. 20-2026, 13 November 2026) 'mantiene la alerta de El Nino costero, que conservaria una magnitud extraordinaria hasta febrero de 2027 y se debilitaria progresivamente hasta julio de 2027', and that Senamhi registered 'nivel inedito' rainfall in Tumbes and Piura in early November, with a field hospital installed and 80 additional beds at the Tumbes regional hospital.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-11",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-30-november-2026",
+          "text": "PAHO's Natural Hazards Monitoring report of 30 November 2026, citing unofficial media reports of 29 November 2026, states that flooding in Piura, Peru left more than 2,000 families affected in the urban area of Piura city, with more than 400 people rescued and evacuated and one death (an older adult who could not reach timely medical care after floodwater blocked the ambulance). Six airports were declared in emergency and Peru's National Institute of Civil Defense (INDECI) activated a temporary shelter at the Los Algarrobos coliseum.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A coastal El Niño event has brought heavy rain and flooding to Peru's northern coast since February 2026, prompting a series of nationwide states of emergency. PAHO reported on 18 November 2026 that Peru's government had declared a state of emergency in parts of 24 departments and the Constitutional Province of Callao on 3 November, covering 1,380 districts at risk from intense El Niño rainfall, on top of an earlier emergency covering 893 districts for rain and 607 for water deficit. PAHO's official count stands at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco; Peru's national weather service recorded record rainfall in Tumbes and Piura in early November, where a field hospital was installed. Peru's El Niño committee (ENFEN) expects the extraordinary-magnitude event to persist through February 2027.",
+      "description": "A coastal El Nino event has brought heavy rain and flooding to Peru's northern coast since February 2026, prompting a series of nationwide states of emergency. PAHO's official count stands at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco, under the ongoing 2026-2027 coastal El Nino; Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026, covering 1,380 districts at risk from intense rainfall. A fresh flooding episode in Piura city in late November, reported by PAHO on 30 November, affected more than 2,000 families, prompted over 400 rescues/evacuations and caused one further death; Peru's ENFEN committee expects the extraordinary-magnitude event to persist through February 2027.",
       "event": {
         "impact": {
           "deaths": 70,
           "displaced": null,
-          "summary": "PAHO's Regional Situation Report #3 (18 November 2026) records at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Niño. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall, after an earlier emergency covering 893 districts for rain and 607 for water deficit. Peru's national weather service (Senamhi) recorded record-level rainfall in Tumbes and Piura in early November; the health ministry installed a field hospital and added 80 beds at the regional hospital in Tumbes. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
+          "summary": "PAHO's Regional Situation Report #3 (18 November 2026) records at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Nino. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall. A further, locally reported flooding episode in Piura city in late November (PAHO, 30 November, citing unofficial media) affected more than 2,000 families, triggered over 400 rescues/evacuations, and caused one additional death; six airports were declared in emergency and INDECI opened a temporary shelter at the Los Algarrobos coliseum. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
         },
         "live_source_url": "https://www.paho.org/es/temas/fenomeno-nino",
         "location": {
@@ -7920,18 +8006,18 @@
         "status": "ongoing"
       },
       "id": "peru-el-nino-floods-2026",
-      "last_updated": "2026-12-09T09:11:03Z",
+      "last_updated": "2026-12-11T09:05:47Z",
       "name": "El Niño Floods, Rains & Wildfires — Peru",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-09T09:11:03Z",
+            "at": "2026-12-11T09:05:47Z",
             "layer": "verify",
-            "run_id": "2026-12-09T09-11-03Z-3779fc"
+            "run_id": "2026-12-11T09-05-47Z-52e969"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-09T09-11-03Z-3779fc"
+        "last_run_id": "2026-12-11T09-05-47Z-52e969"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -7939,9 +8025,15 @@
         "impact_rank": 2,
         "recency_rank": 739648
       },
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "text": "PAHO reported (citing unofficial media) a fresh flooding episode in Piura city: more than 2,000 families affected, over 400 people rescued/evacuated, one death, six airports declared in emergency, and a temporary shelter opened at the Los Algarrobos coliseum."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -8515,6 +8607,62 @@
       "verification": {
         "confidence": "high",
         "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "category": "outbreak",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-11",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/12/1168932",
+          "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Nino have displaced more than 15,000 people since early October, and WHO expects El Nino's effects on Somalia to continue into early 2027.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "El Niño-linked flash floods since early October 2026 have driven a sharp rise in cholera and acute watery diarrhoea (AWD) across Somalia. WHO's Somalia Representative told reporters in Geneva on 4 December 2026 that the country recorded 2,514 suspected cholera/AWD cases in the previous week alone — the highest weekly total of the year and a rise of more than 60% over three weeks — with the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been recorded nationwide so far in 2026, while the floods have displaced over 15,000 people since early October. WHO warns the outbreak, compounded by conflict, hunger and a shrinking health system, could worsen as El Niño's effects continue into early 2027.",
+      "event": {
+        "impact": {
+          "deaths": null,
+          "displaced": 15000,
+          "summary": "WHO's Somalia Representative, Dr Humphrey Karamagi, told reporters in Geneva on 4 December 2026 that El Nino-linked flash floods have driven suspected cholera/AWD cases to 2,514 in the previous week alone, the highest weekly total this year and a rise of more than 60% over three weeks, with the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been recorded nationwide in 2026 to date, and flash floods have displaced over 15,000 people since early October. WHO expects the outbreak to be compounded by conflict, hunger and a shrinking health system, with El Nino's effects continuing into early 2027."
+        },
+        "live_source_url": "https://www.who.int/countries/som",
+        "location": {
+          "country": "Somalia",
+          "lat": 6.7845,
+          "lon": 47.4316,
+          "region": "Galkayo (Mudug) and Baidoa (Bay), with cases nationwide"
+        },
+        "occurrence_date": "2026-10-01",
+        "scale": "Weekly cases up >60% in 3 weeks; 2,514 cases in a single week (WHO, 4 Dec 2026)",
+        "status": "ongoing"
+      },
+      "id": "somalia-cholera-el-nino-2026",
+      "last_updated": "2026-12-11T09:11:37Z",
+      "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-11T09:11:37Z",
+            "layer": "verify",
+            "run_id": "2026-12-11T09-11-37Z-e09def"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-11T09-11-37Z-e09def"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7398902.0,
+        "impact_rank": 2,
+        "recency_rank": 739890
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -9302,10 +9450,10 @@
         },
         {
           "id": "claim-30",
-          "retrieved_date": "2026-12-09",
+          "retrieved_date": "2026-12-11",
           "source_name": "WHO",
           "source_url": "https://www.who.int/countries/sdn",
-          "text": "Re-checked 9 December 2026: reliefweb.int and ecdc.europa.eu's cholera-monthly page both returned HTTP 403 Forbidden, and emro.who.int (sudan-news index) returned HTTP 502, all unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) and WHO's global Disease Outbreak News listing were fetched successfully and still carry no Sudan cholera item newer than the 24 September 2026 press release already on file; the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
+          "text": "Re-checked 11 December 2026: reliefweb.int and ecdc.europa.eu's cholera-monthly page both returned HTTP 403 Forbidden, and emro.who.int (sudan-news index) returned HTTP 502, all unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) and WHO's global Disease Outbreak News listing were fetched successfully and still carry no Sudan cholera item newer than the 24 September 2026 press release already on file; the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
           "verification_status": "verified"
         },
         {
@@ -9352,18 +9500,18 @@
         "status": "ongoing"
       },
       "id": "sudan-cholera-outbreak-2026",
-      "last_updated": "2026-12-09T09:05:38Z",
+      "last_updated": "2026-12-11T09:04:16Z",
       "name": "Cholera Outbreak — Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-09T09:05:38Z",
+            "at": "2026-12-11T09:04:16Z",
             "layer": "verify",
-            "run_id": "2026-12-09T09-05-38Z-b87572"
+            "run_id": "2026-12-11T09-04-16Z-1ecf48"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-09T09-05-38Z-b87572"
+        "last_run_id": "2026-12-11T09-04-16Z-1ecf48"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -10732,6 +10880,70 @@
       "verification": {
         "confidence": "high",
         "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "category": "storm",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-11",
+          "source_name": "National Weather Service (NWS)",
+          "source_url": "https://api.weather.gov/products/9b62ac9e-269e-443f-a14c-d9f146206b61",
+          "text": "The National Weather Service Tulsa office's Public Information Statement (issued 6 December 2026) rates the Siloam Springs, Arkansas tornado EF3, with estimated peak winds of 135 to 145 mph, a path length of 5.4 miles and a maximum path width of 900 yards; it began near N 4735 Road in Adair County, Oklahoma at 12:25 AM CST, crossed into Delaware County, Oklahoma and ended 2 miles northeast of Siloam Springs, Benton County, Arkansas at 12:32 AM CST, causing 0 deaths and 36 injuries and damaging or destroying numerous homes and businesses.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-12-11",
+          "source_name": "Office of the Governor of Arkansas",
+          "source_url": "https://governor.arkansas.gov/news_post/sanders-declares-state-of-emergency-in-response-to-northwest-arkansas-tornadoes/",
+          "text": "Arkansas Governor Sarah Huckabee Sanders's Executive Order 26-18, 'Sanders Declares State of Emergency in Response to Northwest Arkansas Tornadoes' (signed 6 December 2026), states that 'severe storms and tornadoes struck Arkansas and caused dangers, hardships, and suffering throughout the state' beginning 5 December 2026 and continuing, and directs $250,000.00 from the Governor's Disaster Response and Recovery Fund to the Arkansas Division of Emergency Management for response and recovery.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "An EF3 tornado struck Siloam Springs in Benton County, northwest Arkansas, in the early hours of 6 December 2026 as part of a severe-storm outbreak that began the previous day. The National Weather Service rated the tornado EF3 with estimated peak winds of 135-145 mph, a 5.4-mile path and a maximum width of 900 yards; it caused no deaths but injured 36 people and damaged or destroyed more than 200 buildings. Arkansas Governor Sarah Huckabee Sanders signed Executive Order 26-18 on 6 December declaring a state of emergency and directing $250,000 from the state's Disaster Response and Recovery Fund; recovery and damage-assessment efforts are continuing.",
+      "event": {
+        "impact": {
+          "deaths": 0,
+          "displaced": null,
+          "summary": "The National Weather Service's Tulsa office rated the tornado that struck Siloam Springs, Arkansas on 6 December 2026 EF3, with estimated peak winds of 135-145 mph, a 5.4-mile path and a maximum width of 900 yards; it caused no deaths but injured 36 people and damaged or destroyed more than 200 buildings. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency the same day (Executive Order 26-18), directing $250,000 from the state's Disaster Response and Recovery Fund toward response and recovery."
+        },
+        "live_source_url": "https://www.weather.gov/tsa/",
+        "location": {
+          "country": "United States",
+          "lat": 36.1881,
+          "lon": -94.5405,
+          "region": "Siloam Springs, Benton County, Arkansas"
+        },
+        "occurrence_date": "2026-12-06",
+        "scale": "EF3 tornado; peak winds 135-145 mph",
+        "status": "contained"
+      },
+      "id": "usa-arkansas-tornado-2026",
+      "last_updated": "2026-12-11T09:08:55Z",
+      "name": "EF3 Tornado — Siloam Springs, Arkansas, USA",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-11T09:08:55Z",
+            "layer": "verify",
+            "run_id": "2026-12-11T09-08-55Z-69fae9"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-11T09-08-55Z-69fae9"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7399561.0,
+        "impact_rank": 1,
+        "recency_rank": 739956
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },

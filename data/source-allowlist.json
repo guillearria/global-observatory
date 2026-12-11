@@ -333,6 +333,12 @@
     },
     {
       "category": "event",
+      "domain": "governor.arkansas.gov",
+      "justification": "The Office of the Governor of Arkansas is the US state executive agency that issues the state's official executive orders declaring states of emergency and authorizing disaster-recovery funding; the same institutional tier as governor.wa.gov, gov.nv.gov, governor.hawaii.gov, governor.wv.gov and in.gov, already allowlisted for other US state governments' own emergency declarations.",
+      "label": "Office of the Governor of Arkansas"
+    },
+    {
+      "category": "event",
       "domain": "jma.go.jp",
       "justification": "Japan's Meteorological Agency is the sole legal issuer, under Japan's Meteorological Service Act, of the country's official volcanic alert levels (funka keikai level) and real-time volcanic-activity status reports for all of Japan's active volcanoes; it is the same institutional tier as USGS for US volcanic hazard data and Indonesia's already-allowlisted Badan Geologi/PVMBG, and neither of Japan's existing allowlist entries (fdma.go.jp for disaster-response casualties, mlit.go.jp for infrastructure) covers volcanic alert-level determinations, which only JMA publishes (including via its data.jma.go.jp live volcanic-activity subdomain).",
       "label": "Japan Meteorological Agency (JMA)"

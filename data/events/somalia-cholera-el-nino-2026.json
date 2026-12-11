@@ -1,0 +1,56 @@
+{
+  "category": "outbreak",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-11",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/story/2026/12/1168932",
+      "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Nino have displaced more than 15,000 people since early October, and WHO expects El Nino's effects on Somalia to continue into early 2027.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "El Niño-linked flash floods since early October 2026 have driven a sharp rise in cholera and acute watery diarrhoea (AWD) across Somalia. WHO's Somalia Representative told reporters in Geneva on 4 December 2026 that the country recorded 2,514 suspected cholera/AWD cases in the previous week alone — the highest weekly total of the year and a rise of more than 60% over three weeks — with the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been recorded nationwide so far in 2026, while the floods have displaced over 15,000 people since early October. WHO warns the outbreak, compounded by conflict, hunger and a shrinking health system, could worsen as El Niño's effects continue into early 2027.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": 15000,
+      "summary": "WHO's Somalia Representative, Dr Humphrey Karamagi, told reporters in Geneva on 4 December 2026 that El Nino-linked flash floods have driven suspected cholera/AWD cases to 2,514 in the previous week alone, the highest weekly total this year and a rise of more than 60% over three weeks, with the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been recorded nationwide in 2026 to date, and flash floods have displaced over 15,000 people since early October. WHO expects the outbreak to be compounded by conflict, hunger and a shrinking health system, with El Nino's effects continuing into early 2027."
+    },
+    "live_source_url": "https://www.who.int/countries/som",
+    "location": {
+      "country": "Somalia",
+      "lat": 6.7845,
+      "lon": 47.4316,
+      "region": "Galkayo (Mudug) and Baidoa (Bay), with cases nationwide"
+    },
+    "occurrence_date": "2026-10-01",
+    "scale": "Weekly cases up >60% in 3 weeks; 2,514 cases in a single week (WHO, 4 Dec 2026)",
+    "status": "ongoing"
+  },
+  "id": "somalia-cholera-el-nino-2026",
+  "last_updated": "2026-12-11T09:11:37Z",
+  "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-11T09:11:37Z",
+        "layer": "verify",
+        "run_id": "2026-12-11T09-11-37Z-e09def"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-11T09-11-37Z-e09def"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7398902.0,
+    "impact_rank": 2,
+    "recency_rank": 739890
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

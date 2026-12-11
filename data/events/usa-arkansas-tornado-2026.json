@@ -1,0 +1,64 @@
+{
+  "category": "storm",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-11",
+      "source_name": "National Weather Service (NWS)",
+      "source_url": "https://api.weather.gov/products/9b62ac9e-269e-443f-a14c-d9f146206b61",
+      "text": "The National Weather Service Tulsa office's Public Information Statement (issued 6 December 2026) rates the Siloam Springs, Arkansas tornado EF3, with estimated peak winds of 135 to 145 mph, a path length of 5.4 miles and a maximum path width of 900 yards; it began near N 4735 Road in Adair County, Oklahoma at 12:25 AM CST, crossed into Delaware County, Oklahoma and ended 2 miles northeast of Siloam Springs, Benton County, Arkansas at 12:32 AM CST, causing 0 deaths and 36 injuries and damaging or destroying numerous homes and businesses.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-11",
+      "source_name": "Office of the Governor of Arkansas",
+      "source_url": "https://governor.arkansas.gov/news_post/sanders-declares-state-of-emergency-in-response-to-northwest-arkansas-tornadoes/",
+      "text": "Arkansas Governor Sarah Huckabee Sanders's Executive Order 26-18, 'Sanders Declares State of Emergency in Response to Northwest Arkansas Tornadoes' (signed 6 December 2026), states that 'severe storms and tornadoes struck Arkansas and caused dangers, hardships, and suffering throughout the state' beginning 5 December 2026 and continuing, and directs $250,000.00 from the Governor's Disaster Response and Recovery Fund to the Arkansas Division of Emergency Management for response and recovery.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "An EF3 tornado struck Siloam Springs in Benton County, northwest Arkansas, in the early hours of 6 December 2026 as part of a severe-storm outbreak that began the previous day. The National Weather Service rated the tornado EF3 with estimated peak winds of 135-145 mph, a 5.4-mile path and a maximum width of 900 yards; it caused no deaths but injured 36 people and damaged or destroyed more than 200 buildings. Arkansas Governor Sarah Huckabee Sanders signed Executive Order 26-18 on 6 December declaring a state of emergency and directing $250,000 from the state's Disaster Response and Recovery Fund; recovery and damage-assessment efforts are continuing.",
+  "event": {
+    "impact": {
+      "deaths": 0,
+      "displaced": null,
+      "summary": "The National Weather Service's Tulsa office rated the tornado that struck Siloam Springs, Arkansas on 6 December 2026 EF3, with estimated peak winds of 135-145 mph, a 5.4-mile path and a maximum width of 900 yards; it caused no deaths but injured 36 people and damaged or destroyed more than 200 buildings. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency the same day (Executive Order 26-18), directing $250,000 from the state's Disaster Response and Recovery Fund toward response and recovery."
+    },
+    "live_source_url": "https://www.weather.gov/tsa/",
+    "location": {
+      "country": "United States",
+      "lat": 36.1881,
+      "lon": -94.5405,
+      "region": "Siloam Springs, Benton County, Arkansas"
+    },
+    "occurrence_date": "2026-12-06",
+    "scale": "EF3 tornado; peak winds 135-145 mph",
+    "status": "contained"
+  },
+  "id": "usa-arkansas-tornado-2026",
+  "last_updated": "2026-12-11T09:08:55Z",
+  "name": "EF3 Tornado — Siloam Springs, Arkansas, USA",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-11T09:08:55Z",
+        "layer": "verify",
+        "run_id": "2026-12-11T09-08-55Z-69fae9"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-11T09-08-55Z-69fae9"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399561.0,
+    "impact_rank": 1,
+    "recency_rank": 739956
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

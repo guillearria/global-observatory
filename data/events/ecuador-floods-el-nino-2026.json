@@ -16,14 +16,22 @@
       "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-13-november-2026",
       "text": "PAHO's Natural Hazards Monitoring report of 13 November 2026 states that, per Ecuador's National Secretariat for Risk Management (SNGR), heavy rain and flooding between 29 August and 13 November 2026 had resulted in 12 deaths and six injuries, with 46,785 affected people including 26,490 severely affected people; 15,200 families were affected, and 20,312 houses were damaged and 93 destroyed.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-11",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 7 December 2026 states that, per Ecuador's National Secretariat for Risk Management (SNGR), heavy rainfall and flooding linked to El Nino had, as of 6 December 2026 (reporting period since the 29 August red alert), caused 2,767 rainfall-related emergencies across all 24 provinces, killing 46 people, injuring 26, and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected).",
+      "verification_status": "verified"
     }
   ],
-  "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Niño-driven heavy rain has triggered floods and landslides across the country. PAHO, citing Ecuador's National Secretariat for Risk Management (SNGR), reported on 3 December 2026 that 2,416 adverse events -- mostly floods, landslides and heavy rainfall -- had been recorded across 24 provinces, 179 cantons and 628 parishes since the alert began, killing 36 people, injuring 24 and directly affecting 83,346 people and 27,942 families. Ecuador's National ERFEN Committee has said the strongest impacts are expected to continue into early 2027, and the red alert remains in force.",
+  "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Nino-driven heavy rain has triggered floods and landslides across the country. PAHO, citing Ecuador's National Secretariat for Risk Management (SNGR), reported on 7 December 2026 that 2,767 rainfall-related emergencies had been recorded across all 24 provinces since the alert began, killing 46 people, injuring 26 and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected) as of 6 December. Ecuador's National ERFEN Committee has said the strongest impacts are expected to continue into early 2027, and the red alert remains in force.",
   "event": {
     "impact": {
-      "deaths": 36,
-      "displaced": 83346,
-      "summary": "PAHO, citing Ecuador's SNGR, reported on 3 December 2026 that since the 29 August nationwide red alert, El Nino-driven floods, landslides and heavy rain have caused 2,416 adverse events across 24 provinces, 179 cantons and 628 parishes, killing 36 people, injuring 24 and directly affecting 83,346 people and 27,942 families. A PAHO report three weeks earlier, on 13 November, had put the toll at 12 deaths, 6 injured and 46,785 affected people (26,490 of them severely affected), with 20,312 houses damaged and 93 destroyed -- showing the toll roughly tripling over three weeks. The red alert remains in force and Ecuador's National ERFEN Committee expects impacts to continue into early 2027."
+      "deaths": 46,
+      "displaced": 178979,
+      "summary": "PAHO, citing Ecuador's SNGR, reported on 7 December 2026 that since the 29 August nationwide red alert, El Nino-driven floods, landslides and heavy rain have caused 2,767 rainfall-related emergencies across all 24 provinces, killing 46 people, injuring 26 and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected) as of 6 December. A PAHO report four days earlier, on 3 December, had put the toll at 36 deaths and 83,346 directly affected people. The red alert remains in force and Ecuador's National ERFEN Committee expects impacts to continue into early 2027."
     },
     "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
     "location": {
@@ -37,28 +45,34 @@
     "status": "ongoing"
   },
   "id": "ecuador-floods-el-nino-2026",
-  "last_updated": "2026-12-09T09:08:23Z",
+  "last_updated": "2026-12-11T09:04:50Z",
   "name": "El Niño Floods & Landslides — Ecuador",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-09T09:08:23Z",
+        "at": "2026-12-11T09:04:50Z",
         "layer": "verify",
-        "run_id": "2026-12-09T09-08-23Z-f71610"
+        "run_id": "2026-12-11T09-04-50Z-27fb9d"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-09T09-08-23Z-f71610"
+    "last_run_id": "2026-12-11T09-04-50Z-27fb9d"
   },
   "schema_version": "1.0",
   "sort_keys": {
-    "composite": 7398572.0,
-    "impact_rank": 2,
+    "composite": 7398573.0,
+    "impact_rank": 3,
     "recency_rank": 739857
   },
+  "updates": [
+    {
+      "date": "2026-12-07",
+      "text": "PAHO's 7 December report (SNGR data to 6 December) raised the toll to 46 deaths and 178,979 total affected people, up from 36 deaths and 83,346 directly affected on 3 December; the 2,767 recorded rainfall-related emergencies now span all 24 provinces of Ecuador."
+    }
+  ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
