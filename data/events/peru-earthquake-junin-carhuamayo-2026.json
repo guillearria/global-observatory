@@ -1,0 +1,72 @@
+{
+  "category": "earthquake",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-12",
+      "source_name": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ucfm.geojson",
+      "text": "USGS recorded a magnitude 6.7 (Mww) earthquake on 21 November 2026 at 00:09:21 UTC (20 November local time), located 7 km ENE of Carhuamayo, Peru (10.8924S, 75.9648W) at a depth of 125 km. USGS's PAGER system assessed a Green shaking-impact alert (ShakeMap maximum MMI about 5.5), and the event's DYFI reports recorded a maximum intensity of 5.6 from 151 responses.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-12",
+      "source_name": "El Peruano (Official Gazette of Peru)",
+      "source_url": "https://busquedas.elperuano.pe/dispositivo/EX/2577230-1",
+      "text": "Peru's official gazette El Peruano published Decreto Supremo N° 155-2026-PCM on 22 November 2026, declaring a state of emergency for 60 calendar days across 21 districts in 8 provinces of the Huánuco, Junín and Pasco regions, following the 20-21 November 2026 earthquakes in Junín. The decree is based on INDECI's Informe Situacional N° 000055-2026-INDECI/DIRES, which found the response capacity of the three regional governments exceeded and classified the event as a level-4 emergency; it cites damage to homes, educational infrastructure, transport infrastructure and public buildings without quantifying a casualty or damage total.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-12",
+      "source_name": "Rio Times Online",
+      "source_url": "https://www.riotimesonline.com/peru-emergency-21-districts-quake-decree-155-2026/",
+      "text": "News reports (Rio Times, citing INDECI's preliminary assessment) put the toll at one death (a truck driver struck by falling rocks) and 15 people injured, with 152 homes left uninhabitable across five regions of Peru following the 20-21 November 2026 Junín earthquakes. Peru's official gazette El Peruano separately reported 22 uninhabitable homes and 105 affected in its own coverage of the decree, indicating the damage count was still being finalized at the time of the declaration.",
+      "verification_status": "unverified"
+    }
+  ],
+  "description": "A magnitude 6.7 earthquake struck near Carhuamayo in Peru's Junín Region on 20–21 November 2026, with USGS locating the epicenter 7 km ENE of Carhuamayo at a depth of 125 km. Peru's government declared a 60-day state of emergency across 21 districts in Huánuco, Junín and Pasco after INDECI assessed the regional governments' response capacity as exceeded. News reports citing INDECI's preliminary figures put the toll at one death and 15 people injured, with over 150 homes left uninhabitable; the official decree itself does not quantify casualties or damage. USGS rated the shaking impact Green (low expected impact), and aftershocks continued into 22 November.",
+  "event": {
+    "impact": {
+      "deaths": 1,
+      "displaced": null,
+      "summary": "Peru declared a 60-day state of emergency across 21 districts in Huánuco, Junín and Pasco after the 20–21 November earthquakes, with INDECI assessing regional response capacity as exceeded. News reports citing INDECI's preliminary figures put the toll at one death and about 15 injured, with over 150 homes left uninhabitable across the affected regions; the official decree does not itself quantify casualties or damage. USGS rated the event a Green PAGER alert (low expected impact)."
+    },
+    "live_source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm/executive",
+    "location": {
+      "country": "Peru",
+      "lat": -10.8924,
+      "lon": -75.9648,
+      "region": "Carhuamayo, Junín Region (also affecting Huánuco and Pasco Regions)"
+    },
+    "occurrence_date": "2026-11-20",
+    "scale": "M6.7; USGS PAGER Green; Peru Level-4 emergency (DS 155-2026-PCM)",
+    "status": "ongoing"
+  },
+  "id": "peru-earthquake-junin-carhuamayo-2026",
+  "last_updated": "2026-12-12T09:11:02Z",
+  "name": "M6.7 Earthquake, Carhuamayo, Junín, Peru",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-12T09:11:02Z",
+        "layer": "verify",
+        "run_id": "2026-12-12T09-11-02Z-334a43"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-12T09-11-02Z-334a43"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399401.0,
+    "impact_rank": 1,
+    "recency_rank": 739940
+  },
+  "verification": {
+    "confidence": "medium",
+    "notes": "gate: 2 verified, 0 disputed, 1 unverified -> partial",
+    "status": "partial"
+  }
+}

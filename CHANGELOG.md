@@ -2,6 +2,11 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-12 — World Pulse daily refresh (2026-12-12, partial 2): West Bank toll to 95; Mindanao/Panama/Kanlaon re-verified; allowlist El Peruano (`04737e1`)
+
+- **Updated:** haiti-gang-violence-displacement-2026, iran-israel-us-war-2026, mindanao-earthquake-philippines-2026, panama-earthquake-azuero-2026, philippines-kanlaon-volcano-eruption-2026, west-bank-settler-violence-surge-2026
+- **Newly allowlisted domains:** elperuano.pe
+
 ## 2026-12-12 — World Pulse daily refresh (2026-12-12, partial): Gaza floods toll rises to 13; 12 other ongoing events re-verified (`8d1c070`)
 
 - **Updated:** bolivia-drought-el-nino-2026, china-earthquake-nagqu-2026, colombia-earthquake-choco-2026, el-obeid-siege-sudan-2026, fiji-drought-el-nino-2026, gaza-floods-2026, indonesia-volcano-krakatau-2026, japan-volcano-tokachidake-2026, somalia-baidoa-clashes-displacement-2026, sudan-displacement-crisis, sudan-drone-strikes-kordofan-abyei-2026, usa-new-york-measles-outbreak-2026

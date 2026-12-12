@@ -330,6 +330,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-ecdc-dec10",
+      "retrieved_date": "2026-12-12",
+      "source_name": "ECDC",
+      "source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "text": "ECDC's country overview (page last updated 10 December 2026, 16:00) reports the Democratic Republic of the Congo has recorded 12,956 confirmed cases, including 6,445 related deaths, as of 9 December 2026 (data up until 8 December), up from 12,484 cases and 6,162 deaths as of 2 December. The outbreak remains spread across the same eight provinces (Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uele, Bas-Uele, Sud Ubangi and Nord Ubangi). Secondary transmission associated with imported cases has been reported in Uganda and Kenya, both now closed; Nigeria's single imported case, medically evacuated to Switzerland with a close contact, shows no onward transmission.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-kenya-1",
       "retrieved_date": "2026-10-10",
       "source_name": "ECDC",
@@ -698,12 +706,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). A 9 December UN Security Council briefing puts the DRC toll at 12,700 confirmed cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four amid ongoing violence; WHO has documented 119 attacks on healthcare since May and is calling for a six-month humanitarian truce. Kenya's nine-case cross-border cluster closed out with two deaths and seven recoveries, all patients discharged and all contacts released from quarantine by 11-13 November. Nigeria's single imported case was discharged from hospital on 11 November with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
+  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 10 December update puts the DRC toll at 12,956 confirmed cases and 6,445 deaths (data through 8 December), up from 12,484/6,162 a week earlier; a 9 December UN Security Council briefing separately put the toll at 12,700 cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four amid ongoing violence. WHO has documented 119 attacks on healthcare since May and is calling for a six-month humanitarian truce. Kenya's nine-case cross-border cluster closed out with two deaths and seven recoveries, all patients discharged and all contacts released from quarantine by 11-13 November. Nigeria's single imported case was discharged from hospital on 11 November with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
   "event": {
     "impact": {
-      "deaths": 6300,
+      "deaths": 6445,
       "displaced": null,
-      "summary": "UN briefing to the Security Council (9 December 2026) puts the DRC toll at 12,700 confirmed cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four due to ongoing violence. WHO Director-General Tedros has called for a six-month humanitarian truce, modelled on the 90-day pause the Security Council backed during COVID-19, and WHO has documented 119 attacks on healthcare since May. Kenya's nine-case cross-border cluster and Nigeria's single imported case remain closed with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026."
+      "summary": "ECDC's country overview (10 December 2026) puts the DRC toll at 12,956 confirmed cases and 6,445 deaths as of 9 December (data through 8 December), up from 12,484/6,162 a week earlier. A 9 December UN Security Council briefing separately put the toll at 12,700 cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four amid ongoing violence; WHO has documented 119 attacks on healthcare since May and is calling for a six-month humanitarian truce. Kenya's nine-case cross-border cluster and Nigeria's single imported case remain closed with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026."
     },
     "live_source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
     "location": {
@@ -717,7 +725,7 @@
     "status": "ongoing"
   },
   "id": "ebola-bundibugyo-drc-2026",
-  "last_updated": "2026-12-10T09:09:56Z",
+  "last_updated": "2026-12-12T09:11:56Z",
   "name": "Ebola (Bundibugyo virus) — DR Congo & Uganda",
   "provenance": {
     "history": [
@@ -725,10 +733,15 @@
         "at": "2026-12-10T09:09:56Z",
         "layer": "verify",
         "run_id": "2026-12-10T09-09-56Z-99a124"
+      },
+      {
+        "at": "2026-12-12T09:11:56Z",
+        "layer": "verify",
+        "run_id": "2026-12-12T09-11-56Z-5f2ef0"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-10T09-09-56Z-99a124"
+    "last_run_id": "2026-12-12T09-11-56Z-5f2ef0"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -737,6 +750,10 @@
     "recency_rank": 739751
   },
   "updates": [
+    {
+      "date": "2026-12-10",
+      "text": "ECDC's 10 December update raised the DRC toll to 12,956 confirmed cases and 6,445 deaths (data through 8 December), up from 12,484/6,162 on 2 December."
+    },
     {
       "date": "2026-12-09",
       "text": "UN Security Council briefing: DRC toll reached 12,700 cases/6,300 deaths since May; transmission halted in 4 of 8 affected provinces but still spreading in the other 4 due to violence. WHO documented 119 attacks on healthcare since May (up from 87+) and called for a six-month humanitarian truce."
@@ -828,7 +845,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 87 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 88 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
