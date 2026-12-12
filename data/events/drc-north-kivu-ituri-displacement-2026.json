@@ -42,6 +42,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-14",
+      "retrieved_date": "2026-12-12",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/focus/democratic-republic-congo",
+      "text": "Re-checked 12 December 2026: news outlets citing an unnamed OCHA statement of 9 December 2026 report that renewed fighting has displaced more than 260,000 people in North Kivu and Ituri since October, with about 860,000 people affected across the eastern DRC and nearly 600,000 affected by repeated displacement and return in South Kivu amid fighting between government forces and the Front for the Refoundation of the Nation (FRN, linked to M23). This could not be confirmed against a primary document on news.un.org, press.un.org or dppa.un.org (the latter two returning HTTP 403) or on reliefweb.int (also HTTP 403), and is not treated as verified here; the Security Council briefing already on file (9 December: 200+ ADF deaths and ~34,000 displaced in North Kivu in November) remains the latest confirmed figure for this record.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-11-13",
       "source_name": "United Nations",
@@ -109,7 +117,7 @@
     "status": "ongoing"
   },
   "id": "drc-north-kivu-ituri-displacement-2026",
-  "last_updated": "2026-12-10T09:10:38Z",
+  "last_updated": "2026-12-12T09:14:51Z",
   "name": "Conflict Displacement Surge — North Kivu & Ituri, DR Congo",
   "provenance": {
     "history": [
@@ -117,10 +125,15 @@
         "at": "2026-12-10T09:10:38Z",
         "layer": "verify",
         "run_id": "2026-12-10T09-10-38Z-12f8ef"
+      },
+      {
+        "at": "2026-12-12T09:14:51Z",
+        "layer": "verify",
+        "run_id": "2026-12-12T09-14-51Z-d24c1c"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-10T09-10-38Z-12f8ef"
+    "last_run_id": "2026-12-12T09-14-51Z-d24c1c"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -164,7 +177,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 11 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 12 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

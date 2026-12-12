@@ -2,6 +2,11 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-12 — World Pulse daily refresh (2026-12-12, partial 3): add Peru Junín earthquake; Yemen and Ebola DRC re-verified (`333ed14`)
+
+- **Added:** peru-earthquake-junin-carhuamayo-2026
+- **Updated:** ebola-bundibugyo-drc-2026, yemen-conflict-escalation-2026
+
 ## 2026-12-12 — World Pulse daily refresh (2026-12-12, partial 2): West Bank toll to 95; Mindanao/Panama/Kanlaon re-verified; allowlist El Peruano (`04737e1`)
 
 - **Updated:** haiti-gang-violence-displacement-2026, iran-israel-us-war-2026, mindanao-earthquake-philippines-2026, panama-earthquake-azuero-2026, philippines-kanlaon-volcano-eruption-2026, west-bank-settler-violence-surge-2026

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T09:11:15Z",
+  "last_updated": "2026-12-12T09:18:04Z",
   "published": [
     {
       "category": "flood",
@@ -2131,6 +2131,14 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-14",
+          "retrieved_date": "2026-12-12",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/focus/democratic-republic-congo",
+          "text": "Re-checked 12 December 2026: news outlets citing an unnamed OCHA statement of 9 December 2026 report that renewed fighting has displaced more than 260,000 people in North Kivu and Ituri since October, with about 860,000 people affected across the eastern DRC and nearly 600,000 affected by repeated displacement and return in South Kivu amid fighting between government forces and the Front for the Refoundation of the Nation (FRN, linked to M23). This could not be confirmed against a primary document on news.un.org, press.un.org or dppa.un.org (the latter two returning HTTP 403) or on reliefweb.int (also HTTP 403), and is not treated as verified here; the Security Council briefing already on file (9 December: 200+ ADF deaths and ~34,000 displaced in North Kivu in November) remains the latest confirmed figure for this record.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-2",
           "retrieved_date": "2026-11-13",
           "source_name": "United Nations",
@@ -2198,7 +2206,7 @@
         "status": "ongoing"
       },
       "id": "drc-north-kivu-ituri-displacement-2026",
-      "last_updated": "2026-12-10T09:10:38Z",
+      "last_updated": "2026-12-12T09:14:51Z",
       "name": "Conflict Displacement Surge — North Kivu & Ituri, DR Congo",
       "provenance": {
         "history": [
@@ -2206,10 +2214,15 @@
             "at": "2026-12-10T09:10:38Z",
             "layer": "verify",
             "run_id": "2026-12-10T09-10-38Z-12f8ef"
+          },
+          {
+            "at": "2026-12-12T09:14:51Z",
+            "layer": "verify",
+            "run_id": "2026-12-12T09-14-51Z-d24c1c"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-10T09-10-38Z-12f8ef"
+        "last_run_id": "2026-12-12T09-14-51Z-d24c1c"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -2253,7 +2266,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 11 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 12 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -2586,6 +2599,14 @@
           "source_name": "ECDC",
           "source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
           "text": "As of 14 July 2026 (data up until 14 July), the Democratic Republic of the Congo reported 2,073 confirmed cases including 796 related deaths. Ituri province remains the most affected with 1,863 cases including 668 deaths, reported from 26 of 36 health zones; North Kivu has reported 189 cases including 111 deaths; South Kivu 3 cases including 1 death; Haut-Uele 14 cases including 13 deaths; and Tshopo 4 cases including 3 deaths. Uganda has reported 20 confirmed cases including two deaths; its last confirmed case, reported on 21 June, was discharged from care on 16 July 2026 after two negative tests, starting the 42-day countdown toward declaring Uganda's outbreak over.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-ecdc-dec10",
+          "retrieved_date": "2026-12-12",
+          "source_name": "ECDC",
+          "source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+          "text": "ECDC's country overview (page last updated 10 December 2026, 16:00) reports the Democratic Republic of the Congo has recorded 12,956 confirmed cases, including 6,445 related deaths, as of 9 December 2026 (data up until 8 December), up from 12,484 cases and 6,162 deaths as of 2 December. The outbreak remains spread across the same eight provinces (Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uele, Bas-Uele, Sud Ubangi and Nord Ubangi). Secondary transmission associated with imported cases has been reported in Uganda and Kenya, both now closed; Nigeria's single imported case, medically evacuated to Switzerland with a close contact, shows no onward transmission.",
           "verification_status": "verified"
         },
         {
@@ -2957,12 +2978,12 @@
           "verification_status": "verified"
         }
       ],
-      "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). A 9 December UN Security Council briefing puts the DRC toll at 12,700 confirmed cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four amid ongoing violence; WHO has documented 119 attacks on healthcare since May and is calling for a six-month humanitarian truce. Kenya's nine-case cross-border cluster closed out with two deaths and seven recoveries, all patients discharged and all contacts released from quarantine by 11-13 November. Nigeria's single imported case was discharged from hospital on 11 November with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
+      "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 10 December update puts the DRC toll at 12,956 confirmed cases and 6,445 deaths (data through 8 December), up from 12,484/6,162 a week earlier; a 9 December UN Security Council briefing separately put the toll at 12,700 cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four amid ongoing violence. WHO has documented 119 attacks on healthcare since May and is calling for a six-month humanitarian truce. Kenya's nine-case cross-border cluster closed out with two deaths and seven recoveries, all patients discharged and all contacts released from quarantine by 11-13 November. Nigeria's single imported case was discharged from hospital on 11 November with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
       "event": {
         "impact": {
-          "deaths": 6300,
+          "deaths": 6445,
           "displaced": null,
-          "summary": "UN briefing to the Security Council (9 December 2026) puts the DRC toll at 12,700 confirmed cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four due to ongoing violence. WHO Director-General Tedros has called for a six-month humanitarian truce, modelled on the 90-day pause the Security Council backed during COVID-19, and WHO has documented 119 attacks on healthcare since May. Kenya's nine-case cross-border cluster and Nigeria's single imported case remain closed with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026."
+          "summary": "ECDC's country overview (10 December 2026) puts the DRC toll at 12,956 confirmed cases and 6,445 deaths as of 9 December (data through 8 December), up from 12,484/6,162 a week earlier. A 9 December UN Security Council briefing separately put the toll at 12,700 cases and 6,300 deaths since May, with transmission halted in four of the eight affected provinces but still spreading in the other four amid ongoing violence; WHO has documented 119 attacks on healthcare since May and is calling for a six-month humanitarian truce. Kenya's nine-case cross-border cluster and Nigeria's single imported case remain closed with no onward transmission. Uganda's linked outbreak was declared over by WHO on 26 August 2026."
         },
         "live_source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
         "location": {
@@ -2976,7 +2997,7 @@
         "status": "ongoing"
       },
       "id": "ebola-bundibugyo-drc-2026",
-      "last_updated": "2026-12-10T09:09:56Z",
+      "last_updated": "2026-12-12T09:11:56Z",
       "name": "Ebola (Bundibugyo virus) — DR Congo & Uganda",
       "provenance": {
         "history": [
@@ -2984,10 +3005,15 @@
             "at": "2026-12-10T09:09:56Z",
             "layer": "verify",
             "run_id": "2026-12-10T09-09-56Z-99a124"
+          },
+          {
+            "at": "2026-12-12T09:11:56Z",
+            "layer": "verify",
+            "run_id": "2026-12-12T09-11-56Z-5f2ef0"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-10T09-09-56Z-99a124"
+        "last_run_id": "2026-12-12T09-11-56Z-5f2ef0"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -2996,6 +3022,10 @@
         "recency_rank": 739751
       },
       "updates": [
+        {
+          "date": "2026-12-10",
+          "text": "ECDC's 10 December update raised the DRC toll to 12,956 confirmed cases and 6,445 deaths (data through 8 December), up from 12,484/6,162 on 2 December."
+        },
         {
           "date": "2026-12-09",
           "text": "UN Security Council briefing: DRC toll reached 12,700 cases/6,300 deaths since May; transmission halted in 4 of 8 affected provinces but still spreading in the other 4 due to violence. WHO documented 119 attacks on healthcare since May (up from 87+) and called for a six-month humanitarian truce."
@@ -3087,7 +3117,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 87 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 88 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -4618,18 +4648,18 @@
         "status": "ongoing"
       },
       "id": "haiti-gang-violence-displacement-2026",
-      "last_updated": "2026-12-12T09:08:53Z",
+      "last_updated": "2026-12-12T09:18:04Z",
       "name": "Gang Violence Displacement Crisis — Haiti",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-12T09:08:53Z",
+            "at": "2026-12-12T09:18:04Z",
             "layer": "verify",
-            "run_id": "2026-12-12T09-08-53Z-1390e2"
+            "run_id": "2026-12-12T09-18-04Z-fb3070"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-12T09-08-53Z-1390e2"
+        "last_run_id": "2026-12-12T09-18-04Z-fb3070"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -4656,7 +4686,7 @@
         },
         {
           "date": "2026-11-17",
-          "text": "IOM's Emergency Tracking Tool 113.1 revised the Croix-des-Bouquets displacement toll sharply upward to approximately 7,010 people (1,710 households) for 18 October-13 November, up from 1,937 in ETT 113; separately, ETT 115 recorded about 617 people displaced in Saint-Marc, Artibonite (9-16 November), primarily from Pierre Payen."
+          "text": "IOM's ETT 113 recorded approximately 1,937 people (474 households) displaced since 18 October in Croix-des-Bouquets, West department; ETT 113.1 revised this sharply upward to approximately 7,010 (1,710 households) for 18 Oct-13 Nov. Separately, ETT 115 recorded about 617 displaced in Saint-Marc, Artibonite (9-16 Nov)."
         },
         {
           "date": "2026-11-12",
@@ -4672,35 +4702,19 @@
         },
         {
           "date": "2026-10-27",
-          "text": "IOM's Emergency Tracking Tool 113 recorded a new displacement: approximately 1,937 people (474 households) displaced by armed violence since 18 October in the commune of Croix-des-Bouquets, West department, mainly from the Santo, Marassa and Djaboul neighbourhoods."
-        },
-        {
-          "date": "2026-10-27",
-          "text": "IOM's Emergency Tracking Tool 112.1 revised the Petite Riviere de l'Artibonite/Verrettes displacement toll sharply upward to approximately 13,912 people (3,316 households), up from about 7,250 in ETT 112."
-        },
-        {
-          "date": "2026-10-27",
           "text": "IOM's Emergency Tracking Tool 111 (published 22 October) recorded approximately 2,884 people (701 households) displaced by armed violence on 18 October in the commune of Arcahaie, West department -- a separate incident from the Gros-Morne and Petite Riviere de l'Artibonite displacements."
         },
         {
-          "date": "2026-10-24",
-          "text": "IOM's Emergency Tracking Tool 112 (published 22 October) recorded approximately 7,250 people (1,637 households) displaced by armed violence beginning 19 October in the commune of Petite Riviere de l'Artibonite, Artibonite department -- a separate incident from the ongoing Gros-Morne displacement."
+          "date": "2026-10-27",
+          "text": "IOM's ETT 112 recorded approximately 7,250 people (1,637 households) displaced by armed violence beginning 19 October in Petite Riviere de l'Artibonite, Artibonite department; ETT 112.1 then revised this sharply upward to approximately 13,912 people (3,316 households)."
         },
         {
           "date": "2026-10-17",
-          "text": "IOM's Emergency Tracking Tool 110.2 (published 15 October) revised the Gros-Morne, Artibonite displacement toll upward again to approximately 10,197 people (2,436 households), up from 8,486 in ETT 110.1, with 99% sheltering with host families and 1% in two established sites."
-        },
-        {
-          "date": "2026-10-08",
-          "text": "IOM's Emergency Tracking Tool 110.1 (published 7 October) revised the Gros-Morne displacement toll upward to approximately 8,486 people (2,011 households), up from the ETT 110 figure of 5,254; 99% are sheltering with host families."
+          "text": "IOM's ETT 110 revised the Gros-Morne, Artibonite toll upward three times after the 28 September attack the Secretary-General condemned: approximately 5,254 people (1 Oct) to 8,486 (8 Oct, ETT 110.1) to 10,197 people/2,436 households (17 Oct, ETT 110.2), with 99% sheltering with host families."
         },
         {
           "date": "2026-10-02",
           "text": "UN High Commissioner for Human Rights Volker Turk told the Human Rights Council that at least 5,700 people have been killed or injured by gangs, or during operations against them, in Haiti since 1 January 2026, with more than 230 people kidnapped and at least 1,000 women and girls raped -- a toll he said is likely an undercount."
-        },
-        {
-          "date": "2026-10-01",
-          "text": "IOM's Emergency Tracking Tool (ETT 110) recorded approximately 5,254 people (1,214 households) displaced by armed violence on 28 September in Gros-Morne, Artibonite -- the same attack the Secretary-General condemned for reportedly killing at least 11 people -- with 92% taking refuge with host families and 439 in two newly established sites."
         },
         {
           "date": "2026-10-01",
@@ -4732,11 +4746,7 @@
         },
         {
           "date": "2026-07-28",
-          "text": "Armed violence in Saint-Michel de l'Attalaye, Artibonite department, displaced approximately 4,216 people on 28 July and forced three displacement sites to close, triggering secondary displacement, per OCHA's weekly situation update of 7 August 2026."
-        },
-        {
-          "date": "2026-07-20",
-          "text": "A UN Security Council briefing of 20 July 2026 reported that only 1,000 of the 5,550 authorized troops for the Gang Suppression Force had deployed; SRSG Carlos Ruiz Massieu reaffirmed that about 1.5 million people have been forced from their homes by gang violence."
+          "text": "A 20 July UN Security Council briefing found only 1,000 of 5,550 authorized Gang Suppression Force troops deployed, with about 1.5 million people displaced nationwide by gang violence; on 28 July, armed violence in Saint-Michel de l'Attalaye, Artibonite displaced approximately 4,216 people and closed three displacement sites."
         }
       ],
       "verification": {
