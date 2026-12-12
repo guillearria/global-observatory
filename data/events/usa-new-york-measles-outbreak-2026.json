@@ -74,6 +74,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-18",
+      "retrieved_date": "2026-12-12",
+      "source_name": "CDC",
+      "source_url": "https://www.cdc.gov/measles/data-research/index.html",
+      "text": "CDC's measles data page states: \"As of December 10, 2026, 7,828 confirmed measles cases were reported in the United States in 2026,\" up from 6,943 as of December 3; the cumulative 'Total Deaths' figure for the same data cut has risen to 17, up from 12, footnoted as subject to change.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-15",
       "source_name": "CDC",
@@ -138,12 +146,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Governor Kathy Hochul declared a statewide disaster emergency on 5 October 2026 over a measles outbreak concentrated in under-immunized rural communities. A second child has died of measles: the Seneca County Health Department announced on 4 December 2026 that an unvaccinated child had died, after an earlier death in Lewis County on 2 November — New York State's first measles death in 30 years. The disaster emergency has since been extended twice, most recently via Executive Order No. 65.2 (signed 4 December 2026) through 2 January 2027, which also authorizes midwives to administer MMR vaccine and order measles testing without physician supervision. Seneca County, the epicenter of the outbreak, has recorded 159 confirmed cases since summer 2026, 18 requiring hospitalization; statewide, New York had recorded 108 confirmed cases as of 3 October (7 in New York City, 101 elsewhere), 92 of them since 15 July across 18 rural counties. The New York outbreak is part of a wider US measles resurgence: CDC's dashboard shows 6,943 confirmed cases nationwide as of 3 December 2026, with the cumulative national death toll holding at 12, a figure CDC flags as subject to change.",
+  "description": "Governor Kathy Hochul declared a statewide disaster emergency on 5 October 2026 over a measles outbreak concentrated in under-immunized rural communities. A second child has died of measles: the Seneca County Health Department announced on 4 December 2026 that an unvaccinated child had died, after an earlier death in Lewis County on 2 November — New York State's first measles death in 30 years. The disaster emergency has since been extended twice, most recently via Executive Order No. 65.2 (signed 4 December 2026) through 2 January 2027, which also authorizes midwives to administer MMR vaccine and order measles testing without physician supervision. Seneca County, the epicenter of the outbreak, has recorded 159 confirmed cases since summer 2026, 18 requiring hospitalization; statewide, New York had recorded 108 confirmed cases as of 3 October (7 in New York City, 101 elsewhere), 92 of them since 15 July across 18 rural counties. The New York outbreak is part of a wider US measles resurgence: CDC's dashboard shows 7,828 confirmed cases nationwide as of 10 December 2026, with the cumulative national death toll now at 17 (up from 12), a figure CDC flags as subject to change.",
   "event": {
     "impact": {
       "deaths": 2,
       "displaced": null,
-      "summary": "A second child has died of measles in New York State: the Seneca County Health Department announced on 4 December 2026 that an unvaccinated child who had tested positive for measles had died, following the first death in Lewis County on 2 November. Seneca County, the epicenter of the state's outbreak, has recorded 159 confirmed cases since the summer, 18 requiring hospitalization. The statewide disaster emergency has been extended twice, most recently via Executive Order No. 65.2 (signed 4 December 2026) through 2 January 2027, which also lets midwives administer MMR vaccine and order measles testing without physician supervision. As of 3 October 2026, New York had recorded 108 confirmed measles cases statewide in 2026 (7 in New York City, 101 elsewhere), 92 of them since 15 July concentrated in under-immunized rural communities across 18 counties. Nationally, CDC's dashboard shows 6,943 confirmed US measles cases as of 3 December 2026, and the cumulative national death toll holds at 12, a figure CDC continues to flag as subject to change."
+      "summary": "A second child has died of measles in New York State: the Seneca County Health Department announced on 4 December 2026 that an unvaccinated child who had tested positive for measles had died, following the first death in Lewis County on 2 November. Seneca County, the epicenter of the state's outbreak, has recorded 159 confirmed cases since the summer, 18 requiring hospitalization. The statewide disaster emergency has been extended twice, most recently via Executive Order No. 65.2 (signed 4 December 2026) through 2 January 2027, which also lets midwives administer MMR vaccine and order measles testing without physician supervision. As of 3 October 2026, New York had recorded 108 confirmed measles cases statewide in 2026 (7 in New York City, 101 elsewhere), 92 of them since 15 July concentrated in under-immunized rural communities across 18 counties. Nationally, CDC's dashboard shows 7,828 confirmed US measles cases as of 10 December 2026, and the cumulative national death toll has risen to 17, up from 12 a week earlier, a figure CDC continues to flag as subject to change."
     },
     "live_source_url": "https://www.cdc.gov/measles/data-research/index.html",
     "location": {
@@ -157,18 +165,18 @@
     "status": "ongoing"
   },
   "id": "usa-new-york-measles-outbreak-2026",
-  "last_updated": "2026-12-10T09:07:45Z",
+  "last_updated": "2026-12-12T09:07:54Z",
   "name": "Measles State Disaster Emergency — New York, USA",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-10T09:07:45Z",
+        "at": "2026-12-12T09:07:54Z",
         "layer": "verify",
-        "run_id": "2026-12-10T09-07-45Z-b3b47e"
+        "run_id": "2026-12-12T09-07-54Z-1b76fb"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-10T09-07-45Z-b3b47e"
+    "last_run_id": "2026-12-12T09-07-54Z-1b76fb"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -177,6 +185,10 @@
     "recency_rank": 739894
   },
   "updates": [
+    {
+      "date": "2026-12-10",
+      "text": "CDC's measles dashboard reported 7,828 confirmed US cases as of 10 December 2026, up from 6,943 a week earlier; the cumulative national death toll rose to 17, up from 12. New York's own case count, the Seneca County death, and the statewide disaster emergency (EO 65.2, through 2 January 2027) are unchanged."
+    },
     {
       "date": "2026-12-04",
       "text": "Seneca County Health Department reported New York's second measles-associated death: an unvaccinated child who tested positive for measles died, after the first death in Lewis County on 2 November. Seneca County has recorded 159 confirmed cases since the outbreak began, 18 requiring hospitalization. CDC's national dashboard still shows 6,943 cases and 12 deaths as of 3 December."
@@ -224,7 +236,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 17 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 18 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
