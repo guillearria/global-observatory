@@ -1,0 +1,56 @@
+{
+  "category": "storm",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-13",
+      "source_name": "Office of the Governor of California",
+      "source_url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
+      "text": "Governor's press release, 2 December 2026: 'Governor Newsom today proclaimed a state of emergency in Los Angeles and Ventura counties to help communities recover' from 'the powerful atmospheric river storm that began on December 1,' which caused 'mud and debris flows that damaged infrastructure.' The release states the storm forced seven full and sixteen partial state park closures across the two counties during the storm's peak, and notes additional storms were approaching as the proclamation was issued.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "A powerful atmospheric river storm struck Southern California starting 1 December 2026, prompting California Governor Gavin Newsom to proclaim a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support storm recovery. The storm brought mud and debris flows that damaged infrastructure, forcing seven full and sixteen partial state park closures across the two counties at the storm's peak, and more storms were approaching as the proclamation was issued. The state of emergency remains in effect as recovery continues.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": null,
+      "summary": "California Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support recovery from the atmospheric river storm that began 1 December 2026. The state's own release says the storm caused mud and debris flows that damaged infrastructure, and reports seven full and sixteen partial state park closures across the two counties at the height of the storm, with additional storms approaching at the time of the proclamation. No official death, injury or displacement figure has been published for this storm."
+    },
+    "live_source_url": "https://www.gov.ca.gov/recent-news/",
+    "location": {
+      "country": "United States",
+      "lat": 34.2,
+      "lon": -118.8,
+      "region": "Los Angeles and Ventura Counties, California"
+    },
+    "occurrence_date": "2026-12-01",
+    "scale": "State of emergency proclaimed for Los Angeles & Ventura counties (Gov. Newsom, 2 Dec 2026)",
+    "status": "ongoing"
+  },
+  "id": "california-atmospheric-river-storm-2026",
+  "last_updated": "2026-12-13T09:09:42Z",
+  "name": "Atmospheric River Storm & State of Emergency — Los Angeles & Ventura Counties, California",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-13T09:09:42Z",
+        "layer": "verify",
+        "run_id": "2026-12-13T09-09-42Z-b765e1"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-13T09-09-42Z-b765e1"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399511.0,
+    "impact_rank": 1,
+    "recency_rank": 739951
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T09:18:04Z",
+  "last_updated": "2026-12-13T09:09:42Z",
   "published": [
     {
       "category": "flood",
@@ -550,6 +550,62 @@
       "verification": {
         "confidence": "high",
         "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "category": "storm",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-13",
+          "source_name": "Office of the Governor of California",
+          "source_url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
+          "text": "Governor's press release, 2 December 2026: 'Governor Newsom today proclaimed a state of emergency in Los Angeles and Ventura counties to help communities recover' from 'the powerful atmospheric river storm that began on December 1,' which caused 'mud and debris flows that damaged infrastructure.' The release states the storm forced seven full and sixteen partial state park closures across the two counties during the storm's peak, and notes additional storms were approaching as the proclamation was issued.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "A powerful atmospheric river storm struck Southern California starting 1 December 2026, prompting California Governor Gavin Newsom to proclaim a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support storm recovery. The storm brought mud and debris flows that damaged infrastructure, forcing seven full and sixteen partial state park closures across the two counties at the storm's peak, and more storms were approaching as the proclamation was issued. The state of emergency remains in effect as recovery continues.",
+      "event": {
+        "impact": {
+          "deaths": null,
+          "displaced": null,
+          "summary": "California Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support recovery from the atmospheric river storm that began 1 December 2026. The state's own release says the storm caused mud and debris flows that damaged infrastructure, and reports seven full and sixteen partial state park closures across the two counties at the height of the storm, with additional storms approaching at the time of the proclamation. No official death, injury or displacement figure has been published for this storm."
+        },
+        "live_source_url": "https://www.gov.ca.gov/recent-news/",
+        "location": {
+          "country": "United States",
+          "lat": 34.2,
+          "lon": -118.8,
+          "region": "Los Angeles and Ventura Counties, California"
+        },
+        "occurrence_date": "2026-12-01",
+        "scale": "State of emergency proclaimed for Los Angeles & Ventura counties (Gov. Newsom, 2 Dec 2026)",
+        "status": "ongoing"
+      },
+      "id": "california-atmospheric-river-storm-2026",
+      "last_updated": "2026-12-13T09:09:42Z",
+      "name": "Atmospheric River Storm & State of Emergency — Los Angeles & Ventura Counties, California",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-13T09:09:42Z",
+            "layer": "verify",
+            "run_id": "2026-12-13T09-09-42Z-b765e1"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-13T09-09-42Z-b765e1"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7399511.0,
+        "impact_rank": 1,
+        "recency_rank": 739951
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -3142,7 +3198,7 @@
         },
         {
           "id": "claim-3",
-          "retrieved_date": "2026-12-11",
+          "retrieved_date": "2026-12-13",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-7-december-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 7 December 2026 states that, per Ecuador's National Secretariat for Risk Management (SNGR), heavy rainfall and flooding linked to El Nino had, as of 6 December 2026 (reporting period since the 29 August red alert), caused 2,767 rainfall-related emergencies across all 24 provinces, killing 46 people, injuring 26, and affecting a total of 178,979 people (105,089 affected, 73,890 severely affected).",
@@ -3168,18 +3224,18 @@
         "status": "ongoing"
       },
       "id": "ecuador-floods-el-nino-2026",
-      "last_updated": "2026-12-11T09:04:50Z",
+      "last_updated": "2026-12-13T09:06:59Z",
       "name": "El Niño Floods & Landslides — Ecuador",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-11T09:04:50Z",
+            "at": "2026-12-13T09:06:59Z",
             "layer": "verify",
-            "run_id": "2026-12-11T09-04-50Z-27fb9d"
+            "run_id": "2026-12-13T09-06-59Z-a2374f"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-11T09-04-50Z-27fb9d"
+        "last_run_id": "2026-12-13T09-06-59Z-a2374f"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -4084,7 +4140,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-11",
+          "retrieved_date": "2026-12-13",
           "source_name": "United Nations",
           "source_url": "https://news.un.org/en/story/2026/12/1168934",
           "text": "UN News (4 December 2026), reporting WHO's oPt Representative Dr Reinhilde Van De Weerdt speaking in Geneva: more than 570 suspected meningitis cases have been reported in Gaza since mid-October 2026, four times the number in the same period last year ('That's four times more [infections] than last year in the same period'), with three deaths over the same period and babies making up 70% of cases. Van De Weerdt said the surge is 'extremely worrying because meningitis develops very quickly.'",
@@ -4118,18 +4174,18 @@
         "status": "ongoing"
       },
       "id": "gaza-meningitis-outbreak-2026",
-      "last_updated": "2026-12-11T09:12:08Z",
+      "last_updated": "2026-12-13T09:06:59Z",
       "name": "Meningitis Outbreak — Gaza Strip",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-11T09:12:08Z",
+            "at": "2026-12-13T09:06:59Z",
             "layer": "verify",
-            "run_id": "2026-12-11T09-12-08Z-a7d9f3"
+            "run_id": "2026-12-13T09-06-59Z-acd505"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-11T09-12-08Z-a7d9f3"
+        "last_run_id": "2026-12-13T09-06-59Z-acd505"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8099,7 +8155,7 @@
         },
         {
           "id": "claim-3",
-          "retrieved_date": "2026-12-11",
+          "retrieved_date": "2026-12-13",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-30-november-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 30 November 2026, citing unofficial media reports of 29 November 2026, states that flooding in Piura, Peru left more than 2,000 families affected in the urban area of Piura city, with more than 400 people rescued and evacuated and one death (an older adult who could not reach timely medical care after floodwater blocked the ambulance). Six airports were declared in emergency and Peru's National Institute of Civil Defense (INDECI) activated a temporary shelter at the Los Algarrobos coliseum.",
@@ -8125,18 +8181,18 @@
         "status": "ongoing"
       },
       "id": "peru-el-nino-floods-2026",
-      "last_updated": "2026-12-11T09:05:47Z",
+      "last_updated": "2026-12-13T09:06:59Z",
       "name": "El Niño Floods, Rains & Wildfires — Peru",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-11T09:05:47Z",
+            "at": "2026-12-13T09:06:59Z",
             "layer": "verify",
-            "run_id": "2026-12-11T09-05-47Z-52e969"
+            "run_id": "2026-12-13T09-06-59Z-60a597"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-11T09-05-47Z-52e969"
+        "last_run_id": "2026-12-13T09-06-59Z-60a597"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8734,7 +8790,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-11",
+          "retrieved_date": "2026-12-13",
           "source_name": "United Nations",
           "source_url": "https://news.un.org/en/story/2026/12/1168932",
           "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Nino have displaced more than 15,000 people since early October, and WHO expects El Nino's effects on Somalia to continue into early 2027.",
@@ -8760,18 +8816,18 @@
         "status": "ongoing"
       },
       "id": "somalia-cholera-el-nino-2026",
-      "last_updated": "2026-12-11T09:11:37Z",
+      "last_updated": "2026-12-13T09:06:59Z",
       "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-11T09:11:37Z",
+            "at": "2026-12-13T09:06:59Z",
             "layer": "verify",
-            "run_id": "2026-12-11T09-11-37Z-e09def"
+            "run_id": "2026-12-13T09-06-59Z-b38c46"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-11T09-11-37Z-e09def"
+        "last_run_id": "2026-12-13T09-06-59Z-b38c46"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9569,7 +9625,7 @@
         },
         {
           "id": "claim-30",
-          "retrieved_date": "2026-12-11",
+          "retrieved_date": "2026-12-13",
           "source_name": "WHO",
           "source_url": "https://www.who.int/countries/sdn",
           "text": "Re-checked 11 December 2026: reliefweb.int and ecdc.europa.eu's cholera-monthly page both returned HTTP 403 Forbidden, and emro.who.int (sudan-news index) returned HTTP 502, all unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) and WHO's global Disease Outbreak News listing were fetched successfully and still carry no Sudan cholera item newer than the 24 September 2026 press release already on file; the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
@@ -9619,18 +9675,18 @@
         "status": "ongoing"
       },
       "id": "sudan-cholera-outbreak-2026",
-      "last_updated": "2026-12-11T09:04:16Z",
+      "last_updated": "2026-12-13T09:06:59Z",
       "name": "Cholera Outbreak — Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-11T09:04:16Z",
+            "at": "2026-12-13T09:06:59Z",
             "layer": "verify",
-            "run_id": "2026-12-11T09-04-16Z-1ecf48"
+            "run_id": "2026-12-13T09-06-59Z-d4f5e4"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-11T09-04-16Z-1ecf48"
+        "last_run_id": "2026-12-13T09-06-59Z-d4f5e4"
       },
       "schema_version": "1.0",
       "sort_keys": {
