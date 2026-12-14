@@ -6,14 +6,14 @@
       "window": "annual"
     },
     "severity": "continental",
-    "summary": "A recurrent, well-quantified hazard — about 15 magnitude-7 and one magnitude-8+ earthquake expected globally each year, concentrated on the Pacific Ring of Fire — whose worst instances have killed hundreds of thousands of people in a single event, and which no one can predict in advance.",
+    "summary": "A recurrent, well-quantified hazard — about 15 magnitude-7 and one magnitude-8+ earthquake expected globally each year, concentrated on the Pacific Ring of Fire — whose worst instances have killed hundreds of thousands of people in a single event, and which no one can predict in advance. 2026 has produced 14 magnitude-7 earthquakes and no magnitude-8, within normal variation; what any given year costs in lives depends on where the shaking lands and how buildings are made, not on how many large earthquakes occur.",
     "timeframe": "Large earthquakes recur every year worldwide; a single catastrophic event striking a major population center can occur at any time, and short-term prediction remains impossible."
   },
   "category": "geological",
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "USGS",
       "source_url": "https://www.usgs.gov/faqs/why-are-we-having-so-many-or-so-few-earthquakes-has-naturally-occurring-earthquake-activity",
       "text": "According to long-term records since about 1900, USGS expects about 16 major earthquakes worldwide in any given year, including 15 earthquakes in the magnitude 7 range and one earthquake of magnitude 8.0 or greater.",
@@ -21,7 +21,7 @@
     },
     {
       "id": "claim-2",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "USGS",
       "source_url": "https://www.usgs.gov/programs/earthquake-hazards/lists-maps-and-statistics",
       "text": "USGS worldwide earthquake statistics record 298,101 deaths from earthquakes in 2004 (the Indian Ocean earthquake and tsunami) and 226,050 in 2010, among the deadliest years on record.",
@@ -29,7 +29,7 @@
     },
     {
       "id": "claim-3",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "USGS",
       "source_url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes",
       "text": "USGS states that neither the USGS nor any other scientists have ever predicted a major earthquake, and that USGS scientists can only calculate the probability that a significant earthquake will occur in a specific area within a certain number of years.",
@@ -37,7 +37,7 @@
     },
     {
       "id": "claim-4",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "USGS",
       "source_url": "https://www.usgs.gov/faqs/where-do-earthquakes-occur",
       "text": "USGS states that about 81 percent of the planet's largest earthquakes occur along the Circum-Pacific seismic belt (the Ring of Fire), and that the Alpide belt accounts for about 17 percent of the world's largest earthquakes.",
@@ -45,27 +45,43 @@
     },
     {
       "id": "claim-5",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "USGS",
-      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2026-01-01&endtime=2026-09-21&minmagnitude=7.0",
-      "text": "A USGS earthquake catalog query covering 1 January to 21 September 2026 returns a count of 11 earthquakes of magnitude 7.0 or greater worldwide, against the long-term expectation of about 16 major earthquakes per year.",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2026-01-01&endtime=2026-12-14&minmagnitude=7.0",
+      "text": "A USGS earthquake catalog query covering 1 January to 14 December 2026 returns a count of 14 earthquakes of magnitude 7.0 or greater worldwide, against the long-term expectation of about 16 major earthquakes per year.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-6",
+      "retrieved_date": "2026-12-14",
+      "source_name": "USGS",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2026-01-01&endtime=2026-12-14&minmagnitude=8.0",
+      "text": "A USGS earthquake catalog query covering 1 January to 14 December 2026 returns a count of zero earthquakes of magnitude 8.0 or greater worldwide, against the long-term expectation of about one magnitude-8.0-or-greater earthquake per year.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-12-14",
+      "source_name": "USGS",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us6000tkt2",
+      "text": "The largest earthquake in the USGS catalog for 2026 to date is an M 7.8 event 66 km NNW of Ende, Indonesia at 21:58 UTC on 14 August 2026, to which USGS assigned a PAGER alert level of orange.",
       "verification_status": "verified"
     }
   ],
-  "description": "A large-magnitude earthquake striking a densely populated or poorly prepared region can kill tens to hundreds of thousands of people in seconds and collapse infrastructure across a wide area. Large earthquakes occur every year somewhere on Earth: USGS long-term records since about 1900 give an expectation of roughly 16 major earthquakes annually, 15 in the magnitude 7 range and one of magnitude 8.0 or greater, and the 2026 catalog is running in line with that. The risk is concentrated along active plate boundaries — about 81% of the largest earthquakes occur around the Pacific Ring of Fire and a further 17% along the Alpide belt from the Mediterranean through the Himalayas. What makes the hazard permanent is that it cannot be forecast: USGS states plainly that no scientist has ever predicted a major earthquake, and that only the probability of one in a given area over a span of years can be calculated. Exposure and building standards, not warning, decide the death toll.",
+  "description": "A large-magnitude earthquake striking a densely populated or poorly prepared region can kill tens to hundreds of thousands of people in seconds and collapse infrastructure across a wide area. Large earthquakes occur every year somewhere on Earth: USGS long-term records since about 1900 give an expectation of roughly 16 major earthquakes annually, 15 in the magnitude 7 range and one of magnitude 8.0 or greater. 2026 has run a little below that pace — 14 magnitude-7 events through 14 December and no magnitude-8 at all, the largest being an M 7.8 north-west of Ende, Indonesia, in August — which is ordinary year-to-year variation rather than a trend. The risk is concentrated along active plate boundaries: about 81% of the largest earthquakes occur around the Pacific Ring of Fire and a further 17% along the Alpide belt from the Mediterranean through the Himalayas. What makes the hazard permanent is that it cannot be forecast — USGS states plainly that no scientist has ever predicted a major earthquake, and that only the probability of one in a given area over a span of years can be calculated. Exposure and building standards, not warning, decide the death toll.",
   "id": "major-earthquake",
-  "last_updated": "2026-09-21T10:10:28Z",
+  "last_updated": "2026-12-14T10:15:07Z",
   "name": "Major Earthquake",
   "provenance": {
     "history": [
       {
-        "at": "2026-09-21T10:10:28Z",
+        "at": "2026-12-14T10:15:07Z",
         "layer": "verify",
-        "run_id": "2026-09-21T10-10-28Z-ba3bc7"
+        "run_id": "2026-12-14T10-15-07Z-ea7f8f"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-09-21T10-10-28Z-ba3bc7"
+    "last_run_id": "2026-12-14T10-15-07Z-ea7f8f"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -75,7 +91,7 @@
   },
   "verification": {
     "confidence": "high",
-    "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

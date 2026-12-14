@@ -6,22 +6,22 @@
       "window": "ongoing"
     },
     "severity": "continental",
-    "summary": "A measured, ongoing shift in ocean chemistry — surface pH already down about 0.1 unit since pre-industrial times, roughly a 30% rise in acidity — projected to fall a further 0.3–0.4 units by 2100, eroding the calcifying species at the base of marine food webs and the fisheries built on them.",
-    "timeframe": "Already underway and directly measured in ocean time series; the projected additional 0.3–0.4 pH decline runs to 2100, and surface-ocean chemistry takes thousands of years to recover once emissions stop."
+    "summary": "A measured, ongoing shift in ocean chemistry — surface pH down about 0.1 unit since pre-industrial times to around 8.1, roughly a 30% rise in acidity, and down from 8.11 to 8.04 across 40 years of direct observation — heading for about 7.8 by 2100 on business-as-usual emissions, eroding the calcifying species at the base of marine food webs and the fisheries built on them. The change is not uniform: parts of the Indian, Southern and tropical Pacific oceans are acidifying faster than the global mean, and observing capacity, though growing quickly, still leaves most of the open ocean unsampled.",
+    "timeframe": "Already underway and directly measured in ocean time series; surface pH is projected to fall to about 7.8 by 2100 on business-as-usual emissions, and surface-ocean chemistry takes thousands of years to recover once emissions stop."
   },
   "category": "climate",
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "NOAA",
-      "source_url": "https://www.aoml.noaa.gov/101112-2/",
-      "text": "NOAA's Atlantic Oceanographic and Meteorological Laboratory states that the ocean's pH at the sea surface once measured at 8.2 before the 1700s and today is estimated at 8.1, a 0.1 decrease in ocean pH.",
+      "source_url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+      "text": "NOAA states that in the 200-plus years since the industrial revolution began the pH of surface ocean waters has fallen by 0.1 pH units, which — because the pH scale is logarithmic — represents approximately a 30 percent increase in acidity, and that the ocean's average pH is now around 8.1.",
       "verification_status": "verified"
     },
     {
       "id": "claim-2",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "NOAA",
       "source_url": "https://pmel.noaa.gov/co2/story/A+primer+on+pH",
       "text": "NOAA's Pacific Marine Environmental Laboratory states that since the Industrial Revolution the global average pH of the surface ocean has decreased by 0.11, which corresponds to approximately a 30% increase in hydrogen ion concentration.",
@@ -29,7 +29,7 @@
     },
     {
       "id": "claim-3",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "UNESCO",
       "source_url": "https://www.ioc.unesco.org/en/ocean-acidification",
       "text": "The Intergovernmental Oceanographic Commission of UNESCO states that every year the ocean absorbs about 25% of human-made carbon dioxide (CO2) emissions.",
@@ -37,7 +37,7 @@
     },
     {
       "id": "claim-4",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "NOAA",
       "source_url": "https://www.fisheries.noaa.gov/insight/understanding-ocean-acidification",
       "text": "NOAA Fisheries states that over the past 200 years the world's oceans have absorbed more than 150 billion metric tons of carbon dioxide emitted from human activities, and that ocean carbon dioxide concentrations are now higher than at any time during the past 800,000 years.",
@@ -45,15 +45,15 @@
     },
     {
       "id": "claim-5",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "NOAA",
-      "source_url": "https://www.aoml.noaa.gov/101112-2/",
-      "text": "NOAA states that by 2100 the average pH of the ocean's surface waters could decrease by 0.3 to 0.4, a 100% to 150% increase in acidification over the next 75 years.",
+      "source_url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+      "text": "NOAA states that estimates of future carbon dioxide levels, based on business-as-usual emission scenarios, indicate that by the end of this century the surface waters of the ocean could have a pH around 7.8, and that the last time the ocean pH was this low was during the middle Miocene, 14-17 million years ago.",
       "verification_status": "verified"
     },
     {
       "id": "claim-6",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "NOAA",
       "source_url": "https://sos.noaa.gov/catalog/datasets/ocean-acidification-saturation-state/",
       "text": "NOAA states that the predicted pH decrease of approximately 0.3 units during the 21st century would be a greater change than possibly at any time in the last 300 million years, and that when aragonite saturation state falls below 3 calcifying organisms become stressed, while below 1 shells and other aragonite structures begin to dissolve.",
@@ -61,27 +61,43 @@
     },
     {
       "id": "claim-7",
-      "retrieved_date": "2026-09-21",
+      "retrieved_date": "2026-12-14",
       "source_name": "NOAA",
       "source_url": "https://www.pmel.noaa.gov/co2/story/Ocean+Acidification's+impact+on+oysters+and+other+shellfish",
       "text": "NOAA's Pacific Marine Environmental Laboratory reports that oyster seed production in the U.S. Northwest plummeted by as much as 80 percent between 2005 and 2009 as acidified water reached hatcheries, in a Washington shellfish industry worth $270 million a year.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-8",
+      "retrieved_date": "2026-12-14",
+      "source_name": "United Nations",
+      "source_url": "https://unstats.un.org/sdgs/report/2026/Goal-14/",
+      "text": "The UN Sustainable Development Goals Report 2026 states that the ocean absorbs about 29 per cent of global CO2 emissions and that, over the past 40 years, the WMO reports global average surface ocean pH has declined from 8.11 to 8.04; it adds that acidification is not uniform, with parts of the Indian Ocean, Southern Ocean, eastern equatorial Pacific, northern tropical Pacific and Atlantic Ocean acidifying more quickly than the global average.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-9",
+      "retrieved_date": "2026-12-14",
+      "source_name": "United Nations",
+      "source_url": "https://unstats.un.org/sdgs/report/2026/extended-report/Extended-Report-2026_Goal-14.pdf",
+      "text": "The UN Sustainable Development Goals Extended Report 2026 (Goal 14, custodian agency IOC-UNESCO) states that stations reporting data for SDG Indicator 14.3.1 rose from 178 in 2021 to 906 in 2026, that among the 45 countries reporting in 2026 only 13 have submitted long-term datasets encompassing more than a decade of data, and that observational gaps are particularly evident in coastal Asia and Africa and most open ocean areas outside of the North Atlantic Ocean.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Ocean acidification is the measured fall in seawater pH caused by the ocean absorbing about a quarter of human carbon dioxide emissions. Dissolved CO2 forms carbonic acid, raising the hydrogen-ion concentration and stripping out the carbonate ions that corals, oysters, clams, pteropods and other calcifying organisms need to build shells and skeletons. Surface pH has fallen from about 8.2 before the 1700s to about 8.1 today — roughly a 30% rise in acidity — and NOAA projects a further decline of 0.3–0.4 units by 2100 on current emissions, a shift larger than possibly any in the last 300 million years. This is not a discrete disaster but a slow, near-irreversible change in the chemistry of the entire ocean: it does not threaten human survival directly, and it acts at the base of marine food webs that supply the primary protein of more than a billion people. Only cutting CO2 emissions slows it; surface-ocean chemistry takes millennia to recover on its own.",
+  "description": "Ocean acidification is the measured fall in seawater pH caused by the ocean absorbing roughly a quarter to a third of human carbon dioxide emissions. Dissolved CO2 forms carbonic acid and strips out the carbonate ions that corals, oysters, clams, pteropods and other calcifying organisms need to build shells and skeletons. Surface pH has fallen about 0.1 units since the industrial revolution to around 8.1 — roughly a 30% rise in acidity — and direct observation over the past 40 years puts the global average down from 8.11 to 8.04. On business-as-usual emissions NOAA projects surface pH near 7.8 by 2100, a level last seen in the middle Miocene 14-17 million years ago. Below an aragonite saturation state of 3 calcifiers become stressed and below 1 their shells dissolve — the mechanism behind an 80% collapse in Northwest US oyster seed production between 2005 and 2009. Monitoring is expanding fast, from 178 reporting stations in 2021 to 906 across 45 countries in 2026, but only 13 countries hold records longer than a decade and coastal Asia, Africa and most open ocean outside the North Atlantic stay unsampled. Only cutting CO2 slows it; surface chemistry takes millennia to recover.",
   "id": "ocean-acidification",
-  "last_updated": "2026-09-21T10:10:28Z",
+  "last_updated": "2026-12-14T10:15:07Z",
   "name": "Ocean Acidification",
   "provenance": {
     "history": [
       {
-        "at": "2026-09-21T10:10:28Z",
+        "at": "2026-12-14T10:15:07Z",
         "layer": "verify",
-        "run_id": "2026-09-21T10-10-28Z-395e91"
+        "run_id": "2026-12-14T10-15-07Z-6c7b01"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-09-21T10-10-28Z-395e91"
+    "last_run_id": "2026-12-14T10-15-07Z-6c7b01"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -91,7 +107,7 @@
   },
   "verification": {
     "confidence": "high",
-    "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 9 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
