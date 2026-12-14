@@ -2,6 +2,11 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-13 — World Pulse daily refresh (2026-12-13): new California storm event; Sudan, Ecuador, Peru, Somalia, Gaza re-verified (`07af680`)
+
+- **Added:** california-atmospheric-river-storm-2026
+- **Updated:** ecuador-floods-el-nino-2026, gaza-meningitis-outbreak-2026, peru-el-nino-floods-2026, somalia-cholera-el-nino-2026, sudan-cholera-outbreak-2026
+
 ## 2026-12-12 — World Pulse daily refresh (2026-12-12, final): condense Haiti updates[] to 20 entries (`99dc908`)
 
 - **Updated:** drc-north-kivu-ituri-displacement-2026, haiti-gang-violence-displacement-2026
