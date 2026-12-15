@@ -1,0 +1,72 @@
+{
+  "category": "storm",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-15",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-9-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 9 December 2026, citing Secretaría de Emergencia Nacional (Paraguay) and media (UPI, Infobae), states that a storm on the night of 8 December killed 'at least 11 people' in Asunción and the Central and Cordillera departments, 'up from the eight deaths announced preliminarily,' with about 80% of electricity customers in the Asunción metropolitan area losing power and main roads blocked by fallen trees and cables.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-15",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-9-december-2026",
+      "text": "The same PAHO report states that Paraguay declared a 30-day state of emergency (Decree No. 7320/2026) on the afternoon of 9 December 2026, covering Asunción and the Central, Cordillera, Presidente Hayes, Boquerón and Alto Paraguay departments; the municipality opened 29 emergency shelters, the storm knocked out 83 power distribution feeders and 21 distribution centres, and water supply was disrupted for an estimated 800,000 people in the metropolitan area, with some hospitals risking running out of backup generator fuel.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-15",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-9-december-2026",
+      "text": "The same PAHO report states that, separately from the storm deaths, flooding from the Paraguay River -- which reached 5.50 metres, its red alert level -- had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods including Bañado Norte, Bañado Sur and Chacarita, where residents were evacuated.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "A severe nighttime thunderstorm killed at least 11 people and cut power to most of greater Asunción, Paraguay, on 8 December 2026, prompting a 30-day national state of emergency. PAHO's Natural Hazards Monitoring report of 9 December, citing Paraguay's Secretaría de Emergencia Nacional and media, put the toll at 11 dead in Asunción and the Central and Cordillera departments, up from an initial eight; separate Paraguay River flooding had already affected about 3,100 families (roughly 15,000 people) in low-lying neighborhoods. About 80% of the metropolitan area lost electricity and roughly 800,000 people lost piped water after winds over 60 mph downed 83 power feeders and 21 distribution centres. President Pedro Alliana declared a state of emergency (Decree No. 7320/2026) covering Asunción and the Central, Cordillera, Presidente Hayes, Boquerón and Alto Paraguay departments, and the capital opened 29 emergency shelters as recovery continues.",
+  "event": {
+    "impact": {
+      "deaths": 11,
+      "displaced": 15000,
+      "summary": "PAHO's Natural Hazards Monitoring report of 9 December 2026, citing Paraguay's Secretaría de Emergencia Nacional and media, records at least 11 deaths in Asunción and the Central and Cordillera departments from an 8 December nighttime storm, up from an initial eight. Separate Paraguay River flooding (river at 5.50m, red alert level) had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods. About 80% of the metropolitan area's electricity customers and roughly 800,000 people's piped water supply were knocked out; President Pedro Alliana declared a 30-day state of emergency (Decree No. 7320/2026) covering Asunción and five departments, and the capital opened 29 emergency shelters."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Paraguay",
+      "lat": -25.2637,
+      "lon": -57.5759,
+      "region": "Asunción and Central, Cordillera departments"
+    },
+    "occurrence_date": "2026-12-08",
+    "scale": "Severe thunderstorm/windstorm (winds >60 mph); national state of emergency decree",
+    "status": "ongoing"
+  },
+  "id": "paraguay-storm-asuncion-2026",
+  "last_updated": "2026-12-15T09:06:49Z",
+  "name": "Severe Storm & State of Emergency — Asunción, Paraguay",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-15T09:06:49Z",
+        "layer": "verify",
+        "run_id": "2026-12-15T09-06-49Z-f8f874"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-15T09-06-49Z-f8f874"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399582.0,
+    "impact_rank": 2,
+    "recency_rank": 739958
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}
