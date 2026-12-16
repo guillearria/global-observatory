@@ -154,6 +154,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-33",
+      "retrieved_date": "2026-12-16",
+      "source_name": "UNHCR",
+      "source_url": "https://data.unhcr.org/en/country/sdn",
+      "text": "UNHCR's Operational Data Portal for Sudan (checked 16 December 2026): internally displaced persons within Sudan remain at 8,594,507 (source: Humanitarian Needs Overview), unchanged from the 30 November 2026 update; refugees and asylum-seekers in Sudan now stand at 910,355 (sources: COR, IPP, UNHCR), down slightly from 910,719. Both figures remain labeled 'last updated 30 Nov 2026'.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-08-28",
       "source_name": "UNHCR",
@@ -166,8 +174,8 @@
   "event": {
     "impact": {
       "deaths": null,
-      "displaced": 9505226,
-      "summary": "UNHCR's Sudan country portal records 8,594,507 internally displaced persons within Sudan and 910,719 refugees and asylum-seekers hosted in the country, both a 30 November 2026 update, up slightly for IDPs and down slightly for refugees/asylum-seekers from the prior 31 October figures (8,585,611 and 921,476). UNHCR's regional situation portal most recently recorded 11,321,158 people forcibly displaced by the Sudan crisis (5 October 2026 update); IOM's DTM Cross-Border Monitoring Report (6) separately recorded 4,681,314 people displaced from Sudan into neighbouring countries since April 2023, and 1,110,605 crossing back since January 2024 via its seven monitored border points. UNHCR and IOM said on 6 November that more than 5.2 million people have returned to their areas of origin but many cannot go home due to destroyed or looted housing, three in four IDPs are women and children, and funding shortages now let agencies reach only about one in ten people in need; IOM's relief warehouses are empty after distributing over 40,000 tonnes of aid this year, 15.4 million people nationally urgently require shelter, and only 47% of Sudan's $2.9 billion 2026 humanitarian plan has been funded."
+      "displaced": 9504862,
+      "summary": "UNHCR's Sudan country portal records 8,594,507 internally displaced persons within Sudan (unchanged since the 30 November 2026 update) and 910,355 refugees and asylum-seekers hosted in the country, down slightly from 910,719. UNHCR's regional situation portal most recently recorded 11,321,158 people forcibly displaced by the Sudan crisis (5 October 2026 update); IOM's DTM Cross-Border Monitoring Report (6) separately recorded 4,681,314 people displaced from Sudan into neighbouring countries since April 2023, and 1,110,605 crossing back since January 2024 via its seven monitored border points. UNHCR and IOM said on 6 November that more than 5.2 million people have returned to their areas of origin but many cannot go home due to destroyed or looted housing, three in four IDPs are women and children, and funding shortages now let agencies reach only about one in ten people in need; IOM's relief warehouses are empty after distributing over 40,000 tonnes of aid this year, 15.4 million people nationally urgently require shelter, and only 47% of Sudan's $2.9 billion 2026 humanitarian plan has been funded."
     },
     "live_source_url": "https://data.unhcr.org/en/situations/sudansituation",
     "location": {
@@ -181,18 +189,18 @@
     "status": "ongoing"
   },
   "id": "sudan-displacement-crisis",
-  "last_updated": "2026-12-14T09:08:46Z",
+  "last_updated": "2026-12-16T09:08:14Z",
   "name": "Sudan Displacement Crisis",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-14T09:08:46Z",
+        "at": "2026-12-16T09:08:14Z",
         "layer": "verify",
-        "run_id": "2026-12-14T09-08-46Z-4b5e41"
+        "run_id": "2026-12-16T09-08-14Z-55dcc5"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-14T09-08-46Z-4b5e41"
+    "last_run_id": "2026-12-16T09-08-14Z-55dcc5"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -202,8 +210,8 @@
   },
   "updates": [
     {
-      "date": "2026-12-14",
-      "text": "UNHCR's Sudan country portal (30 November update) put internally displaced persons within Sudan at 8,594,507, up slightly from 8,585,611 a month earlier, while refugees and asylum-seekers hosted in Sudan eased to 910,719 from 921,476."
+      "date": "2026-12-16",
+      "text": "UNHCR's Sudan country portal (30 November update) holds internally displaced persons within Sudan at 8,594,507, unchanged since the prior check, while refugees and asylum-seekers hosted in Sudan eased further to 910,355 from 910,719."
     },
     {
       "date": "2026-11-11",
@@ -268,7 +276,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 20 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 21 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

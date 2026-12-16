@@ -2,6 +2,11 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-15 — World Pulse daily refresh (2026-12-15): new Paraguay storm event; Ecuador, Peru, Gaza, Somalia, Sudan re-verified (`86e89d3`)
+
+- **Added:** paraguay-storm-asuncion-2026
+- **Updated:** california-atmospheric-river-storm-2026, ecuador-floods-el-nino-2026, gaza-meningitis-outbreak-2026, peru-el-nino-floods-2026, somalia-cholera-el-nino-2026, sudan-cholera-outbreak-2026
+
 ## 2026-12-14 — Threat refresh (2026-12-14): AMR, ocean acidification, earthquake re-verified (`5c8a4c4`)
 
 - **Updated:** antimicrobial-resistance, major-earthquake, ocean-acidification

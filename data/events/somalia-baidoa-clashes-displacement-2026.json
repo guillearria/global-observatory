@@ -24,14 +24,22 @@
       "source_url": "https://www.icrc.org/en/news-release/somalia-baidoa-communities-bear-cost-renewed-fighting-el-nino-looms",
       "text": "ICRC news release (17 November 2026), citing UNHCR's Somalia Q3 2026 report: renewed fighting in and around Baidoa has displaced more than 18,000 people, accounting for nearly half of all conflict-related displacement recorded in Somalia during the July-September quarter; Bay region hosts more than half a million displaced people (UNHCR Operational Data Portal). Nearly 26,000 people in Baidoa could face severe food insecurity by late December per IPC experts, aid cuts have caused clinic closures, and the ICRC/Somali Red Crescent Society have transported 527 injured people to hospital since the fighting; the release describes Baidoa as having become 'a ghost town' after the September clashes. The ICRC also warns communities face heavy rainfall and flooding risk from an anticipated El Nino event, and has distributed 10,500 sandbags to Red Crescent clinics and flood-proofed 14 water points.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2026-12-16",
+      "source_name": "UNHCR",
+      "source_url": "https://data.unhcr.org/en/documents/details/125244",
+      "text": "UNHCR Flash Alert #26 (published 15 December 2026) reports that clashes in Baidoa beginning 6 December 2026 and continuing for several days displaced more than 30,000 individuals and caused loss of life and injuries, without giving a specific casualty count.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Clashes displaced civilians in Baidoa, Somalia, during 3-5 September and 28 September-3 October 2026. UNHCR reported more than 14,000 people displaced during the first period and an estimated 5,604 people (934 households) during the second. The ICRC's 17 November release, citing UNHCR's Q3 2026 Somalia report, puts cumulative displacement from the renewed fighting at more than 18,000 people -- nearly half of all conflict-related displacement in Somalia that quarter -- and describes Baidoa as having become 'a ghost town' after the fighting, with 527 injured people transported to hospital, clinic closures from aid cuts, and nearly 26,000 people at risk of severe food insecurity by late December. An anticipated El Nino event adds flood risk for already-displaced communities.",
+  "description": "Clashes for control of Baidoa, South West State, Somalia, have repeatedly displaced civilians since fighting resumed in September 2026, with the largest round beginning 6 December 2026. UNHCR reports successive rounds displaced more than 14,000 people (3-5 September), 5,604 people (28 September-3 October, with 11 deaths and 86 injuries), and now more than 30,000 people in the round that began 6 December, which also caused unquantified loss of life and injuries. The ICRC's November report had found more than 18,000 displaced from the September-October fighting and warned of looming food insecurity and El Nino flood risk for displaced communities.",
   "event": {
     "impact": {
       "deaths": 11,
-      "displaced": 18000,
-      "summary": "UNHCR reported more than 14,000 people displaced during 3-5 September 2026 and an estimated 5,604 people (934 households) during 28 September-3 October; the ICRC's 17 November release, citing UNHCR's Q3 2026 Somalia report, puts cumulative displacement from the renewed Baidoa fighting at more than 18,000 people, nearly half of all conflict-related displacement recorded in Somalia that quarter. Flash Alert #24 reported 11 deaths and 86 injuries for the late-September round; the ICRC separately reports 527 injured people transported to hospital since the fighting began, and warns nearly 26,000 people in Baidoa could face severe food insecurity by late December amid aid cuts and an anticipated El Nino flood risk."
+      "displaced": 30000,
+      "summary": "A new round of clashes in Baidoa beginning 6 December 2026 has displaced more than 30,000 people, per UNHCR Flash Alert #26, with unquantified additional loss of life and injuries -- the largest single displacement round recorded for this event since fighting for control of the town resumed in September 2026. Earlier rounds displaced more than 14,000 people (3-5 September) and 5,604 people (28 September-3 October, with 11 deaths and 86 injuries per Flash Alert #24); the ICRC's 17 November report had put cumulative displacement from the September-October fighting at more than 18,000 and warned of food insecurity and flood risk, without a deduplicated running total across all rounds."
     },
     "live_source_url": "https://data.unhcr.org/en/country/som",
     "location": {
@@ -45,18 +53,18 @@
     "status": "ongoing"
   },
   "id": "somalia-baidoa-clashes-displacement-2026",
-  "last_updated": "2026-12-14T09:07:35Z",
+  "last_updated": "2026-12-16T09:08:38Z",
   "name": "Baidoa Clashes & Displacement — South West State, Somalia",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-14T09:07:35Z",
+        "at": "2026-12-16T09:08:38Z",
         "layer": "verify",
-        "run_id": "2026-12-14T09-07-35Z-25f179"
+        "run_id": "2026-12-16T09-08-38Z-1fcbbf"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-14T09-07-35Z-25f179"
+    "last_run_id": "2026-12-16T09-08-38Z-1fcbbf"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -65,6 +73,10 @@
     "recency_rank": 739862
   },
   "updates": [
+    {
+      "date": "2026-12-15",
+      "text": "UNHCR's Flash Alert #26 reported a new round of clashes in Baidoa beginning 6 December 2026 displaced more than 30,000 individuals and caused unquantified loss of life and injuries -- the largest single displacement round recorded for this event since fighting resumed in September 2026."
+    },
     {
       "date": "2026-11-17",
       "text": "ICRC, citing UNHCR's Q3 2026 Somalia report, put cumulative displacement from the renewed Baidoa fighting at more than 18,000 -- nearly half of Somalia's conflict displacement that quarter -- and reported 527 injured transported to hospital, clinic closures from aid cuts, and up to 26,000 people in Baidoa at risk of severe food insecurity by late December amid El Nino flood risk."
@@ -80,7 +92,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
