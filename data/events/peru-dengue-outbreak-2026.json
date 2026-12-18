@@ -1,0 +1,57 @@
+{
+  "category": "outbreak",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-18",
+      "source_name": "El Peruano (Official Gazette of Peru)",
+      "source_url": "https://www.elperuano.pe/noticia/310936-gobierno-fortalecera-capacidad-de-respuesta-sanitaria-ante-el-nino",
+      "text": "El Peruano reports that Peru's Ministry of Health (Minsa) declared a national health emergency via supreme decree for a period of 90 calendar days, covering all 24 departments of the country and the Constitutional Province of Callao, citing the 2026-2027 El Nino phenomenon's health impacts. The article states the Trujillo-area districts of Florencia de Mora, La Esperanza and El Porvenir -- where La Libertad's regional health authority (Geresa) is running control efforts -- 'registran 17 fallecidos por dengue' (register 17 dengue deaths), describing incidence there as high. No national case count is given.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "Peru's government declared a 90-day national health emergency on 13 December 2026, covering all 24 departments plus the Constitutional Province of Callao, in response to a dengue surge compounded by the 2026-2027 El Nino. El Peruano, the official state gazette, reports the Ministry of Health's decree followed a sharp rise in dengue incidence, with the hardest-hit districts -- Florencia de Mora, La Esperanza and El Porvenir in Trujillo, La Libertad region -- recording 17 deaths from the disease. The declaration authorizes emergency health-sector spending and response measures nationwide; a precise national case count has not yet been confirmed from an authoritative source.",
+  "event": {
+    "impact": {
+      "deaths": 17,
+      "displaced": null,
+      "summary": "El Peruano reports 17 deaths from dengue in three Trujillo-area districts (Florencia de Mora, La Esperanza, El Porvenir) in La Libertad region, where incidence is described as high. The Ministry of Health's 90-day national health emergency decree, covering all 24 departments and Callao, authorizes emergency health-sector spending and response measures nationwide. A confirmed national case or death total has not yet been established from an authoritative source."
+    },
+    "live_source_url": "https://www.elperuano.pe/noticia/310936-gobierno-fortalecera-capacidad-de-respuesta-sanitaria-ante-el-nino",
+    "location": {
+      "country": "Peru",
+      "lat": -12.0464,
+      "lon": -77.0428,
+      "region": "Nationwide (24 departments + Callao); hardest-hit cluster in Trujillo, La Libertad"
+    },
+    "occurrence_date": "2026-12-13",
+    "scale": "National Health Emergency (Decreto Supremo N 021-2026-SA); 90 days",
+    "status": "ongoing"
+  },
+  "id": "peru-dengue-outbreak-2026",
+  "last_updated": "2026-12-18T09:16:59Z",
+  "name": "National Health Emergency — Dengue Outbreak, Peru",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-18T09:16:59Z",
+        "layer": "verify",
+        "run_id": "2026-12-18T09-16-59Z-87c5b0"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-18T09-16-59Z-87c5b0"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399632.0,
+    "impact_rank": 2,
+    "recency_rank": 739963
+  },
+  "updates": [],
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

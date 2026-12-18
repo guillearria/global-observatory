@@ -346,6 +346,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-ecdc-dec16",
+      "retrieved_date": "2026-12-18",
+      "source_name": "ECDC",
+      "source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "text": "ECDC's country overview (page last updated 16 December 2026) reports the Democratic Republic of the Congo has recorded 13,392 confirmed cases, including 6,710 related deaths, as of 15 December 2026 (data up until 15 December), up from 12,956 cases and 6,445 deaths as of 8 December. The outbreak remains spread across the same eight provinces (Ituri, Nord-Kivu, Sud-Kivu, Tshopo, Haut-Uele, Bas-Uele, Sud Ubangi and Nord Ubangi). Uganda's, Kenya's and Nigeria's linked clusters all remain closed with no onward transmission.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-kenya-1",
       "retrieved_date": "2026-10-10",
       "source_name": "ECDC",
@@ -722,12 +730,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 10 December update puts the DRC toll at 12,956 confirmed cases and 6,445 deaths (data through 8 December); WHO's Director-General told a Member State briefing on 11 December the toll has passed 13,000 cases and 6,300 deaths, with transmission halted in four of the eight affected provinces but still spreading in the other four amid escalating violence. WHO has verified 119 attacks on healthcare since May -- including attacks in North Kivu's Cantine and Mabalako that killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team -- and is calling for truces of at least six months covering all parties and provinces. Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster closed out in November, and Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
+  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 16 December update puts the DRC toll at 13,392 confirmed cases and 6,710 deaths (data through 15 December); WHO's Director-General told a Member State briefing on 11 December the toll has passed 13,000 cases and 6,300 deaths, with transmission halted in four of the eight affected provinces but still spreading in the other four amid escalating violence. WHO has verified 119 attacks on healthcare since May -- including attacks in North Kivu's Cantine and Mabalako that killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team -- and is calling for truces of at least six months covering all parties and provinces. Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster closed out in November, and Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
   "event": {
     "impact": {
-      "deaths": 6445,
+      "deaths": 6710,
       "displaced": null,
-      "summary": "WHO's Director-General, briefing Member States on 11 December 2026, put the DRC toll at over 13,000 confirmed cases and more than 6,300 deaths, with about 3,600 recoveries; ECDC's more granular 10 December count holds at 12,956 confirmed cases and 6,445 deaths (data through 8 December). Transmission has halted in four of the eight affected provinces but continues in the other four amid violence: WHO has verified 119 attacks on healthcare since May, including attacks on Cantine and Mabalako in North Kivu that killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team. The Director-General called insecurity the single-biggest barrier to control and urged truces of at least six months across all parties and provinces. Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster and Uganda's linked outbreak are both already closed."
+      "summary": "WHO's Director-General, briefing Member States on 11 December 2026, put the DRC toll at over 13,000 confirmed cases and more than 6,300 deaths, with about 3,600 recoveries; ECDC's more granular 16 December update puts the toll at 13,392 confirmed cases and 6,710 deaths (data through 15 December). Transmission has halted in four of the eight affected provinces but continues in the other four amid violence: WHO has verified 119 attacks on healthcare since May, including attacks on Cantine and Mabalako in North Kivu that killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team. The Director-General called insecurity the single-biggest barrier to control and urged truces of at least six months across all parties and provinces. Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster and Uganda's linked outbreak are both already closed."
     },
     "live_source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
     "location": {
@@ -741,18 +749,18 @@
     "status": "ongoing"
   },
   "id": "ebola-bundibugyo-drc-2026",
-  "last_updated": "2026-12-16T09:11:54Z",
+  "last_updated": "2026-12-18T09:13:58Z",
   "name": "Ebola (Bundibugyo virus) — DR Congo & Uganda",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-16T09:11:54Z",
+        "at": "2026-12-18T09:13:58Z",
         "layer": "verify",
-        "run_id": "2026-12-16T09-11-54Z-a2497a"
+        "run_id": "2026-12-18T09-13-58Z-166a57"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-16T09-11-54Z-a2497a"
+    "last_run_id": "2026-12-18T09-13-58Z-166a57"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -761,6 +769,10 @@
     "recency_rank": 739751
   },
   "updates": [
+    {
+      "date": "2026-12-16",
+      "text": "ECDC's 16 December update raised the DRC toll to 13,392 confirmed cases and 6,710 deaths (data through 15 December), up from 12,956/6,445 on 10 December. The outbreak remains spread across the same eight provinces; Uganda, Kenya and Nigeria's linked clusters remain closed."
+    },
     {
       "date": "2026-12-11",
       "text": "WHO's DG told Member States (11 Dec) the DRC toll passed 13,000 cases/6,300 deaths; transmission halted in 4 of 8 provinces, still spreading elsewhere amid violence. WHO verified 119 healthcare attacks since May, including North Kivu attacks killing ~100 civilians, displacing 34,000+, and urged 6-month truces. Nigeria's outbreak was declared over 8 Dec after 42 days with no secondary cases."
@@ -795,27 +807,11 @@
     },
     {
       "date": "2026-10-31",
-      "text": "ECDC's country overview (updated 30 October) raised the DRC toll to 10,274 confirmed cases and 4,992 deaths (data through 28 October), up from 9,964/4,851 four days earlier (data through 24 October); Kenya's linked case count held steady at nine confirmed cases and two deaths."
-    },
-    {
-      "date": "2026-10-27",
-      "text": "ECDC's country overview (data as of 25 October) raised the DRC toll to 9,964 confirmed cases and 4,851 deaths (data through 24 October), up from 9,704/4,687; Kenya's linked case count held at nine, but its death toll rose to two (from one) as of 25 October."
-    },
-    {
-      "date": "2026-10-24",
-      "text": "ECDC's country overview (updated 23 October) raised the DRC toll to 9,704 confirmed cases and 4,687 deaths (data through 20 October), up from 9,552/4,602; Kenya's linked case count rose to nine confirmed cases and one death (as of 22 October), up from eight, with the ninth case reported 20 October and no evidence of community transmission."
-    },
-    {
-      "date": "2026-10-20",
-      "text": "DRC's confirmed toll rose to 9,455 cases and 4,561 deaths (data through 17 October), with North Ubangi confirmed as an eighth affected province; Kenya's case count grew to eight, including one death, after six new cases -- a relative and three healthcare workers on 17 October, and a patient attendant on 18 October -- all linked to and in contact with the first patient."
+      "text": "Through the second half of October, ECDC's country overviews tracked the DRC toll rising from 9,277 cases/4,478 deaths (data through 14 Oct, North Ubangi confirmed as an eighth affected province by 17 Oct) to 10,274/4,992 (through 28 Oct); Kenya's linked cluster grew from two to nine confirmed cases, with its death toll rising to two by 25 October."
     },
     {
       "date": "2026-10-18",
       "text": "WHO AFRO reported Kenya's third confirmed case on 16 October -- a 65-year-old woman, a close family contact of the first patient -- bringing Kenya's total to three cases and one death; the second and third patients were both already under quarantine when they fell ill, 127 of 130 listed contacts remain in quarantine, and Kenya's Ministry of Health reports no evidence of community transmission."
-    },
-    {
-      "date": "2026-10-17",
-      "text": "ECDC's 16 October data cut put the DRC toll at 9,277 confirmed cases and 4,478 deaths (data through 14 October), up from 9,144/4,410 on 12 October, with media reports of a possible eighth affected province (North Ubangi). Kenya confirmed a second case on 14 October, a close family contact of its first patient, now in a treatment centre."
     },
     {
       "date": "2026-10-15",
@@ -860,7 +856,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 90 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 91 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

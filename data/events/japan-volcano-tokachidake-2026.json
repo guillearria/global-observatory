@@ -26,6 +26,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-12",
+      "retrieved_date": "2026-12-18",
+      "source_name": "Japan Meteorological Agency (JMA)",
+      "source_url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261218160000_108.html",
+      "text": "JMA's Tokachidake Explanatory Information Bulletin No. 41, issued 18 December 2026 at 16:00 JST (Sapporo Regional Meteorological Observatory), continues Alert Level 2 (crater-vicinity restriction); an eruption could still affect the area within approximately 1.5 km of crater 62-2, with large ballistic rocks the main hazard near the vent and ash and small rocks possible downwind. Seismicity near crater 62-2 has risen at times, with occasional volcanic tremor; deep-seated inflation near the mountain, ongoing since March, remains slowed since around August. Thermal activity remains elevated at crater 62-2 and the Furikosawa fumarole group.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-08",
       "source_name": "Japan Meteorological Agency (JMA)",
@@ -109,18 +117,18 @@
     "status": "ongoing"
   },
   "id": "japan-volcano-tokachidake-2026",
-  "last_updated": "2026-12-16T09:08:11Z",
+  "last_updated": "2026-12-18T09:06:33Z",
   "name": "Volcanic Unrest — Mount Tokachidake, Japan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-16T09:08:11Z",
+        "at": "2026-12-18T09:06:33Z",
         "layer": "verify",
-        "run_id": "2026-12-16T09-08-11Z-46a10a"
+        "run_id": "2026-12-18T09-06-33Z-d1d446"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-16T09-08-11Z-46a10a"
+    "last_run_id": "2026-12-18T09-06-33Z-d1d446"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -152,7 +160,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 11 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 12 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
