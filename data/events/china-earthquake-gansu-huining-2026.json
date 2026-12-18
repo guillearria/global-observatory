@@ -1,0 +1,73 @@
+{
+  "category": "earthquake",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-18",
+      "source_name": "USGS",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-13&endtime=2026-12-14&minmagnitude=5&minlatitude=34&maxlatitude=37&minlongitude=103&maxlongitude=107",
+      "text": "USGS's earthquake catalog records a magnitude 5.4 (Mww) earthquake on 13 December 2026 at 21:13:20 UTC, located 74 km ENE of Dingxi, China, at a depth of 10 km (event id us7000u61t).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-18",
+      "source_name": "GDACS",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1582524&eventtype=EQ",
+      "text": "GDACS's earthquake report (event id 1582524, inserted 14 December 2026, 02:57 UTC) rates the event an Overall Green alert for low humanitarian impact, locating it at 35.8443, 105.3684 (China) at a depth of 10 km on 13 December 2026, 21:13 UTC, with a GDACS score of 0.5 and about 40,000 people exposed to MMI VI shaking.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-18",
+      "source_name": "Al Jazeera, citing Chinese state media",
+      "source_url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+      "text": "Al Jazeera (14 December 2026), citing Chinese state media: at least 62 people killed (60 in Gansu province, 2 in neighbouring Ningxia) and 121 injured (116 in Gansu, 5 in Ningxia); the quake struck Huining county, Baiyin city, Gansu at 5:13am local time (21:13 GMT), depth 10 km. More than 6,300 houses in Gansu were confirmed damaged or destroyed. President Xi Jinping ordered \"all-out\" rescue efforts; Xinhua reported a rescue team of over 900 people, 202 vehicles and 26 sniffer dogs, and the Ministry of Emergency Management is sending winter tents, stoves and heavy coats while working to evacuate and shelter residents. Snowfall, freezing temperatures and debris/landslides blocking rural roads have hampered relief operations. These casualty and damage figures originate from Chinese state media, not an allowlisted primary source, and are recorded as unverified.",
+      "verification_status": "unverified"
+    }
+  ],
+  "description": "A magnitude 5.4 earthquake struck Huining County, Gansu province, in northwest China on 14 December 2026 (13 December 21:13 UTC), at a depth of 10 km. GDACS rates the event a Green alert for low humanitarian impact, with about 40,000 people estimated exposed to MMI VI shaking. Chinese state media, cited by international outlets, report a much higher casualty toll than GDACS's automated model -- around 60 deaths and more than 120 injuries -- and over 6,300 damaged or destroyed houses; that toll has not been confirmed via an authoritative primary source and is recorded here as unverified. Freezing temperatures and snowfall are complicating search-and-rescue and relief operations.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": null,
+      "summary": "GDACS rates the earthquake a Green alert (low humanitarian impact), modeling about 40,000 people exposed to MMI VI shaking. Media reports citing Chinese state media put the toll far higher -- around 60 deaths (60 in Gansu, 2 in neighbouring Ningxia) and more than 120 injuries, with over 6,300 houses damaged or destroyed in Gansu -- but this figure has not been confirmed via an authoritative primary source and is recorded as unverified. China's Ministry of Emergency Management has dispatched winter tents, stoves and heavy coats, and authorities have established emergency resettlement sites as freezing temperatures and snowfall complicate relief efforts."
+    },
+    "live_source_url": "https://www.gdacs.org/report.aspx?eventid=1582524&eventtype=EQ",
+    "location": {
+      "country": "China",
+      "lat": 35.8443,
+      "lon": 105.3684,
+      "region": "Huining County, Baiyin City, Gansu Province (near the Ningxia border)"
+    },
+    "occurrence_date": "2026-12-14",
+    "scale": "M5.4 (USGS; CENC M5.8); GDACS Green alert",
+    "status": "ongoing"
+  },
+  "id": "china-earthquake-gansu-huining-2026",
+  "last_updated": "2026-12-18T09:18:32Z",
+  "name": "M5.4 Earthquake, Huining County, Gansu, China",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-18T09:18:32Z",
+        "layer": "verify",
+        "run_id": "2026-12-18T09-18-32Z-c50ff7"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-18T09-18-32Z-c50ff7"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399641.0,
+    "impact_rank": 1,
+    "recency_rank": 739964
+  },
+  "updates": [],
+  "verification": {
+    "confidence": "medium",
+    "notes": "gate: 2 verified, 0 disputed, 1 unverified -> partial",
+    "status": "partial"
+  }
+}
