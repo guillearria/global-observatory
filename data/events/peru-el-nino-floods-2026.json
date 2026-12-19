@@ -24,39 +24,47 @@
       "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-30-november-2026",
       "text": "PAHO's Natural Hazards Monitoring report of 30 November 2026, citing unofficial media reports of 29 November 2026, states that flooding in Piura, Peru left more than 2,000 families affected in the urban area of Piura city, with more than 400 people rescued and evacuated and one death (an older adult who could not reach timely medical care after floodwater blocked the ambulance). Six airports were declared in emergency and Peru's National Institute of Civil Defense (INDECI) activated a temporary shelter at the Los Algarrobos coliseum.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2026-12-19",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 17 December 2026, citing Peru's National Institute of Civil Defense (INDECI), reports a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026: 'at least 13 deaths', '10 injuries' and 'four missing persons', with 68 people registered as directly affected and 127 as affected overall, 23 homes destroyed and 54 others affected; INDECI attributed the event to intense rainfall recorded in the area, with regional authorities also pointing to a collapsed water channel fed by a small stream.",
+      "verification_status": "verified"
     }
   ],
-  "description": "A coastal El Nino event has brought heavy rain and flooding to Peru's northern coast since February 2026, prompting a series of nationwide states of emergency. PAHO's official count stands at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco, under the ongoing 2026-2027 coastal El Nino; Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026, covering 1,380 districts at risk from intense rainfall. A fresh flooding episode in Piura city in late November, reported by PAHO on 30 November, affected more than 2,000 families, prompted over 400 rescues/evacuations and caused one further death; Peru's ENFEN committee expects the extraordinary-magnitude event to persist through February 2027.",
+  "description": "A coastal El Niño event has brought heavy rain, flooding and landslides across Peru since February 2026, prompting a series of nationwide states of emergency. PAHO's official count stood at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco, under the ongoing 2026-2027 coastal El Niño; Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026, covering 1,380 districts at risk from intense rainfall. Rain-triggered disasters have continued since: a late-November flooding episode in Piura city affected more than 2,000 families and caused one death, and heavy rain triggered a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026 that killed at least 13 people, injured 10 and left 4 missing; Peru's ENFEN committee expects the extraordinary-magnitude El Niño to persist through February 2027.",
   "event": {
     "impact": {
-      "deaths": 70,
+      "deaths": 83,
       "displaced": null,
-      "summary": "PAHO's Regional Situation Report #3 (18 November 2026) records at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Nino. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall. A further, locally reported flooding episode in Piura city in late November (PAHO, 30 November, citing unofficial media) affected more than 2,000 families, triggered over 400 rescues/evacuations, and caused one additional death; six airports were declared in emergency and INDECI opened a temporary shelter at the Los Algarrobos coliseum. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
+      "summary": "PAHO's Regional Situation Report #3 (18 November 2026) recorded at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Niño. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall. A late-November flooding episode in Piura city (PAHO, 30 November) affected more than 2,000 families, triggered over 400 rescues/evacuations and caused one additional death. Heavy rain then triggered a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026 (PAHO, 17 December, citing INDECI), killing at least 13 people, injuring 10, leaving 4 missing, destroying 23 homes and affecting 54 more, with 68 people registered as directly affected and 127 as affected overall. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
     },
     "live_source_url": "https://www.paho.org/es/temas/fenomeno-nino",
     "location": {
       "country": "Peru",
       "lat": -5.0,
       "lon": -80.5,
-      "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts across 24 departments nationwide"
+      "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts across 24 departments nationwide, including Huancavelica"
     },
     "occurrence_date": "2026-02-01",
     "scale": "Nationwide El Niño emergency; 1,380 districts under rain state of emergency (Supreme Decree 149-2026-PCM, 3 Nov 2026)",
     "status": "ongoing"
   },
   "id": "peru-el-nino-floods-2026",
-  "last_updated": "2026-12-17T09:06:30Z",
+  "last_updated": "2026-12-19T09:09:09Z",
   "name": "El Niño Floods, Rains & Wildfires — Peru",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-17T09:06:30Z",
+        "at": "2026-12-19T09:09:09Z",
         "layer": "verify",
-        "run_id": "2026-12-17T09-06-30Z-1c6ffe"
+        "run_id": "2026-12-19T09-09-09Z-d53598"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-17T09-06-30Z-1c6ffe"
+    "last_run_id": "2026-12-19T09-09-09Z-d53598"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -66,13 +74,17 @@
   },
   "updates": [
     {
+      "date": "2026-12-16",
+      "text": "Heavy rain triggered a landslide in Ascensión district, Huancavelica, on the night of 16 December, killing at least 13 people, injuring 10 and leaving 4 missing; 23 homes were destroyed and 54 more affected (PAHO/INDECI, 17 December)."
+    },
+    {
       "date": "2026-11-30",
       "text": "PAHO reported (citing unofficial media) a fresh flooding episode in Piura city: more than 2,000 families affected, over 400 people rescued/evacuated, one death, six airports declared in emergency, and a temporary shelter opened at the Los Algarrobos coliseum."
     }
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

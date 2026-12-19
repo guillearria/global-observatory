@@ -1,0 +1,64 @@
+{
+  "category": "industrial",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-19",
+      "source_name": "Government of Serbia",
+      "source_url": "https://www.srbija.gov.rs/vest/1014690/u-eksploziji-u-fabrici-prva-iskra-u-baricu-stradalo-16-osoba.php",
+      "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs), on a session of the Republic Emergency Staff chaired by Deputy Prime Minister and Interior Minister Ivica Dačić: the explosion at the 'Prva Iskra' factory in Barič killed 16 people -- \"један ватрогасац-спасилац и 15 грађана\" (\"one firefighter-rescuer and 15 citizens\") -- and that 48 people were pulled from the rubble alive (\"спасено и извучено 48 особа\"), with a total of 979 members of the Sector for Emergency Situations taking part in the response; the fire at the plant, including the area known as 'Sector A,' was extinguished on 16 December.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-19",
+      "source_name": "B92",
+      "source_url": "https://www.b92.net/english/politics/293623/eu-civil-protection-mechanism-activated-at-serbian-government-session/vest",
+      "text": "News agency reporting (B92, 14 December 2026) states that Serbia's caretaker government, at an emergency session, declared a natural disaster and a technological/industrial accident covering the Belgrade municipalities of Obrenovac and Čukarica, declared a state of emergency in the settlement of Barič, and activated the EU Civil Protection Mechanism following the Prva Iskra plant explosion; special donation accounts in dinars and foreign currency were opened for affected residents.",
+      "verification_status": "unverified"
+    }
+  ],
+  "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Barič, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. Serbia's Republic Emergency Staff reported on 18 December that the blast killed 16 people — a firefighter-rescuer and 15 civilians — and that 48 people were pulled from the rubble alive, with 979 Sector for Emergency Situations personnel deployed; widely reported injury counts run into the thousands but have not been confirmed by an authoritative government figure. The government declared a disaster covering Obrenovac and Čukarica municipalities and a state of emergency in Barič, and activated the EU Civil Protection Mechanism on 14 December; the cause remains under investigation by the organized-crime prosecutor's office, with sabotage not ruled out.",
+  "event": {
+    "impact": {
+      "deaths": 16,
+      "displaced": null,
+      "summary": "Serbia's Republic Emergency Staff, chaired by Deputy PM/Interior Minister Ivica Dačić, reported on 18 December 2026 that the 12 December explosions at the Prva Iskra plant in Barič killed 16 people -- one firefighter-rescuer and 15 civilians -- and that 48 people were rescued from the rubble, with 979 emergency-services personnel deployed in the response; the fire at the plant was extinguished on 16 December. News media have widely reported more than 1,700 injuries and large-scale evacuations, but no authoritative government injury total has been confirmed. The caretaker government declared a disaster (natural disaster and technological/industrial accident) covering Obrenovac and Čukarica municipalities and a state of emergency in Barič, and activated the EU Civil Protection Mechanism on 14 December 2026; the cause is under investigation and sabotage has not been ruled out."
+    },
+    "live_source_url": "https://www.srbija.gov.rs/vesti/en/",
+    "location": {
+      "country": "Serbia",
+      "lat": 44.633,
+      "lon": 20.233,
+      "region": "Barič, Obrenovac municipality, Belgrade"
+    },
+    "occurrence_date": "2026-12-12",
+    "scale": "16 confirmed deaths; national disaster declaration; EU Civil Protection Mechanism activated",
+    "status": "ongoing"
+  },
+  "id": "serbia-explosion-baric-2026",
+  "last_updated": "2026-12-19T09:14:16Z",
+  "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-19T09:14:16Z",
+        "layer": "verify",
+        "run_id": "2026-12-19T09-14-16Z-ed82f5"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-19T09-14-16Z-ed82f5"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399622.0,
+    "impact_rank": 2,
+    "recency_rank": 739962
+  },
+  "verification": {
+    "confidence": "medium",
+    "notes": "gate: 1 verified, 0 disputed, 1 unverified -> partial",
+    "status": "partial"
+  }
+}

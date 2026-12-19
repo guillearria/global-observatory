@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:18:32Z",
+  "last_updated": "2026-12-19T09:14:16Z",
   "published": [
     {
       "category": "flood",
@@ -558,7 +558,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-17",
+          "retrieved_date": "2026-12-19",
           "source_name": "Office of the Governor of California",
           "source_url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
           "text": "Governor's press release, 2 December 2026: 'Governor Newsom today proclaimed a state of emergency in Los Angeles and Ventura counties to help communities recover' from 'the powerful atmospheric river storm that began on December 1,' which caused 'mud and debris flows that damaged infrastructure.' The release states the storm forced seven full and sixteen partial state park closures across the two counties during the storm's peak, and notes additional storms were approaching as the proclamation was issued.",
@@ -584,18 +584,18 @@
         "status": "ongoing"
       },
       "id": "california-atmospheric-river-storm-2026",
-      "last_updated": "2026-12-17T09:06:30Z",
+      "last_updated": "2026-12-19T09:09:09Z",
       "name": "Atmospheric River Storm & State of Emergency — Los Angeles & Ventura Counties, California",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-17T09:06:30Z",
+            "at": "2026-12-19T09:09:09Z",
             "layer": "verify",
-            "run_id": "2026-12-17T09-06-30Z-f19ee0"
+            "run_id": "2026-12-19T09-09-09Z-b83794"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-17T09-06-30Z-f19ee0"
+        "last_run_id": "2026-12-19T09-09-09Z-b83794"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -4256,14 +4256,38 @@
           "source_url": "https://news.un.org/en/story/2026/12/1168934",
           "text": "The same UN News report (4 December 2026) states WHO describes Gaza's health system as 'at a breaking point': about 40 hospitals are close to losing fuel due to limits on fuel and spare-parts imports and a lack of funding, WHO spends roughly $1.5 million a month on fuel for health facilities, back-up generators have run continuously for three years, Israel's dual-use policy limits entry of equipment needed for lab analysis to confirm diagnoses, more than 700 people depend on dialysis machines, and, per WHO's latest monitoring report, not a single hospital in Gaza remains fully functional.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-19",
+          "source_name": "OCHA oPt",
+          "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+          "text": "OCHA's Humanitarian Situation Report of 26 November 2026 states that WHO's Early Warning, Alert and Response System recorded 692 suspected meningitis cases in Gaza between 1 October and 23 November 2026 (476 suspected viral, 216 suspected bacterial); October alone saw 272 suspected viral cases, more than five times the February-March monthly average of 45-50, plus 108 suspected bacterial cases, and 1-23 November saw 204 suspected viral and 108 suspected bacterial cases. 'Four associated deaths have been recorded since late August,' with cases predominantly among infants under one year of age.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-4",
+          "retrieved_date": "2026-12-19",
+          "source_name": "OCHA oPt",
+          "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+          "text": "OCHA's Humanitarian Situation Report of 10 December 2026, covering 1-7 December, states under Health Cluster reporting: 'Some 61 probable meningitis cases were reported, with no associated deaths.'",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-5",
+          "retrieved_date": "2026-12-19",
+          "source_name": "OCHA oPt",
+          "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+          "text": "OCHA's Humanitarian Situation Report of 17 December 2026 states that, per the Health Cluster, '58 probable meningitis cases were reported' (51 viral, 7 bacterial) for the week of 7-13 December, 'a 34 per cent decrease compared with the preceding week'; no deaths are reported for this period.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A meningitis outbreak has surged across the Gaza Strip since mid-October 2026, with WHO reporting more than 570 suspected cases and three deaths as of early December — about four times as many infections as the same period last year, with babies making up 70% of cases. WHO's oPt Representative, Dr Reinhilde Van De Weerdt, said the surge is 'extremely worrying because meningitis develops very quickly,' warning that Gaza's health system is 'at a breaking point' as around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional. Limits on importing fuel, spare parts and dual-use equipment are also hampering the laboratory testing needed to confirm diagnoses.",
+      "description": "A meningitis outbreak has spread across the Gaza Strip since October 2026, with WHO's Early Warning, Alert and Response System recording 692 suspected cases (476 viral, 216 bacterial) between 1 October and 23 November and four associated deaths since late August, mostly among infants under one. OCHA's weekly Health Cluster reporting shows the outbreak continuing into December — 61 further probable cases in the week of 1-7 December and 58 in the week of 7-13 December, the latter a 34% drop from the week before — with no further deaths reported in that period. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional, while restrictions on fuel, spare parts and dual-use equipment are hampering the lab testing needed to confirm diagnoses.",
       "event": {
         "impact": {
-          "deaths": 3,
+          "deaths": 4,
           "displaced": null,
-          "summary": "WHO reported on 4 December 2026 that Gaza has recorded more than 570 suspected meningitis cases and 3 deaths since mid-October 2026 — about four times the infection rate of the same period last year — with babies accounting for 70% of cases. WHO's oPt Representative Dr Reinhilde Van De Weerdt called the health system 'at a breaking point': around 40 hospitals are close to losing fuel (WHO spends about $1.5 million a month on fuel for health facilities), backup generators have run continuously for three years, and no hospital in Gaza remains fully functional. Restrictions on fuel, spare parts and dual-use equipment imports are also hampering lab confirmation of cases, and more than 700 people depend on dialysis machines."
+          "summary": "WHO's Early Warning, Alert and Response System recorded 692 suspected meningitis cases in Gaza (476 viral, 216 bacterial) between 1 October and 23 November 2026, and four associated deaths since late August, with cases predominantly among infants under one, per OCHA's 26 November Humanitarian Situation Report. OCHA's subsequent weekly reports show the outbreak continuing but easing: 61 further probable cases in the week of 1-7 December, and 58 probable cases (51 viral, 7 bacterial) in the week of 7-13 December — a 34% decrease from the preceding week — with no further deaths reported in either week. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel, no hospital in Gaza remains fully functional, and restrictions on fuel, spare parts and dual-use equipment imports are hampering the lab confirmation of cases."
         },
         "live_source_url": "https://www.ochaopt.org/",
         "location": {
@@ -4272,33 +4296,39 @@
           "lon": 34.37,
           "region": "Gaza Strip"
         },
-        "occurrence_date": "2026-10-15",
-        "scale": "570+ suspected cases since mid-October 2026, ~4x last year's rate",
+        "occurrence_date": "2026-10-01",
+        "scale": "692 suspected cases 1 Oct-23 Nov (WHO/OCHA); still 58 new cases in week of 7-13 Dec, trending down",
         "status": "ongoing"
       },
       "id": "gaza-meningitis-outbreak-2026",
-      "last_updated": "2026-12-17T09:06:30Z",
+      "last_updated": "2026-12-19T09:09:09Z",
       "name": "Meningitis Outbreak — Gaza Strip",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-17T09:06:30Z",
+            "at": "2026-12-19T09:09:09Z",
             "layer": "verify",
-            "run_id": "2026-12-17T09-06-30Z-f07fc9"
+            "run_id": "2026-12-19T09-09-09Z-cc210c"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-17T09-06-30Z-f07fc9"
+        "last_run_id": "2026-12-19T09-09-09Z-cc210c"
       },
       "schema_version": "1.0",
       "sort_keys": {
-        "composite": 7399041.0,
+        "composite": 7398901.0,
         "impact_rank": 1,
-        "recency_rank": 739904
+        "recency_rank": 739890
       },
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "text": "OCHA's weekly Health Cluster reporting puts the cumulative suspected-case count at 692 (1 Oct-23 Nov) plus a further 61 (1-7 Dec) and 58 (7-13 Dec, down 34% week-on-week), with the confirmed death toll at 4 since late August -- superseding the earlier UN News figure of 570+ cases/3 deaths and showing the weekly caseload easing in December."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -8165,14 +8195,22 @@
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-9-december-2026",
           "text": "The same PAHO report states that, separately from the storm deaths, flooding from the Paraguay River -- which reached 5.50 metres, its red alert level -- had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods including Bañado Norte, Bañado Sur and Chacarita, where residents were evacuated.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-4",
+          "retrieved_date": "2026-12-19",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-15-december-2026",
+          "text": "PAHO's Natural Hazards Monitoring report of 15 December 2026, citing Paraguay's Ministry of Public Works and Communications (MOPC), states that about 18,000 families nationwide were affected by El Niño-related adverse weather as of 14 December 2026, and about 12,000 were evacuated across four areas: 6,000 in Asunción, 3,000 in Concepción, 1,500 in San Pedro and 1,500 in Cordillera. Media reports cited in the same entry describe continuing flooding in several departments with road closures, isolated communities, and disrupted essential services including access to the General Hospital of Itapúa; no deaths are reported in this entry.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A severe nighttime thunderstorm killed at least 11 people and cut power to most of greater Asunción, Paraguay, on 8 December 2026, prompting a 30-day national state of emergency. PAHO's Natural Hazards Monitoring report of 9 December, citing Paraguay's Secretaría de Emergencia Nacional and media, put the toll at 11 dead in Asunción and the Central and Cordillera departments, up from an initial eight; separate Paraguay River flooding had already affected about 3,100 families (roughly 15,000 people) in low-lying neighborhoods. About 80% of the metropolitan area lost electricity and roughly 800,000 people lost piped water after winds over 60 mph downed 83 power feeders and 21 distribution centres. President Pedro Alliana declared a state of emergency (Decree No. 7320/2026) covering Asunción and the Central, Cordillera, Presidente Hayes, Boquerón and Alto Paraguay departments, and the capital opened 29 emergency shelters as recovery continues.",
+      "description": "A severe nighttime thunderstorm killed at least 11 people and cut power to most of greater Asunción, Paraguay, on 8 December 2026, prompting a 30-day national state of emergency. PAHO's Natural Hazards Monitoring report of 9 December, citing Paraguay's Secretaría de Emergencia Nacional and media, put the toll at 11 dead in Asunción and the Central and Cordillera departments, up from an initial eight. About 80% of the metropolitan area lost electricity and roughly 800,000 people lost piped water; President Pedro Alliana declared a state of emergency (Decree No. 7320/2026) covering Asunción and five departments. The storm compounded separate El Niño-driven Paraguay River flooding: PAHO's 15 December report, citing Paraguay's public works ministry (MOPC), puts the nationwide toll at about 18,000 families affected and roughly 12,000 evacuated across four areas, including 6,000 in Asunción alone — nearly double the 3,100 families first reported evacuated there — as flooding and disrupted services continued into mid-December.",
       "event": {
         "impact": {
           "deaths": 11,
           "displaced": 15000,
-          "summary": "PAHO's Natural Hazards Monitoring report of 9 December 2026, citing Paraguay's Secretaría de Emergencia Nacional and media, records at least 11 deaths in Asunción and the Central and Cordillera departments from an 8 December nighttime storm, up from an initial eight. Separate Paraguay River flooding (river at 5.50m, red alert level) had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods. About 80% of the metropolitan area's electricity customers and roughly 800,000 people's piped water supply were knocked out; President Pedro Alliana declared a 30-day state of emergency (Decree No. 7320/2026) covering Asunción and five departments, and the capital opened 29 emergency shelters."
+          "summary": "PAHO's Natural Hazards Monitoring report of 9 December 2026, citing Paraguay's Secretaría de Emergencia Nacional and media, records at least 11 deaths in Asunción and the Central and Cordillera departments from an 8 December nighttime storm, up from an initial eight. Separate Paraguay River flooding (river at 5.50m, red alert level) had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods. About 80% of the metropolitan area's electricity customers and roughly 800,000 people's piped water supply were knocked out; President Pedro Alliana declared a 30-day state of emergency (Decree No. 7320/2026) covering Asunción and five departments, and the capital opened 29 emergency shelters. PAHO's 15 December report, citing Paraguay's MOPC, puts the broader, nationwide El Niño-related weather toll at about 18,000 families affected and roughly 12,000 families evacuated across four areas (6,000 in Asunción, 3,000 in Concepción, 1,500 in San Pedro, 1,500 in Cordillera) as of 14 December, with flooding, road closures and disrupted essential services continuing in several departments; no additional deaths have been reported."
         },
         "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
         "location": {
@@ -8186,18 +8224,18 @@
         "status": "ongoing"
       },
       "id": "paraguay-storm-asuncion-2026",
-      "last_updated": "2026-12-17T09:06:31Z",
+      "last_updated": "2026-12-19T09:09:21Z",
       "name": "Severe Storm & State of Emergency — Asunción, Paraguay",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-17T09:06:31Z",
+            "at": "2026-12-19T09:09:21Z",
             "layer": "verify",
-            "run_id": "2026-12-17T09-06-31Z-523b0b"
+            "run_id": "2026-12-19T09-09-21Z-9e4a50"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-17T09-06-31Z-523b0b"
+        "last_run_id": "2026-12-19T09-09-21Z-9e4a50"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8205,9 +8243,15 @@
         "impact_rank": 2,
         "recency_rank": 739958
       },
+      "updates": [
+        {
+          "date": "2026-12-14",
+          "text": "PAHO, citing Paraguay's MOPC, reported a much broader nationwide picture of the same El Niño-driven flooding: about 18,000 families affected and roughly 12,000 evacuated across four areas, including 6,000 families in Asunción alone -- nearly double the roughly 3,100 families first reported evacuated there. No additional deaths were reported."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -8441,39 +8485,47 @@
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-30-november-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 30 November 2026, citing unofficial media reports of 29 November 2026, states that flooding in Piura, Peru left more than 2,000 families affected in the urban area of Piura city, with more than 400 people rescued and evacuated and one death (an older adult who could not reach timely medical care after floodwater blocked the ambulance). Six airports were declared in emergency and Peru's National Institute of Civil Defense (INDECI) activated a temporary shelter at the Los Algarrobos coliseum.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-4",
+          "retrieved_date": "2026-12-19",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
+          "text": "PAHO's Natural Hazards Monitoring report of 17 December 2026, citing Peru's National Institute of Civil Defense (INDECI), reports a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026: 'at least 13 deaths', '10 injuries' and 'four missing persons', with 68 people registered as directly affected and 127 as affected overall, 23 homes destroyed and 54 others affected; INDECI attributed the event to intense rainfall recorded in the area, with regional authorities also pointing to a collapsed water channel fed by a small stream.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A coastal El Nino event has brought heavy rain and flooding to Peru's northern coast since February 2026, prompting a series of nationwide states of emergency. PAHO's official count stands at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco, under the ongoing 2026-2027 coastal El Nino; Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026, covering 1,380 districts at risk from intense rainfall. A fresh flooding episode in Piura city in late November, reported by PAHO on 30 November, affected more than 2,000 families, prompted over 400 rescues/evacuations and caused one further death; Peru's ENFEN committee expects the extraordinary-magnitude event to persist through February 2027.",
+      "description": "A coastal El Niño event has brought heavy rain, flooding and landslides across Peru since February 2026, prompting a series of nationwide states of emergency. PAHO's official count stood at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco, under the ongoing 2026-2027 coastal El Niño; Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026, covering 1,380 districts at risk from intense rainfall. Rain-triggered disasters have continued since: a late-November flooding episode in Piura city affected more than 2,000 families and caused one death, and heavy rain triggered a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026 that killed at least 13 people, injured 10 and left 4 missing; Peru's ENFEN committee expects the extraordinary-magnitude El Niño to persist through February 2027.",
       "event": {
         "impact": {
-          "deaths": 70,
+          "deaths": 83,
           "displaced": null,
-          "summary": "PAHO's Regional Situation Report #3 (18 November 2026) records at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Nino. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall. A further, locally reported flooding episode in Piura city in late November (PAHO, 30 November, citing unofficial media) affected more than 2,000 families, triggered over 400 rescues/evacuations, and caused one additional death; six airports were declared in emergency and INDECI opened a temporary shelter at the Los Algarrobos coliseum. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
+          "summary": "PAHO's Regional Situation Report #3 (18 November 2026) recorded at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Niño. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall. A late-November flooding episode in Piura city (PAHO, 30 November) affected more than 2,000 families, triggered over 400 rescues/evacuations and caused one additional death. Heavy rain then triggered a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026 (PAHO, 17 December, citing INDECI), killing at least 13 people, injuring 10, leaving 4 missing, destroying 23 homes and affecting 54 more, with 68 people registered as directly affected and 127 as affected overall. Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
         },
         "live_source_url": "https://www.paho.org/es/temas/fenomeno-nino",
         "location": {
           "country": "Peru",
           "lat": -5.0,
           "lon": -80.5,
-          "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts across 24 departments nationwide"
+          "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts across 24 departments nationwide, including Huancavelica"
         },
         "occurrence_date": "2026-02-01",
         "scale": "Nationwide El Niño emergency; 1,380 districts under rain state of emergency (Supreme Decree 149-2026-PCM, 3 Nov 2026)",
         "status": "ongoing"
       },
       "id": "peru-el-nino-floods-2026",
-      "last_updated": "2026-12-17T09:06:30Z",
+      "last_updated": "2026-12-19T09:09:09Z",
       "name": "El Niño Floods, Rains & Wildfires — Peru",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-17T09:06:30Z",
+            "at": "2026-12-19T09:09:09Z",
             "layer": "verify",
-            "run_id": "2026-12-17T09-06-30Z-1c6ffe"
+            "run_id": "2026-12-19T09-09-09Z-d53598"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-17T09-06-30Z-1c6ffe"
+        "last_run_id": "2026-12-19T09-09-09Z-d53598"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8483,13 +8535,17 @@
       },
       "updates": [
         {
+          "date": "2026-12-16",
+          "text": "Heavy rain triggered a landslide in Ascensión district, Huancavelica, on the night of 16 December, killing at least 13 people, injuring 10 and leaving 4 missing; 23 homes were destroyed and 54 more affected (PAHO/INDECI, 17 December)."
+        },
+        {
           "date": "2026-11-30",
           "text": "PAHO reported (citing unofficial media) a fresh flooding episode in Piura city: more than 2,000 families affected, over 400 people rescued/evacuated, one death, six airports declared in emergency, and a temporary shelter opened at the Los Algarrobos coliseum."
         }
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -8923,6 +8979,70 @@
       }
     },
     {
+      "category": "industrial",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-19",
+          "source_name": "Government of Serbia",
+          "source_url": "https://www.srbija.gov.rs/vest/1014690/u-eksploziji-u-fabrici-prva-iskra-u-baricu-stradalo-16-osoba.php",
+          "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs), on a session of the Republic Emergency Staff chaired by Deputy Prime Minister and Interior Minister Ivica Dačić: the explosion at the 'Prva Iskra' factory in Barič killed 16 people -- \"један ватрогасац-спасилац и 15 грађана\" (\"one firefighter-rescuer and 15 citizens\") -- and that 48 people were pulled from the rubble alive (\"спасено и извучено 48 особа\"), with a total of 979 members of the Sector for Emergency Situations taking part in the response; the fire at the plant, including the area known as 'Sector A,' was extinguished on 16 December.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-12-19",
+          "source_name": "B92",
+          "source_url": "https://www.b92.net/english/politics/293623/eu-civil-protection-mechanism-activated-at-serbian-government-session/vest",
+          "text": "News agency reporting (B92, 14 December 2026) states that Serbia's caretaker government, at an emergency session, declared a natural disaster and a technological/industrial accident covering the Belgrade municipalities of Obrenovac and Čukarica, declared a state of emergency in the settlement of Barič, and activated the EU Civil Protection Mechanism following the Prva Iskra plant explosion; special donation accounts in dinars and foreign currency were opened for affected residents.",
+          "verification_status": "unverified"
+        }
+      ],
+      "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Barič, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. Serbia's Republic Emergency Staff reported on 18 December that the blast killed 16 people — a firefighter-rescuer and 15 civilians — and that 48 people were pulled from the rubble alive, with 979 Sector for Emergency Situations personnel deployed; widely reported injury counts run into the thousands but have not been confirmed by an authoritative government figure. The government declared a disaster covering Obrenovac and Čukarica municipalities and a state of emergency in Barič, and activated the EU Civil Protection Mechanism on 14 December; the cause remains under investigation by the organized-crime prosecutor's office, with sabotage not ruled out.",
+      "event": {
+        "impact": {
+          "deaths": 16,
+          "displaced": null,
+          "summary": "Serbia's Republic Emergency Staff, chaired by Deputy PM/Interior Minister Ivica Dačić, reported on 18 December 2026 that the 12 December explosions at the Prva Iskra plant in Barič killed 16 people -- one firefighter-rescuer and 15 civilians -- and that 48 people were rescued from the rubble, with 979 emergency-services personnel deployed in the response; the fire at the plant was extinguished on 16 December. News media have widely reported more than 1,700 injuries and large-scale evacuations, but no authoritative government injury total has been confirmed. The caretaker government declared a disaster (natural disaster and technological/industrial accident) covering Obrenovac and Čukarica municipalities and a state of emergency in Barič, and activated the EU Civil Protection Mechanism on 14 December 2026; the cause is under investigation and sabotage has not been ruled out."
+        },
+        "live_source_url": "https://www.srbija.gov.rs/vesti/en/",
+        "location": {
+          "country": "Serbia",
+          "lat": 44.633,
+          "lon": 20.233,
+          "region": "Barič, Obrenovac municipality, Belgrade"
+        },
+        "occurrence_date": "2026-12-12",
+        "scale": "16 confirmed deaths; national disaster declaration; EU Civil Protection Mechanism activated",
+        "status": "ongoing"
+      },
+      "id": "serbia-explosion-baric-2026",
+      "last_updated": "2026-12-19T09:14:16Z",
+      "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-19T09:14:16Z",
+            "layer": "verify",
+            "run_id": "2026-12-19T09-14-16Z-ed82f5"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-19T09-14-16Z-ed82f5"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7399622.0,
+        "impact_rank": 2,
+        "recency_rank": 739962
+      },
+      "verification": {
+        "confidence": "medium",
+        "notes": "gate: 1 verified, 0 disputed, 1 unverified -> partial",
+        "status": "partial"
+      }
+    },
+    {
       "category": "wildfire",
       "claims": [
         {
@@ -9103,10 +9223,10 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-17",
+          "retrieved_date": "2026-12-19",
           "source_name": "United Nations",
           "source_url": "https://news.un.org/en/story/2026/12/1168932",
-          "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Nino have displaced more than 15,000 people since early October, and WHO expects El Nino's effects on Somalia to continue into early 2027.",
+          "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Niño have displaced more than 15,000 people since early October, and WHO expects El Niño's effects on Somalia to continue into early 2027.",
           "verification_status": "verified"
         }
       ],
@@ -9115,7 +9235,7 @@
         "impact": {
           "deaths": null,
           "displaced": 15000,
-          "summary": "WHO's Somalia Representative, Dr Humphrey Karamagi, told reporters in Geneva on 4 December 2026 that El Nino-linked flash floods have driven suspected cholera/AWD cases to 2,514 in the previous week alone, the highest weekly total this year and a rise of more than 60% over three weeks, with the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been recorded nationwide in 2026 to date, and flash floods have displaced over 15,000 people since early October. WHO expects the outbreak to be compounded by conflict, hunger and a shrinking health system, with El Nino's effects continuing into early 2027."
+          "summary": "WHO's Somalia Representative, Dr Humphrey Karamagi, told reporters in Geneva on 4 December 2026 that El Niño-linked flash floods have driven suspected cholera/AWD cases to 2,514 in the previous week alone, the highest weekly total this year and a rise of more than 60% over three weeks, with the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been recorded nationwide in 2026 to date, and flash floods have displaced over 15,000 people since early October. WHO expects the outbreak to be compounded by conflict, hunger and a shrinking health system, with El Niño's effects continuing into early 2027."
         },
         "live_source_url": "https://www.who.int/countries/som",
         "location": {
@@ -9129,18 +9249,18 @@
         "status": "ongoing"
       },
       "id": "somalia-cholera-el-nino-2026",
-      "last_updated": "2026-12-17T09:06:30Z",
+      "last_updated": "2026-12-19T09:09:09Z",
       "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-17T09:06:30Z",
+            "at": "2026-12-19T09:09:09Z",
             "layer": "verify",
-            "run_id": "2026-12-17T09-06-30Z-1dc8f7"
+            "run_id": "2026-12-19T09-09-09Z-b63736"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-17T09-06-30Z-1dc8f7"
+        "last_run_id": "2026-12-19T09-09-09Z-b63736"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9953,6 +10073,14 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-32",
+          "retrieved_date": "2026-12-19",
+          "source_name": "WHO",
+          "source_url": "https://www.who.int/countries/sdn",
+          "text": "Re-checked 19 December 2026: reliefweb.int returned HTTP 444/connection error and ecdc.europa.eu's cholera-monthly page returned HTTP 403 Forbidden, both unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) was fetched successfully and still carries no Sudan cholera item newer than the 24 September 2026 press release already on file; the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert, and a web search for newer WHO/UN figures surfaced nothing past mid-September 2026. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-4",
           "retrieved_date": "2026-07-25",
           "source_name": "ReliefWeb",
@@ -9996,18 +10124,18 @@
         "status": "ongoing"
       },
       "id": "sudan-cholera-outbreak-2026",
-      "last_updated": "2026-12-17T09:06:31Z",
+      "last_updated": "2026-12-19T09:09:09Z",
       "name": "Cholera Outbreak — Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-17T09:06:31Z",
+            "at": "2026-12-19T09:09:09Z",
             "layer": "verify",
-            "run_id": "2026-12-17T09-06-31Z-7f0d78"
+            "run_id": "2026-12-19T09-09-09Z-ac550b"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-17T09-06-31Z-7f0d78"
+        "last_run_id": "2026-12-19T09-09-09Z-ac550b"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -10039,7 +10167,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 21 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 22 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },

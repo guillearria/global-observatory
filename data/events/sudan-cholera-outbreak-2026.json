@@ -146,6 +146,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-32",
+      "retrieved_date": "2026-12-19",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/countries/sdn",
+      "text": "Re-checked 19 December 2026: reliefweb.int returned HTTP 444/connection error and ecdc.europa.eu's cholera-monthly page returned HTTP 403 Forbidden, both unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) was fetched successfully and still carries no Sudan cholera item newer than the 24 September 2026 press release already on file; the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert, and a web search for newer WHO/UN figures surfaced nothing past mid-September 2026. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-07-25",
       "source_name": "ReliefWeb",
@@ -189,18 +197,18 @@
     "status": "ongoing"
   },
   "id": "sudan-cholera-outbreak-2026",
-  "last_updated": "2026-12-17T09:06:31Z",
+  "last_updated": "2026-12-19T09:09:09Z",
   "name": "Cholera Outbreak — Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-17T09:06:31Z",
+        "at": "2026-12-19T09:09:09Z",
         "layer": "verify",
-        "run_id": "2026-12-17T09-06-31Z-7f0d78"
+        "run_id": "2026-12-19T09-09-09Z-ac550b"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-17T09-06-31Z-7f0d78"
+    "last_run_id": "2026-12-19T09-09-09Z-ac550b"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -232,7 +240,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 21 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 22 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

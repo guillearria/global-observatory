@@ -24,14 +24,22 @@
       "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-9-december-2026",
       "text": "The same PAHO report states that, separately from the storm deaths, flooding from the Paraguay River -- which reached 5.50 metres, its red alert level -- had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods including Bañado Norte, Bañado Sur and Chacarita, where residents were evacuated.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2026-12-19",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-15-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 15 December 2026, citing Paraguay's Ministry of Public Works and Communications (MOPC), states that about 18,000 families nationwide were affected by El Niño-related adverse weather as of 14 December 2026, and about 12,000 were evacuated across four areas: 6,000 in Asunción, 3,000 in Concepción, 1,500 in San Pedro and 1,500 in Cordillera. Media reports cited in the same entry describe continuing flooding in several departments with road closures, isolated communities, and disrupted essential services including access to the General Hospital of Itapúa; no deaths are reported in this entry.",
+      "verification_status": "verified"
     }
   ],
-  "description": "A severe nighttime thunderstorm killed at least 11 people and cut power to most of greater Asunción, Paraguay, on 8 December 2026, prompting a 30-day national state of emergency. PAHO's Natural Hazards Monitoring report of 9 December, citing Paraguay's Secretaría de Emergencia Nacional and media, put the toll at 11 dead in Asunción and the Central and Cordillera departments, up from an initial eight; separate Paraguay River flooding had already affected about 3,100 families (roughly 15,000 people) in low-lying neighborhoods. About 80% of the metropolitan area lost electricity and roughly 800,000 people lost piped water after winds over 60 mph downed 83 power feeders and 21 distribution centres. President Pedro Alliana declared a state of emergency (Decree No. 7320/2026) covering Asunción and the Central, Cordillera, Presidente Hayes, Boquerón and Alto Paraguay departments, and the capital opened 29 emergency shelters as recovery continues.",
+  "description": "A severe nighttime thunderstorm killed at least 11 people and cut power to most of greater Asunción, Paraguay, on 8 December 2026, prompting a 30-day national state of emergency. PAHO's Natural Hazards Monitoring report of 9 December, citing Paraguay's Secretaría de Emergencia Nacional and media, put the toll at 11 dead in Asunción and the Central and Cordillera departments, up from an initial eight. About 80% of the metropolitan area lost electricity and roughly 800,000 people lost piped water; President Pedro Alliana declared a state of emergency (Decree No. 7320/2026) covering Asunción and five departments. The storm compounded separate El Niño-driven Paraguay River flooding: PAHO's 15 December report, citing Paraguay's public works ministry (MOPC), puts the nationwide toll at about 18,000 families affected and roughly 12,000 evacuated across four areas, including 6,000 in Asunción alone — nearly double the 3,100 families first reported evacuated there — as flooding and disrupted services continued into mid-December.",
   "event": {
     "impact": {
       "deaths": 11,
       "displaced": 15000,
-      "summary": "PAHO's Natural Hazards Monitoring report of 9 December 2026, citing Paraguay's Secretaría de Emergencia Nacional and media, records at least 11 deaths in Asunción and the Central and Cordillera departments from an 8 December nighttime storm, up from an initial eight. Separate Paraguay River flooding (river at 5.50m, red alert level) had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods. About 80% of the metropolitan area's electricity customers and roughly 800,000 people's piped water supply were knocked out; President Pedro Alliana declared a 30-day state of emergency (Decree No. 7320/2026) covering Asunción and five departments, and the capital opened 29 emergency shelters."
+      "summary": "PAHO's Natural Hazards Monitoring report of 9 December 2026, citing Paraguay's Secretaría de Emergencia Nacional and media, records at least 11 deaths in Asunción and the Central and Cordillera departments from an 8 December nighttime storm, up from an initial eight. Separate Paraguay River flooding (river at 5.50m, red alert level) had already affected about 3,100 families (roughly 15,000 people) in low-lying Asunción neighborhoods. About 80% of the metropolitan area's electricity customers and roughly 800,000 people's piped water supply were knocked out; President Pedro Alliana declared a 30-day state of emergency (Decree No. 7320/2026) covering Asunción and five departments, and the capital opened 29 emergency shelters. PAHO's 15 December report, citing Paraguay's MOPC, puts the broader, nationwide El Niño-related weather toll at about 18,000 families affected and roughly 12,000 families evacuated across four areas (6,000 in Asunción, 3,000 in Concepción, 1,500 in San Pedro, 1,500 in Cordillera) as of 14 December, with flooding, road closures and disrupted essential services continuing in several departments; no additional deaths have been reported."
     },
     "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
     "location": {
@@ -45,18 +53,18 @@
     "status": "ongoing"
   },
   "id": "paraguay-storm-asuncion-2026",
-  "last_updated": "2026-12-17T09:06:31Z",
+  "last_updated": "2026-12-19T09:09:21Z",
   "name": "Severe Storm & State of Emergency — Asunción, Paraguay",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-17T09:06:31Z",
+        "at": "2026-12-19T09:09:21Z",
         "layer": "verify",
-        "run_id": "2026-12-17T09-06-31Z-523b0b"
+        "run_id": "2026-12-19T09-09-21Z-9e4a50"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-17T09-06-31Z-523b0b"
+    "last_run_id": "2026-12-19T09-09-21Z-9e4a50"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -64,9 +72,15 @@
     "impact_rank": 2,
     "recency_rank": 739958
   },
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "text": "PAHO, citing Paraguay's MOPC, reported a much broader nationwide picture of the same El Niño-driven flooding: about 18,000 families affected and roughly 12,000 evacuated across four areas, including 6,000 families in Asunción alone -- nearly double the roughly 3,100 families first reported evacuated there. No additional deaths were reported."
+    }
+  ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

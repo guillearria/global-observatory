@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-18 — World Pulse daily refresh (2026-12-18): add Gansu, China earthquake (`d6a3881`)
+
+- **Added:** china-earthquake-gansu-huining-2026
+
 ## 2026-12-18 — World Pulse daily refresh (2026-12-18): new Peru dengue outbreak; Gaza, Kanlaon, Tokachidake, West Bank, Yemen, Haiti, Ebola DRC updated; 14 other ongoing events re-verified (`44299da`)
 
 - **Added:** peru-dengue-outbreak-2026
