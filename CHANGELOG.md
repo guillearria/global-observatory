@@ -2,6 +2,12 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-19 — World Pulse daily refresh (2026-12-19): new Serbia (Baric) explosives factory blast; Gaza meningitis, Peru El Nino, Paraguay storm updated; California, Somalia, Sudan cholera re-verified (`75849aa`)
+
+- **Added:** serbia-explosion-baric-2026
+- **Updated:** california-atmospheric-river-storm-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, somalia-cholera-el-nino-2026, sudan-cholera-outbreak-2026
+- **Newly allowlisted domains:** srbija.gov.rs
+
 ## 2026-12-18 — World Pulse daily refresh (2026-12-18): add Gansu, China earthquake (`d6a3881`)
 
 - **Added:** china-earthquake-gansu-huining-2026

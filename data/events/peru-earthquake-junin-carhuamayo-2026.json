@@ -32,14 +32,22 @@
       "source_url": "https://elperuano.pe/noticia/309448-junin-fuerte-movimiento-de-magnitud-67-deja-22-viviendas-inhabitables-y-105-afectadas",
       "text": "El Peruano's own news coverage (published 21 November 2026, the day after the quake), citing INDECI's preliminary report, states that the magnitude 6.7 earthquake left no deaths, 10 people injured, 105 homes affected and 22 homes declared uninhabitable, along with damage to two educational institutions and six health facilities.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-5",
+      "retrieved_date": "2026-12-20",
+      "source_name": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ucfm.geojson",
+      "text": "USGS's PAGER impact-text product for this earthquake (event us6000ucfm), checked 20 December 2026, states: \"One person was killed by a rockfall in Huanuco.\" The same product further reports at least 15 people injured, 152 homes destroyed and 195 damaged, with damage to 48 buildings, a bridge and roads, plus landslides and power outages across the Callao-Huánuco-Junín-Lima-Pasco area; USGS's automated PAGER alert level remains Green.",
+      "verification_status": "verified"
     }
   ],
-  "description": "A magnitude 6.7 earthquake struck near Carhuamayo in Peru's Junín Region on 20–21 November 2026, with USGS locating the epicenter 7 km ENE of Carhuamayo at a depth of 125 km. Peru's government declared a 60-day state of emergency across 21 districts in Huánuco, Junín and Pasco after INDECI assessed the regional governments' response capacity as exceeded. El Peruano's own coverage of INDECI's preliminary assessment, published the day after the quake, reported no deaths, 10 people injured, 105 homes affected and 22 declared uninhabitable, plus damage to two schools and six health facilities; a separate, non-government news report cites one death and 15 injured, with over 150 homes left uninhabitable, a figure that has not been confirmed by an authoritative source. USGS rated the shaking impact Green (low expected impact), and aftershocks continued into 22 November.",
+  "description": "A magnitude 6.7 earthquake struck near Carhuamayo in Peru's Junín Region on 20–21 November 2026, with USGS locating the epicenter 7 km ENE of Carhuamayo at a depth of 125 km. Peru's government declared a 60-day state of emergency across 21 districts in Huánuco, Junín and Pasco after INDECI assessed the regional governments' response capacity as exceeded. USGS's own PAGER impact-assessment product now confirms one death (from a rockfall in Huánuco) and at least 15 people injured, with 152 homes destroyed, 195 damaged, and additional damage to buildings, a bridge and roads, plus landslides and power outages across the Callao-Huánuco-Junín-Lima-Pasco area -- corroborating the figures an earlier non-government news report had cited. El Peruano's own coverage of INDECI's preliminary assessment, published the day after the quake, had separately reported no deaths, 10 people injured, 105 homes affected and 22 declared uninhabitable, plus damage to two schools and six health facilities. USGS rated the shaking impact Green (low expected impact), and aftershocks continued into 22 November.",
   "event": {
     "impact": {
-      "deaths": null,
+      "deaths": 1,
       "displaced": null,
-      "summary": "Peru declared a 60-day state of emergency across 21 districts in Huánuco, Junín and Pasco after the 20–21 November earthquake, with INDECI assessing regional response capacity as exceeded. El Peruano's report on INDECI's preliminary assessment (21 November) found no deaths, 10 people injured, 105 homes affected and 22 declared uninhabitable, with damage to two schools and six health facilities. A separate, non-government news report cites one death and about 15 injured, with over 150 homes left uninhabitable; that figure has not been confirmed by an authoritative source and the official decree itself does not quantify casualties or damage. USGS rated the event a Green PAGER alert (low expected impact)."
+      "summary": "USGS's PAGER impact-assessment product for the earthquake confirms one death from a rockfall in Huánuco and reports at least 15 people injured, 152 homes destroyed and 195 damaged, with further damage to buildings, a bridge and roads, plus landslides and power outages across the Callao-Huánuco-Junín-Lima-Pasco area -- corroborating the toll an earlier non-government news report had cited, which is no longer the only source for it. Peru's 60-day state of emergency across 21 districts in Huánuco, Junín and Pasco remains in force. El Peruano's own contemporaneous coverage of INDECI's preliminary assessment (21 November) had separately reported no deaths, 10 injured, 105 homes affected and 22 uninhabitable; USGS rates the event a Green PAGER alert (low expected impact)."
     },
     "live_source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm/executive",
     "location": {
@@ -49,22 +57,22 @@
       "region": "Carhuamayo, Junín Region (also affecting Huánuco and Pasco Regions)"
     },
     "occurrence_date": "2026-11-20",
-    "scale": "M6.7; USGS PAGER Green; Peru Level-4 emergency (DS 155-2026-PCM)",
+    "scale": "M6.7; 1 confirmed death (USGS PAGER); Peru Level-4 emergency (DS 155-2026-PCM)",
     "status": "ongoing"
   },
   "id": "peru-earthquake-junin-carhuamayo-2026",
-  "last_updated": "2026-12-18T09:06:34Z",
+  "last_updated": "2026-12-20T09:13:55Z",
   "name": "M6.7 Earthquake, Carhuamayo, Junín, Peru",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-18T09:06:34Z",
+        "at": "2026-12-20T09:13:55Z",
         "layer": "verify",
-        "run_id": "2026-12-18T09-06-34Z-b6a242"
+        "run_id": "2026-12-20T09-13-55Z-48088b"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-18T09-06-34Z-b6a242"
+    "last_run_id": "2026-12-20T09-13-55Z-48088b"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -74,13 +82,17 @@
   },
   "updates": [
     {
+      "date": "2026-12-20",
+      "text": "USGS's own PAGER impact-text product now confirms one death (a rockfall victim in Huánuco) and at least 15 injured, 152 homes destroyed and 195 damaged -- corroborating the figures an earlier non-government report had cited, which were previously unconfirmed by an authoritative source. The event's death toll is updated from unconfirmed to 1."
+    },
+    {
       "date": "2026-12-16",
       "text": "El Peruano's own contemporaneous news coverage of INDECI's preliminary damage assessment (21 November) reports no deaths and 10 injured, 105 homes affected and 22 uninhabitable -- an authoritative figure that does not confirm the single death cited by a non-government report; the event's death toll is recorded as unconfirmed pending an authoritative source."
     }
   ],
   "verification": {
     "confidence": "medium",
-    "notes": "gate: 3 verified, 0 disputed, 1 unverified -> partial",
+    "notes": "gate: 4 verified, 0 disputed, 1 unverified -> partial",
     "status": "partial"
   }
 }
