@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T09:15:02Z",
+  "last_updated": "2026-12-21T09:09:20Z",
   "published": [
     {
       "category": "flood",
@@ -558,7 +558,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-21",
           "source_name": "Office of the Governor of California",
           "source_url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
           "text": "Governor's press release, 2 December 2026: 'Governor Newsom today proclaimed a state of emergency in Los Angeles and Ventura counties to help communities recover' from 'the powerful atmospheric river storm that began on December 1,' which caused 'mud and debris flows that damaged infrastructure.' The release states the storm forced seven full and sixteen partial state park closures across the two counties during the storm's peak, and notes additional storms were approaching as the proclamation was issued.",
@@ -584,18 +584,18 @@
         "status": "ongoing"
       },
       "id": "california-atmospheric-river-storm-2026",
-      "last_updated": "2026-12-19T09:09:09Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Atmospheric River Storm & State of Emergency — Los Angeles & Ventura Counties, California",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:09:09Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-09-09Z-b83794"
+            "run_id": "2026-12-21T09-09-20Z-67d68a"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-09-09Z-b83794"
+        "last_run_id": "2026-12-21T09-09-20Z-67d68a"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -3478,6 +3478,14 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-28",
+          "retrieved_date": "2026-12-21",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/11/1168771",
+          "text": "Re-checked 21 December 2026: reliefweb.int returned HTTP 444 (connection error) across multiple attempts, unreachable. As alternate allowlisted checks, UN News' Africa region listing and the 10 November 2026 UN News El Obeid Maternity Hospital story were fetched successfully; neither carries an El Obeid-specific casualty or displacement item newer than the 10 November story already on file. The only December 2026 Sudan item on UN News' Africa listing concerns Blue Nile State displacement, not El Obeid. No new confirmed casualty or displacement figure specific to El Obeid was found via any accessible allowlisted source.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-3",
           "retrieved_date": "2026-08-30",
           "source_name": "ReliefWeb",
@@ -3537,18 +3545,18 @@
         "status": "ongoing"
       },
       "id": "el-obeid-siege-sudan-2026",
-      "last_updated": "2026-12-18T09:08:57Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Siege of El Obeid — North Kordofan, Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-18T09:08:57Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-18T09-08-57Z-219538"
+            "run_id": "2026-12-21T09-09-20Z-5f4616"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-18T09-08-57Z-219538"
+        "last_run_id": "2026-12-21T09-09-20Z-5f4616"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -3616,7 +3624,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 21 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 22 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -4287,7 +4295,7 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-21",
           "source_name": "OCHA oPt",
           "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
           "text": "OCHA's Humanitarian Situation Report of 17 December 2026 states that, per the Health Cluster, '58 probable meningitis cases were reported' (51 viral, 7 bacterial) for the week of 7-13 December, 'a 34 per cent decrease compared with the preceding week'; no deaths are reported for this period.",
@@ -4313,18 +4321,18 @@
         "status": "ongoing"
       },
       "id": "gaza-meningitis-outbreak-2026",
-      "last_updated": "2026-12-19T09:09:09Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Meningitis Outbreak — Gaza Strip",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:09:09Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-09-09Z-cc210c"
+            "run_id": "2026-12-21T09-09-20Z-cbe429"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-09-09Z-cc210c"
+        "last_run_id": "2026-12-21T09-09-20Z-cbe429"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8275,7 +8283,7 @@
         },
         {
           "id": "claim-4",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-21",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-15-december-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 15 December 2026, citing Paraguay's Ministry of Public Works and Communications (MOPC), states that about 18,000 families nationwide were affected by El Niño-related adverse weather as of 14 December 2026, and about 12,000 were evacuated across four areas: 6,000 in Asunción, 3,000 in Concepción, 1,500 in San Pedro and 1,500 in Cordillera. Media reports cited in the same entry describe continuing flooding in several departments with road closures, isolated communities, and disrupted essential services including access to the General Hospital of Itapúa; no deaths are reported in this entry.",
@@ -8301,18 +8309,18 @@
         "status": "ongoing"
       },
       "id": "paraguay-storm-asuncion-2026",
-      "last_updated": "2026-12-19T09:09:21Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Severe Storm & State of Emergency — Asunción, Paraguay",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:09:21Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-09-21Z-9e4a50"
+            "run_id": "2026-12-21T09-09-20Z-935b64"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-09-21Z-9e4a50"
+        "last_run_id": "2026-12-21T09-09-20Z-935b64"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8577,7 +8585,7 @@
         },
         {
           "id": "claim-4",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-21",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 17 December 2026, citing Peru's National Institute of Civil Defense (INDECI), reports a landslide in Ascensión district, Huancavelica, on the night of 16 December 2026: 'at least 13 deaths', '10 injuries' and 'four missing persons', with 68 people registered as directly affected and 127 as affected overall, 23 homes destroyed and 54 others affected; INDECI attributed the event to intense rainfall recorded in the area, with regional authorities also pointing to a collapsed water channel fed by a small stream.",
@@ -8603,18 +8611,18 @@
         "status": "ongoing"
       },
       "id": "peru-el-nino-floods-2026",
-      "last_updated": "2026-12-19T09:09:09Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "El Niño Floods, Rains & Wildfires — Peru",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:09:09Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-09-09Z-d53598"
+            "run_id": "2026-12-21T09-09-20Z-ee1c05"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-09-09Z-d53598"
+        "last_run_id": "2026-12-21T09-09-20Z-ee1c05"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9085,14 +9093,38 @@
           "source_url": "https://www.b92.net/english/politics/293623/eu-civil-protection-mechanism-activated-at-serbian-government-session/vest",
           "text": "News agency reporting (B92, 14 December 2026) states that Serbia's caretaker government, at an emergency session, declared a natural disaster and a technological/industrial accident covering the Belgrade municipalities of Obrenovac and Čukarica, declared a state of emergency in the settlement of Barič, and activated the EU Civil Protection Mechanism following the Prva Iskra plant explosion; special donation accounts in dinars and foreign currency were opened for affected residents.",
           "verification_status": "unverified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-21",
+          "source_name": "Government of Serbia",
+          "source_url": "https://www.srbija.gov.rs/vest/1014519/eu-zeli-da-pomogne-srbiji-da-se-oporavi-i-da-se-poruseno-ponovo-izgradi.php",
+          "text": "Official Government of Serbia report (17 December 2026, srbija.gov.rs): Serbia officially requested EU assistance on 14 December by activating the EU Civil Protection Mechanism (\"званично затражила 14. децембра активирањем Механизма цивилне заштите ЕУ\"). European Commission President Ursula von der Leyen announced a 60 million euro EU aid package to clear the affected zone in Barič, repair damaged infrastructure and help affected families; under the Mechanism, 75 experts from three EU member states, 25 specialized vehicles, three laboratories and two liaison officers were sent to Barič.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-4",
+          "retrieved_date": "2026-12-21",
+          "source_name": "Government of Serbia",
+          "source_url": "https://www.srbija.gov.rs/vest/1014645/za-pomoc-gradjanima-barica-do-sada-uplaceno-vise-od-919-miliona-dinara.php",
+          "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs): more than 919,772,027.22 dinars had been paid by 16,476 citizens and legal entities into the dedicated account for aid to Barič accident victims (opened 14 December), plus 202 separate foreign-currency transfers.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-5",
+          "retrieved_date": "2026-12-21",
+          "source_name": "Government of Serbia",
+          "source_url": "https://www.srbija.gov.rs/vest/1014786/donet-zakljucak-da-se-istraga-u-vezi-sa-eksplozijama-u-baricu-internacionalizuje.php",
+          "text": "Official Government of Serbia report (19 December 2026, srbija.gov.rs): Serbia's Council for National Security, convened by acting President/Assembly Speaker Aleksandar Čupić, decided the investigation into the Barič explosions should be internationalized, with the prosecutor's office to request foreign expert assistance; an on-site inspection began 17 December and more than 2,000 inspections of the site have been carried out, with the Prosecutor's Office for Organized Crime also collecting servers, computers, phones and witness testimony.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Barič, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. Serbia's Republic Emergency Staff reported on 18 December that the blast killed 16 people — a firefighter-rescuer and 15 civilians — and that 48 people were pulled from the rubble alive, with 979 Sector for Emergency Situations personnel deployed; widely reported injury counts run into the thousands but have not been confirmed by an authoritative government figure. The government declared a disaster covering Obrenovac and Čukarica municipalities and a state of emergency in Barič, and activated the EU Civil Protection Mechanism on 14 December; the cause remains under investigation by the organized-crime prosecutor's office, with sabotage not ruled out.",
+      "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Baric, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. Serbia's Republic Emergency Staff reported on 18 December that the blast killed 16 people -- a firefighter-rescuer and 15 civilians -- and that 48 people were pulled from the rubble alive, with 979 Sector for Emergency Situations personnel deployed; widely reported injury counts run into the thousands but have not been confirmed by an authoritative government figure. Serbia formally activated the EU Civil Protection Mechanism on 14 December, and the EU is providing a 60 million euro aid package plus 75 experts, specialized vehicles and laboratories to help clear and rebuild the affected zone. Serbia's Council for National Security decided on 19 December to internationalize the investigation into the blast's cause, inviting foreign forensic assistance alongside the domestic probe by the organized-crime prosecutor's office, which has not ruled out sabotage.",
       "event": {
         "impact": {
           "deaths": 16,
           "displaced": null,
-          "summary": "Serbia's Republic Emergency Staff, chaired by Deputy PM/Interior Minister Ivica Dačić, reported on 18 December 2026 that the 12 December explosions at the Prva Iskra plant in Barič killed 16 people -- one firefighter-rescuer and 15 civilians -- and that 48 people were rescued from the rubble, with 979 emergency-services personnel deployed in the response; the fire at the plant was extinguished on 16 December. News media have widely reported more than 1,700 injuries and large-scale evacuations, but no authoritative government injury total has been confirmed. The caretaker government declared a disaster (natural disaster and technological/industrial accident) covering Obrenovac and Čukarica municipalities and a state of emergency in Barič, and activated the EU Civil Protection Mechanism on 14 December 2026; the cause is under investigation and sabotage has not been ruled out."
+          "summary": "Serbia's Republic Emergency Staff, chaired by Deputy PM/Interior Minister Ivica Dacic, reported on 18 December 2026 that the 12 December explosions at the Prva Iskra plant in Baric killed 16 people -- one firefighter-rescuer and 15 civilians -- and that 48 people were rescued from the rubble, with 979 emergency-services personnel deployed; the fire at the plant was extinguished on 16 December. News media have widely reported more than 1,700 injuries and large-scale evacuations, but no authoritative government injury total has been confirmed. Serbia formally activated the EU Civil Protection Mechanism on 14 December -- receiving a 60 million euro EU aid package, 75 foreign experts, 25 specialized vehicles and three laboratories -- and more than 919 million dinars in public donations for affected residents had been received as of 18 December; the Council for National Security decided on 19 December to internationalize the blast investigation, and the cause remains under investigation with sabotage not ruled out."
         },
         "live_source_url": "https://www.srbija.gov.rs/vesti/en/",
         "location": {
@@ -9106,18 +9138,18 @@
         "status": "ongoing"
       },
       "id": "serbia-explosion-baric-2026",
-      "last_updated": "2026-12-19T09:14:16Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:14:16Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-14-16Z-ed82f5"
+            "run_id": "2026-12-21T09-09-20Z-629e94"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-14-16Z-ed82f5"
+        "last_run_id": "2026-12-21T09-09-20Z-629e94"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9125,9 +9157,23 @@
         "impact_rank": 2,
         "recency_rank": 739962
       },
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "text": "Serbia's Council for National Security decided to internationalize the investigation into the Baric explosions, inviting foreign forensic/expert assistance at the prosecutor's request, after an on-site inspection began 17 December; more than 2,000 inspections of the site have been carried out so far."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "More than 919 million dinars in public donations for Baric residents had been received as of 18 December, from over 16,000 contributors plus 202 foreign-currency transfers; the state also said it would cover the cost of issuing replacement personal documents for residents."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Serbia confirmed it formally activated the EU Civil Protection Mechanism on 14 December; the EU is providing a 60 million euro aid package to clear the affected zone, repair infrastructure and help affected families, and has sent 75 experts, 25 specialized vehicles, three laboratories and two liaison officers to Baric."
+        }
+      ],
       "verification": {
         "confidence": "medium",
-        "notes": "gate: 1 verified, 0 disputed, 1 unverified -> partial",
+        "notes": "gate: 4 verified, 0 disputed, 1 unverified -> partial",
         "status": "partial"
       }
     },
@@ -9312,7 +9358,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-19",
+          "retrieved_date": "2026-12-21",
           "source_name": "United Nations",
           "source_url": "https://news.un.org/en/story/2026/12/1168932",
           "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Niño have displaced more than 15,000 people since early October, and WHO expects El Niño's effects on Somalia to continue into early 2027.",
@@ -9338,18 +9384,18 @@
         "status": "ongoing"
       },
       "id": "somalia-cholera-el-nino-2026",
-      "last_updated": "2026-12-19T09:09:09Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:09:09Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-09-09Z-b63736"
+            "run_id": "2026-12-21T09-09-20Z-9305e4"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-09-09Z-b63736"
+        "last_run_id": "2026-12-21T09-09-20Z-9305e4"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -10170,6 +10216,14 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-33",
+          "retrieved_date": "2026-12-21",
+          "source_name": "WHO",
+          "source_url": "https://www.who.int/countries/sdn",
+          "text": "Re-checked 21 December 2026: ecdc.europa.eu's cholera-monthly page returned HTTP 403 Forbidden and reliefweb.int returned HTTP 444 (connection error), both unreachable across multiple attempts today. WHO's main Sudan country page (who.int/countries/sdn) and WHO's global Disease Outbreak News listing were fetched successfully; the Disease Outbreak News listing returned no results at all, and the country page's only recent item remains the unrelated 12 October 2026 food-insecurity/malnutrition alert. No new confirmed cholera case or death figure for the June 2026 outbreak was found via any accessible allowlisted source.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-4",
           "retrieved_date": "2026-07-25",
           "source_name": "ReliefWeb",
@@ -10213,18 +10267,18 @@
         "status": "ongoing"
       },
       "id": "sudan-cholera-outbreak-2026",
-      "last_updated": "2026-12-19T09:09:09Z",
+      "last_updated": "2026-12-21T09:09:20Z",
       "name": "Cholera Outbreak — Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-19T09:09:09Z",
+            "at": "2026-12-21T09:09:20Z",
             "layer": "verify",
-            "run_id": "2026-12-19T09-09-09Z-ac550b"
+            "run_id": "2026-12-21T09-09-20Z-59e9bc"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-19T09-09-09Z-ac550b"
+        "last_run_id": "2026-12-21T09-09-20Z-59e9bc"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -10256,7 +10310,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 22 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 23 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
