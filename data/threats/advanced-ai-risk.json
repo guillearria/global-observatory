@@ -6,22 +6,38 @@
       "window": "next-50-years"
     },
     "severity": "civilizational",
-    "summary": "Documented AI harms keep accumulating as adoption widens — nearly 18,000 incidents and hazards logged by the OECD's monitor — and governments are extending risk frameworks to critical infrastructure; the severe tail, misuse at scale or loss of control, stays debated but is treated as a real risk by governments and intergovernmental bodies.",
+    "summary": "Documented AI harms keep accumulating as adoption widens — about 20,168 incidents and hazards now logged by the OECD's monitor — and the UK AI Security Institute's evaluations show capability climbing steeply on the axes that matter for misuse, against safeguards it has been able to break on every system it has tested. The severe tail, misuse at scale or loss of control, stays debated but is treated as a real risk by governments and intergovernmental bodies, which are revising their frameworks accordingly.",
     "timeframe": "Capabilities and adoption are advancing rapidly and documented incidents are rising; expert estimates of severe global outcomes span a very wide range."
   },
   "category": "technological",
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-09-28",
+      "retrieved_date": "2026-12-21",
       "source_name": "OECD",
       "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/trends-in-ai-incidents-and-hazards-reported-by-the-media_7c824ca9/4f5ff43c-en.pdf",
       "text": "The total number of AI incidents and hazards reported in public media surged between 2022 and 2025, per OECD analysis of the OECD.AI Incidents and Hazards Monitor (AIM).",
       "verification_status": "verified"
     },
     {
+      "id": "claim-10",
+      "retrieved_date": "2026-12-21",
+      "source_name": "UK AI Security Institute",
+      "source_url": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+      "text": "The UK AI Security Institute reports that \"Success rates on our self-replication evaluations went from 5% to 60% between 2023 and 2025\", and that \"We've discovered universal jailbreaks for every single system we've tested to date.\"",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-11",
+      "retrieved_date": "2026-12-21",
+      "source_name": "UK AI Security Institute",
+      "source_url": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+      "text": "The UK AI Security Institute reports that in late 2023 models \"could rarely carry out apprentice-level cyber tasks (<9% success rate)\" whereas today \"the best AI models can complete apprentice-level cyber tasks 50% of the time\", and that the general capability gap between open and closed source models is \"currently between four and eight months\".",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
-      "retrieved_date": "2026-09-28",
+      "retrieved_date": "2026-12-21",
       "source_name": "OECD",
       "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/trends-in-ai-incidents-and-hazards-reported-by-the-media_7c824ca9/4f5ff43c-en.pdf",
       "text": "Media-reported AI incidents and hazards linked to synthetic media, child safety, and cyberattacks and fraud have more than doubled since 2022 (OECD Artificial Intelligence Papers No. 53, February 2026).",
@@ -58,22 +74,46 @@
       "source_url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "text": "On April 7, 2026, NIST released a concept note for an AI RMF Profile on Trustworthy AI in Critical Infrastructure, intended to guide critical infrastructure operators towards specific risk management practices when engaging AI-enabled capabilities; NIST also states that the AI RMF 1.0 is being revised as part of the White House AI Action Plan.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-12-21",
+      "source_name": "OECD.AI",
+      "source_url": "https://oecd.ai/en/incidents",
+      "text": "The OECD AI Incidents and Hazards Monitor (AIM) reports a running total of about 20,168 incidents and hazards.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-8",
+      "retrieved_date": "2026-12-21",
+      "source_name": "OECD",
+      "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/trends-in-ai-incidents-and-hazards-reported-by-the-media_7c824ca9/4f5ff43c-en.pdf",
+      "text": "Between 2022 and 2025, the number of AI incidents and hazards reported by the media rose steadily, from 92 to 324 per month on average; their share relative to total AI news declined, from 3.2% in 2022 to around 2.5% in 2025 (OECD Artificial Intelligence Papers No. 53, February 2026).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-9",
+      "retrieved_date": "2026-12-21",
+      "source_name": "NIST",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "text": "On December 9, 2026, NIST released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0, the first update to the 2023 AI RMF, responding to the July 2025 White House AI Action Plan; it retains four core organizational functions and 72 subcategories and is backward-compatible with Version 1.0, with public comments accepted for a 60-day period ending Feb. 8, 2027. NIST states that in accordance with the Sept. 29, 2026 Executive Order 14434 it has updated its communications to use the term \"super intelligence\" in place of \"artificial intelligence\".",
+      "verification_status": "verified"
     }
   ],
-  "description": "Risks from increasingly capable, widely deployed AI systems: present-day harms such as synthetic media, fraud and cyberattacks, plus contested scenarios of large-scale misuse or loss of control. The OECD's AI Incidents and Hazards Monitor has now logged about 17,930 documented incidents and hazards, roughly a thousand more than in August 2026, with the categories tied to synthetic media, child safety and cyber-fraud having more than doubled since 2022. Governments and standards bodies are widening their frameworks in step: NIST issued a concept note in April 2026 for an AI Risk Management Framework profile covering critical infrastructure, and is revising the framework itself under the White House AI Action Plan. Quantified estimates of the severe tail remain scarce by nature.",
+  "description": "Risks from increasingly capable, widely deployed AI systems: present-day harms such as synthetic media, fraud and cyberattacks, plus contested scenarios of large-scale misuse or loss of control. The OECD's AI Incidents and Hazards Monitor has now logged about 20,168 documented incidents and hazards, up from roughly 17,930 three months earlier, with media-reported incidents rising from 92 to 324 a month on average between 2022 and 2025. The UK AI Security Institute's own evaluations put self-replication success at 5% in 2023 and 60% in 2025, apprentice-level cyber task completion at under 9% in late 2023 and 50% now, and report universal jailbreaks found for every system tested. Governments are rewriting their frameworks around this: NIST issued a draft SI RMF 2.0 on 9 December 2026, the first update to the 2023 AI Risk Management Framework, open for comment until 8 February 2027. Quantified estimates of the severe tail remain scarce by nature.",
   "id": "advanced-ai-risk",
-  "last_updated": "2026-09-28T10:07:44Z",
+  "last_updated": "2026-12-21T10:15:13Z",
   "name": "Advanced AI Risk",
   "provenance": {
     "history": [
       {
-        "at": "2026-09-28T10:07:44Z",
+        "at": "2026-12-21T10:15:13Z",
         "layer": "verify",
-        "run_id": "2026-09-28T10-07-44Z-888952"
+        "run_id": "2026-12-21T10-15-13Z-88e536"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-09-28T10-07-44Z-888952"
+    "last_run_id": "2026-12-21T10-15-13Z-88e536"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -83,7 +123,7 @@
   },
   "verification": {
     "confidence": "high",
-    "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 11 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
