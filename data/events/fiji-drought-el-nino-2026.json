@@ -24,14 +24,22 @@
       "source_url": "https://www.fiji.gov.fj/%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a5%f0%9d%97%9a%f0%9d%97%98%f0%9d%97%a1%f0%9d%97%96%f0%9d%97%ac-%f0%9d%97%96%f0%9d%97%a2%f0%9d%97%a0%f0%9d%97%a0%f0%9d%97%9c%f0%9d%97%a7%f0%9d%97%a7/",
       "text": "The Fijian Government's 23 November 2026 article reports the Emergency Committee of the National Disaster Risk Management Council, chaired by Permanent Secretary and National Disaster Controller Mitieli Cama, met six days into the National State of Disaster to review the weather/tropical-cyclone outlook, the national water situation from the Water Authority of Fiji, and a national El Niño response briefing (response plan, budget, Incident Action Plan and coordination gaps) from NDRMO Director Napolioni Boseiwaqa. No new casualty, displacement or funding figures were announced; further outcomes were said to follow in a later update.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2026-12-22",
+      "source_name": "Fijian Government",
+      "source_url": "https://www.fiji.gov.fj/statement-by-the-hon-prime-minister-on-the-extension-of-the-national-state-of-disaster/",
+      "text": "The Fijian Government's statement by the Prime Minister on the extension of the National State of Disaster (18 December 2026) says Cabinet approved extending the nationwide State of Disaster by 30 more days, effective 18 December 2026 to 16 January 2027, on the advice of the National Disaster Risk Management Council under Sections 91 and 93 of the National Disaster Risk Management Act 2024, citing the ongoing impacts of the 2026-2027 El Niño event. It reports nearly 73 million litres of water delivered through land-based and maritime operations, and that 29 of the 44 water sources monitored by the Water Authority of Fiji are at critical levels; the Fiji Meteorological Service anticipates below-normal rainfall to continue through February, with significant relief not expected before March 2027, and the Government has subsidised Energy Fiji Limited to limit rising fuel costs.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Fiji's government declared a National State of Disaster for the whole country on 18 November 2026 after an intensifying El Niño drove rainfall well below normal across most of the archipelago. The declaration, made under the National Disaster Risk Management Act 2024, reallocated FJ$20 million toward emergency water supply and support for farmers and livestock owners. The Fiji Meteorological Service expects the dry conditions to persist into 2027, and the government has prioritised water deliveries to remote and maritime communities.",
+  "description": "Fiji's government declared a National State of Disaster for the whole country on 18 November 2026 after an intensifying El Niño drove rainfall well below normal across most of the archipelago. Cabinet extended the declaration for a further 30 days on 18 December 2026, running to 16 January 2027, as the drought persists. The government has reallocated FJ$20 million toward emergency water supply and support for farmers and livestock owners, and the Fiji Meteorological Service expects the dry conditions to continue into 2027.",
   "event": {
     "impact": {
       "deaths": null,
       "displaced": null,
-      "summary": "Fiji's government press release reports no death, injury or displacement total; it describes a nationwide drought emergency met with FJ$20 million in reallocated funds for emergency water carting, farmer and livestock support, and public-health/sanitation measures. Over two million litres of emergency water had been delivered to maritime communities in the month before the declaration. The declaration runs up to 30 days at a time and can be extended by Cabinet."
+      "summary": "Fiji's government extended the nationwide State of Disaster for a further 30 days on 18 December 2026, running to 16 January 2027, citing the ongoing impacts of the 2026-2027 El Niño event. The government's extension statement reports nearly 73 million litres of water delivered through land-based and maritime operations and that 29 of the 44 water sources monitored by the Water Authority of Fiji are at critical levels; no death, injury or displacement total has been reported. The Fiji Meteorological Service expects below-normal rainfall to continue through February, with significant relief unlikely before March 2027."
     },
     "live_source_url": "https://www.fiji.gov.fj/Media-Centre/News",
     "location": {
@@ -41,22 +49,22 @@
       "region": "Nationwide, with priority response for remote and maritime communities"
     },
     "occurrence_date": "2026-11-18",
-    "scale": "National State of Disaster (Act s.91); FJ$20M emergency allocation",
+    "scale": "National State of Disaster extended to 16 Jan 2027 (Act ss.91,93); FJ$20M emergency allocation",
     "status": "ongoing"
   },
   "id": "fiji-drought-el-nino-2026",
-  "last_updated": "2026-12-20T09:08:09Z",
+  "last_updated": "2026-12-22T09:12:37Z",
   "name": "National State of Disaster — El Niño Drought, Fiji",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-20T09:08:09Z",
+        "at": "2026-12-22T09:12:37Z",
         "layer": "verify",
-        "run_id": "2026-12-20T09-08-09Z-bbfb87"
+        "run_id": "2026-12-22T09-12-37Z-4040b8"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-20T09-08-09Z-bbfb87"
+    "last_run_id": "2026-12-22T09-12-37Z-4040b8"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -66,13 +74,17 @@
   },
   "updates": [
     {
+      "date": "2026-12-18",
+      "text": "Cabinet extended the nationwide State of Disaster by a further 30 days, from 18 December 2026 to 16 January 2027, under ss.91/93 of the National Disaster Risk Management Act 2024. The extension statement reports nearly 73 million litres of water delivered to date and 29 of 44 monitored water sources at critical levels; rainfall is expected to stay below normal through February."
+    },
+    {
       "date": "2026-11-23",
       "text": "Six days into the National State of Disaster, the Emergency Committee of the National Disaster Risk Management Council met to review the water situation, the El Niño response plan and budget, and coordination gaps across agencies; no new casualty, displacement or funding figures were announced, with further outcomes to follow in a later government update."
     }
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

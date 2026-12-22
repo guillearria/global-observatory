@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-21 — Threat refresh (2026-12-21): AI risk, nuclear war, food/water insecurity (`6b76d51`)
+
+- **Updated:** advanced-ai-risk, global-food-water-insecurity, nuclear-war
+
 ## 2026-12-21 — World Pulse daily refresh (2026-12-21): Serbia Baric blast gets EU Civil Protection Mechanism confirmation, internationalized investigation; El Obeid, Sudan cholera re-checked (ReliefWeb/ECDC still unreachable); 6 other ongoing events re-verified (`3c2d721`)
 
 - **Updated:** california-atmospheric-river-storm-2026, el-obeid-siege-sudan-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, serbia-explosion-baric-2026, somalia-cholera-el-nino-2026, sudan-cholera-outbreak-2026

@@ -32,14 +32,22 @@
       "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-11-december-2026",
       "text": "PAHO's Natural Hazards Monitoring report of 11 December 2026 states that, per a media report citing Ecuador's National Secretariat for Risk Management (SNGR) dated 8 December 2026, El Nino-driven heavy rainfall and flooding had, since the 29 August red alert, caused 2,863 rainfall-related emergencies across all 24 provinces, killing 47 people, injuring 74, and affecting a total of 184,450 people (107,133 affected, 77,317 severely affected).",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-5",
+      "retrieved_date": "2026-12-22",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/sites/default/files/2026/12/sitrep04opsfenninospa.pdf",
+      "text": "PAHO's Regional Situation Report #4 on the El Niño phenomenon in the Americas (information to 18 December 2026) reports, citing Ecuador's SNGR SitRep 145 (cutoff 14 December 2026, 15:30), that since the 29 August red alert (Resolution SNGR-238-2026) there have been 3,103 adverse events across the 24 provinces, 63 deaths, 82 injured and 241,794 people impacted (118,149 affected and 123,645 severely affected/damnificadas), 64,405 houses affected and 281 destroyed, and 27 active temporary shelters with 1,943 people; 141 health centres were reported affected, up from 42 on 16 November. The report also states that on 13 December, at the request of the National Emergency Operations Committee, SNGR declared a national emergency for 90 days, to 13 March 2027 (Resolution SNGR-447-2026), prioritising recovery of water systems, health services, road access and continuity of education, and that emergency declarations also remain in force in three provinces and more than 20 cantons.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Nino-driven heavy rain has triggered floods and landslides across the country. PAHO, citing Ecuador's National Secretariat for Risk Management (SNGR), reported on 11 December 2026 that 2,863 rainfall-related emergencies had been recorded across all 24 provinces since the alert began, killing 47 people, injuring 74 and affecting a total of 184,450 people (107,133 affected, 77,317 severely affected) as of 8 December. Ecuador's National ERFEN Committee has said the strongest impacts are expected to continue into early 2027, and the red alert remains in force.",
+  "description": "Ecuador has been under a nationwide red alert since 29 August 2026 as El Nino-driven heavy rain has triggered floods and landslides across the country. On 13 December 2026, at the request of the National Emergency Operations Committee, Ecuador's National Secretariat for Risk Management (SNGR) additionally declared a 90-day national emergency (Resolution SNGR-447-2026, running to 13 March 2027) to prioritise recovery of water systems, health services, road access and schooling. PAHO, citing SNGR's SitRep 145 (data to 14 December), reports 63 deaths, 82 injured and 241,794 people impacted (118,149 affected, 123,645 severely affected) across all 24 provinces since the 29 August alert, with 64,405 houses affected and 281 destroyed. Ecuador's National ERFEN Committee expects impacts to continue into 2027, with possible intensification in February-March on the coast and in Galápagos.",
   "event": {
     "impact": {
-      "deaths": 47,
-      "displaced": 184450,
-      "summary": "PAHO, citing Ecuador's SNGR, reported on 11 December 2026 that since the 29 August nationwide red alert, El Nino-driven floods, landslides and heavy rain have caused 2,863 rainfall-related emergencies across all 24 provinces, killing 47 people, injuring 74 and affecting a total of 184,450 people (107,133 affected, 77,317 severely affected) as of 8 December. A PAHO report four days earlier, on 7 December, had put the toll at 46 deaths and 178,979 total affected. The red alert remains in force and Ecuador's National ERFEN Committee expects impacts to continue into early 2027."
+      "deaths": 63,
+      "displaced": 241794,
+      "summary": "PAHO's Regional Situation Report #4 on the El Niño phenomenon, citing Ecuador's SNGR SitRep 145 (data to 14 December 2026, 15:30), reports 3,103 adverse events across all 24 provinces since the 29 August red alert, with 63 deaths, 82 injured and 241,794 people impacted (118,149 affected and 123,645 severely affected/damnificadas), 64,405 houses affected and 281 destroyed, and 27 active temporary shelters housing 1,943 people. 141 health centres were reported affected as of 14 December, up from 42 on 16 November. On 13 December, at the National Emergency Operations Committee's request, SNGR additionally declared a 90-day national emergency (Resolution SNGR-447-2026, to 13 March 2027) to prioritise water-system, health, road and education recovery; declarations of emergency also remain in force in three provinces and more than 20 cantons."
     },
     "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
     "location": {
@@ -49,22 +57,22 @@
       "region": "Nationwide, concentrated on coastal provinces (Guayas, Manabi, Los Rios, Esmeraldas, El Oro, Santa Elena)"
     },
     "occurrence_date": "2026-08-29",
-    "scale": "Nationwide red alert (SNGR Resolution SNGR-238-2026, declared 29 Aug 2026)",
+    "scale": "National Emergency (SNGR Res. SNGR-447-2026, 13 Dec 2026-13 Mar 2027); nationwide red alert since 29 Aug",
     "status": "ongoing"
   },
   "id": "ecuador-floods-el-nino-2026",
-  "last_updated": "2026-12-20T09:08:10Z",
+  "last_updated": "2026-12-22T09:12:44Z",
   "name": "El Niño Floods & Landslides — Ecuador",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-20T09:08:10Z",
+        "at": "2026-12-22T09:12:44Z",
         "layer": "verify",
-        "run_id": "2026-12-20T09-08-10Z-16c39e"
+        "run_id": "2026-12-22T09-12-44Z-01e92a"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-20T09-08-10Z-16c39e"
+    "last_run_id": "2026-12-22T09-12-44Z-01e92a"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -73,6 +81,10 @@
     "recency_rank": 739857
   },
   "updates": [
+    {
+      "date": "2026-12-22",
+      "text": "On 13 December, SNGR declared a 90-day national emergency (Res. SNGR-447-2026, to 13 March 2027) atop the red alert, to prioritise water, health, road and education recovery. PAHO Report #4 (SNGR SitRep 145, data to 14 Dec) puts the toll at 63 deaths, 241,794 impacted, up from 47 deaths/184,450 on 11 December; 141 health centres now affected, up from 42 on 16 November."
+    },
     {
       "date": "2026-12-11",
       "text": "PAHO's 11 December report (SNGR data to 8 December) raised the toll to 47 deaths and 184,450 total affected people, up from 46 deaths and 178,979 on 7 December; the 2,863 recorded rainfall-related emergencies now span all 24 provinces of Ecuador."
@@ -84,7 +96,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 4 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

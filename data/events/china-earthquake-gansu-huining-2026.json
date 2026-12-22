@@ -11,10 +11,10 @@
     },
     {
       "id": "claim-2",
-      "retrieved_date": "2026-12-20",
+      "retrieved_date": "2026-12-22",
       "source_name": "GDACS",
       "source_url": "https://www.gdacs.org/report.aspx?eventid=1582524&eventtype=EQ",
-      "text": "GDACS's earthquake report (event id 1582524, inserted 14 December 2026, 02:57 UTC) rates the event an Overall Green alert for low humanitarian impact, locating it at 35.8443, 105.3684 (China) at a depth of 10 km on 13 December 2026, 21:13 UTC, with a GDACS score of 0.5 and about 40,000 people exposed to MMI VI shaking. Re-checked 20 December 2026: the report remains unchanged, still Overall Green with a score of 0.5 and about 40,000 people exposed at MMI VI; the only newer items on the page are three 17 December Xinhua headlines describing temporary shelters set up in Huining County, with no updated casualty or exposure figures.",
+      "text": "GDACS's earthquake report (event id 1582524, inserted 14 December 2026, 02:57 UTC) now lists Exposed Population at '50 thousand (in MMI>=VI)', up from the roughly 40,000 recorded a few days earlier, while continuing to rate the event Overall Green alert for low humanitarian impact with a GDACS score of 0.5. The page's most recent mirrored media headlines, from Xinhua on 17 December 2026, describe about 120 units of new temporary shelters established in earthquake-hit villages of Huining County; no updated casualty or death-toll figures accompany the report.",
       "verification_status": "verified"
     },
     {
@@ -26,12 +26,12 @@
       "verification_status": "unverified"
     }
   ],
-  "description": "A magnitude 5.4 earthquake struck Huining County, Gansu province, in northwest China on 14 December 2026 (13 December 21:13 UTC), at a depth of 10 km. GDACS rates the event a Green alert for low humanitarian impact, with about 40,000 people estimated exposed to MMI VI shaking. Chinese state media, cited by international outlets, report a much higher casualty toll than GDACS's automated model -- around 60 deaths and more than 120 injuries -- and over 6,300 damaged or destroyed houses; that toll has not been confirmed via an authoritative primary source and is recorded here as unverified. Freezing temperatures and snowfall are complicating search-and-rescue and relief operations.",
+  "description": "A magnitude 5.4 earthquake struck Huining County, Gansu province, in northwest China on 14 December 2026 (13 December 21:13 UTC), at a depth of 10 km. GDACS rates the event a Green alert for low humanitarian impact, with about 50,000 people estimated exposed to MMI VI shaking. Chinese state media, cited by international outlets, report a much higher casualty toll than GDACS's automated model -- around 60 deaths and more than 120 injuries -- and over 6,300 damaged or destroyed houses; that toll has not been confirmed via an authoritative primary source and is recorded here as unverified. Temporary shelters are being built across affected villages as freezing temperatures and snowfall complicate search-and-rescue and relief operations.",
   "event": {
     "impact": {
       "deaths": null,
       "displaced": null,
-      "summary": "GDACS rates the earthquake a Green alert (low humanitarian impact), modeling about 40,000 people exposed to MMI VI shaking. Media reports citing Chinese state media put the toll far higher -- around 60 deaths (60 in Gansu, 2 in neighbouring Ningxia) and more than 120 injuries, with over 6,300 houses damaged or destroyed in Gansu -- but this figure has not been confirmed via an authoritative primary source and is recorded as unverified. China's Ministry of Emergency Management has dispatched winter tents, stoves and heavy coats, and authorities have established emergency resettlement sites as freezing temperatures and snowfall complicate relief efforts."
+      "summary": "GDACS rates the earthquake a Green alert (low humanitarian impact), now modeling about 50,000 people exposed to MMI VI shaking, up from roughly 40,000 a few days earlier. Media reports citing Chinese state media put the toll far higher -- around 60 deaths (60 in Gansu, 2 in neighbouring Ningxia) and more than 120 injuries, with over 6,300 houses damaged or destroyed in Gansu -- but this figure has not been confirmed via an authoritative primary source and is recorded as unverified. China's Ministry of Emergency Management has dispatched winter tents, stoves and heavy coats, and authorities have established emergency resettlement sites, including roughly 120 new temporary-shelter units built in affected Huining County villages, as freezing temperatures and snowfall complicate relief efforts."
     },
     "live_source_url": "https://www.gdacs.org/report.aspx?eventid=1582524&eventtype=EQ",
     "location": {
@@ -45,18 +45,18 @@
     "status": "ongoing"
   },
   "id": "china-earthquake-gansu-huining-2026",
-  "last_updated": "2026-12-20T09:11:52Z",
+  "last_updated": "2026-12-22T09:09:59Z",
   "name": "M5.4 Earthquake, Huining County, Gansu, China",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-20T09:11:52Z",
+        "at": "2026-12-22T09:09:59Z",
         "layer": "verify",
-        "run_id": "2026-12-20T09-11-52Z-b00d2c"
+        "run_id": "2026-12-22T09-09-59Z-6d6608"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-20T09-11-52Z-b00d2c"
+    "last_run_id": "2026-12-22T09-09-59Z-6d6608"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -64,7 +64,12 @@
     "impact_rank": 1,
     "recency_rank": 739964
   },
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-22",
+      "text": "GDACS revised its exposed-population estimate for the earthquake up to about 50,000 people at MMI VI (from ~40,000), with its Green alert and 0.5 score unchanged; Xinhua headlines mirrored on GDACS's report page note roughly 120 temporary-shelter units built in quake-affected Huining County villages as of 17 December. No updated casualty figures have been published by an authoritative source."
+    }
+  ],
   "verification": {
     "confidence": "medium",
     "notes": "gate: 2 verified, 0 disputed, 1 unverified -> partial",
