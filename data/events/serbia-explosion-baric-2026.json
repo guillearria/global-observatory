@@ -3,7 +3,7 @@
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-12-19",
+      "retrieved_date": "2026-12-23",
       "source_name": "Government of Serbia",
       "source_url": "https://www.srbija.gov.rs/vest/1014690/u-eksploziji-u-fabrici-prva-iskra-u-baricu-stradalo-16-osoba.php",
       "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs), on a session of the Republic Emergency Staff chaired by Deputy Prime Minister and Interior Minister Ivica Dačić: the explosion at the 'Prva Iskra' factory in Barič killed 16 people -- \"један ватрогасац-спасилац и 15 грађана\" (\"one firefighter-rescuer and 15 citizens\") -- and that 48 people were pulled from the rubble alive (\"спасено и извучено 48 особа\"), with a total of 979 members of the Sector for Emergency Situations taking part in the response; the fire at the plant, including the area known as 'Sector A,' was extinguished on 16 December.",
@@ -40,6 +40,22 @@
       "source_url": "https://www.srbija.gov.rs/vest/1014786/donet-zakljucak-da-se-istraga-u-vezi-sa-eksplozijama-u-baricu-internacionalizuje.php",
       "text": "Official Government of Serbia report (19 December 2026, srbija.gov.rs): Serbia's Council for National Security, convened by acting President/Assembly Speaker Aleksandar Čupić, decided the investigation into the Barič explosions should be internationalized, with the prosecutor's office to request foreign expert assistance; an on-site inspection began 17 December and more than 2,000 inspections of the site have been carried out, with the Prosecutor's Office for Organized Crime also collecting servers, computers, phones and witness testimony.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-6",
+      "retrieved_date": "2026-12-23",
+      "source_name": "Government of Serbia",
+      "source_url": "https://www.srbija.gov.rs/vest/1014756/utvrdjen-identitet-14-nastradalih-u-tragediji-u-baricu.php",
+      "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs): the identities of 14 of the 16 people who died in the Baric tragedy have been established, while the identities of the remaining two are still being determined.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-12-23",
+      "source_name": "Government of Serbia",
+      "source_url": "https://www.srbija.gov.rs/vest/1015035/osnovana-radna-grupa-za-utvrdjivanje-kriterijuma-za-procenu-stete-u-opstinama-obrenovac-i-cukarica.php",
+      "text": "Official Government of Serbia report (22 December 2026, srbija.gov.rs): a working group has been established to define the criteria for assessing damage in the Obrenovac and Cukarica municipalities following the Baric explosion.",
+      "verification_status": "verified"
     }
   ],
   "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Baric, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. Serbia's Republic Emergency Staff reported on 18 December that the blast killed 16 people -- a firefighter-rescuer and 15 civilians -- and that 48 people were pulled from the rubble alive, with 979 Sector for Emergency Situations personnel deployed; widely reported injury counts run into the thousands but have not been confirmed by an authoritative government figure. Serbia formally activated the EU Civil Protection Mechanism on 14 December, and the EU is providing a 60 million euro aid package plus 75 experts, specialized vehicles and laboratories to help clear and rebuild the affected zone. Serbia's Council for National Security decided on 19 December to internationalize the investigation into the blast's cause, inviting foreign forensic assistance alongside the domestic probe by the organized-crime prosecutor's office, which has not ruled out sabotage.",
@@ -61,18 +77,18 @@
     "status": "ongoing"
   },
   "id": "serbia-explosion-baric-2026",
-  "last_updated": "2026-12-21T09:09:20Z",
+  "last_updated": "2026-12-23T09:07:29Z",
   "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-21T09:09:20Z",
+        "at": "2026-12-23T09:07:29Z",
         "layer": "verify",
-        "run_id": "2026-12-21T09-09-20Z-629e94"
+        "run_id": "2026-12-23T09-07-29Z-ae7cf8"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-21T09-09-20Z-629e94"
+    "last_run_id": "2026-12-23T09-07-29Z-ae7cf8"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -81,6 +97,10 @@
     "recency_rank": 739962
   },
   "updates": [
+    {
+      "date": "2026-12-22",
+      "text": "The identities of 14 of the 16 dead have been confirmed (two still being determined); site cleanup in Baric is proceeding under strictly defined procedures, and a government working group has been set up to define criteria for assessing property damage in the Obrenovac and Cukarica municipalities."
+    },
     {
       "date": "2026-12-19",
       "text": "Serbia's Council for National Security decided to internationalize the investigation into the Baric explosions, inviting foreign forensic/expert assistance at the prosecutor's request, after an on-site inspection began 17 December; more than 2,000 inspections of the site have been carried out so far."
@@ -96,7 +116,7 @@
   ],
   "verification": {
     "confidence": "medium",
-    "notes": "gate: 4 verified, 0 disputed, 1 unverified -> partial",
+    "notes": "gate: 6 verified, 0 disputed, 1 unverified -> partial",
     "status": "partial"
   }
 }
