@@ -354,6 +354,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-ecdc-dec23",
+      "retrieved_date": "2026-12-24",
+      "source_name": "ECDC",
+      "source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "text": "ECDC country overview (page last updated 23 December 2026, 16:00): the DRC 'has reported a total of 13 759 confirmed cases, including 6 917 related deaths,' figures as of 22 December 2026 (deaths from data up to 21 December) -- up from 13,392 cases / 6,710 deaths on 15 December.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-kenya-1",
       "retrieved_date": "2026-10-10",
       "source_name": "ECDC",
@@ -728,14 +736,22 @@
       "source_url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026",
       "text": "WHO Director-General Tedros Adhanom Ghebreyesus's opening remarks at the Member State briefing on the Ebola outbreak in the DRC (11 December 2026): \"Over 13,000 confirmed cases have now been reported in the DRC, and more than 6,300 deaths,\" with about 3,600 recoveries. WHO has verified 119 attacks on healthcare since the outbreak was declared a PHEIC in May; attacks on Cantine and Mabalako in North Kivu the previous month killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team. Calling insecurity \"the single-biggest barrier to bringing this epidemic under control,\" the Director-General asked the Security Council to call for and work toward truces of at least six months covering all parties and all provinces.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-who-dec20",
+      "retrieved_date": "2026-12-24",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "text": "WHO news release (20 December 2026): figures current to 18 December show 13,566 confirmed Ebola cases and 6,800 deaths. Since May, 138 attacks on health care have been reported, killing seven people and injuring 42 (up from 119 attacks reported on 11 December). Director-General Tedros, on his third visit to the DRC, renewed his appeal to the UN Security Council for humanitarian truces of 'at least six months' in North Kivu, Ituri and Haut Uele, and welcomed expansion of the Tumaini vaccine trial to a fifth site, in Ituri (Rwampara).",
+      "verification_status": "verified"
     }
   ],
-  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 16 December update puts the DRC toll at 13,392 confirmed cases and 6,710 deaths (data through 15 December); WHO's Director-General told a Member State briefing on 11 December the toll has passed 13,000 cases and 6,300 deaths, with transmission halted in four of the eight affected provinces but still spreading in the other four amid escalating violence. WHO has verified 119 attacks on healthcare since May -- including attacks in North Kivu's Cantine and Mabalako that killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team -- and is calling for truces of at least six months covering all parties and provinces. Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster closed out in November, and Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
+  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 23 December update puts the DRC toll at 13,759 confirmed cases and 6,917 deaths (data to 21-22 December); WHO put the toll at 13,566 cases and 6,800 deaths as of 18 December, during Director-General Tedros's third visit to the DRC. Transmission has halted in four of the eight affected provinces but continues in the other four amid violence. WHO has verified 138 attacks on healthcare since May -- killing 7 and injuring 42 -- and renewed its call for truces of at least six months in North Kivu, Ituri and Haut-Uele; the Tumaini vaccine trial has expanded to a fifth site, in Ituri (Rwampara). Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster closed out in November, and Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
   "event": {
     "impact": {
-      "deaths": 6710,
+      "deaths": 6917,
       "displaced": null,
-      "summary": "WHO's Director-General, briefing Member States on 11 December 2026, put the DRC toll at over 13,000 confirmed cases and more than 6,300 deaths, with about 3,600 recoveries; ECDC's more granular 16 December update puts the toll at 13,392 confirmed cases and 6,710 deaths (data through 15 December). Transmission has halted in four of the eight affected provinces but continues in the other four amid violence: WHO has verified 119 attacks on healthcare since May, including attacks on Cantine and Mabalako in North Kivu that killed almost 100 civilians and displaced more than 34,000 people, including the entire district health team. The Director-General called insecurity the single-biggest barrier to control and urged truces of at least six months across all parties and provinces. Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster and Uganda's linked outbreak are both already closed."
+      "summary": "ECDC's 23 December update puts the DRC toll at 13,759 confirmed cases and 6,917 deaths (data to 21-22 December), up from 13,392/6,710 on 15 December; WHO put the toll at 13,566 cases and 6,800 deaths as of 18 December, during Director-General Tedros's third DRC visit. Transmission has halted in four of the eight affected provinces but continues in the other four amid violence: WHO has verified 138 attacks on healthcare since May (7 killed, 42 injured), and the Tumaini vaccine trial has expanded to a fifth site, in Ituri (Rwampara). Tedros renewed his appeal for truces of at least six months across all parties and provinces. Nigeria's, Kenya's and Uganda's linked outbreaks are all closed."
     },
     "live_source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
     "location": {
@@ -749,7 +765,7 @@
     "status": "ongoing"
   },
   "id": "ebola-bundibugyo-drc-2026",
-  "last_updated": "2026-12-22T09:26:59Z",
+  "last_updated": "2026-12-24T09:15:07Z",
   "name": "Ebola (Bundibugyo virus) — DR Congo & Uganda",
   "provenance": {
     "history": [
@@ -757,10 +773,15 @@
         "at": "2026-12-22T09:26:59Z",
         "layer": "verify",
         "run_id": "2026-12-22T09-26-59Z-3e12ba"
+      },
+      {
+        "at": "2026-12-24T09:15:07Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-15-07Z-338335"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-22T09-26-59Z-3e12ba"
+    "last_run_id": "2026-12-24T09-15-07Z-338335"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -769,6 +790,10 @@
     "recency_rank": 739751
   },
   "updates": [
+    {
+      "date": "2026-12-20",
+      "text": "WHO's Tedros completed his third DRC visit, renewing his appeal for six-month truces in North Kivu, Ituri and Haut-Uele; WHO reported 138 healthcare attacks since May (7 killed, 42 injured, up from 119) and a fifth Tumaini vaccine-trial site, in Ituri (Rwampara). WHO put the toll at 13,566/6,800 (18 Dec); ECDC's 23 December update puts it higher, at 13,759/6,917 (21-22 Dec), up from 13,392/6,710."
+    },
     {
       "date": "2026-12-16",
       "text": "ECDC's 16 December update raised the DRC toll to 13,392 confirmed cases and 6,710 deaths (data through 15 December), up from 12,956/6,445 on 10 December. The outbreak remains spread across the same eight provinces; Uganda, Kenya and Nigeria's linked clusters remain closed."
@@ -856,7 +881,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 91 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 93 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

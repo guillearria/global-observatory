@@ -3,7 +3,7 @@
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-12-22",
+      "retrieved_date": "2026-12-24",
       "source_name": "ECDC",
       "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14",
       "text": "Seven laboratory-confirmed cases of Nipah virus disease (NiVD) have been reported in Telangana State, India, the first documented NiVD outbreak in the state; of the seven cases, five have died and two remain under treatment, as of 13 December 2026.",
@@ -11,7 +11,7 @@
     },
     {
       "id": "claim-2",
-      "retrieved_date": "2026-12-22",
+      "retrieved_date": "2026-12-24",
       "source_name": "ECDC",
       "source_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14",
       "text": "India's Ministry of Health and Family Welfare deployed a National Joint Outbreak Response Team comprising National Centre for Disease Control (NCDC) experts and an ICMR mobile Biosafety Level-3 laboratory from NIV Pune to Telangana; as of 13 December 2026, a total of 280 contacts remained in hospital isolation and 299 in home quarantine.",
@@ -37,7 +37,7 @@
     "status": "ongoing"
   },
   "id": "india-nipah-telangana-2026",
-  "last_updated": "2026-12-22T09:26:59Z",
+  "last_updated": "2026-12-24T09:10:27Z",
   "name": "Nipah Virus Outbreak — Telangana, India",
   "provenance": {
     "history": [
@@ -45,10 +45,15 @@
         "at": "2026-12-22T09:26:59Z",
         "layer": "verify",
         "run_id": "2026-12-22T09-26-59Z-68947d"
+      },
+      {
+        "at": "2026-12-24T09:10:27Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-10-27Z-5b2274"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-22T09-26-59Z-68947d"
+    "last_run_id": "2026-12-24T09-10-27Z-5b2274"
   },
   "schema_version": "1.0",
   "sort_keys": {

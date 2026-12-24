@@ -138,6 +138,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-29",
+      "retrieved_date": "2026-12-24",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/story/2026/11/1168771",
+      "text": "Re-checked 24 December 2026: reliefweb.int (country page, Protection Cluster Alert report, and search) returned HTTP 444 connection errors across multiple attempts, unreachable. UN News' Sudan tag page and its most recent Sudan items (23 December: Blue Nile displacement above 378,000; 7 December: West Kordofan drone strikes; 27 November: regional Kordofan displacement) were fetched successfully but contain no El Obeid-specific casualty or displacement figure newer than the 10 November 2026 Maternity Hospital story already on file.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-3",
       "retrieved_date": "2026-08-30",
       "source_name": "ReliefWeb",
@@ -197,7 +205,7 @@
     "status": "ongoing"
   },
   "id": "el-obeid-siege-sudan-2026",
-  "last_updated": "2026-12-21T09:09:20Z",
+  "last_updated": "2026-12-24T09:11:07Z",
   "name": "Siege of El Obeid — North Kordofan, Sudan",
   "provenance": {
     "history": [
@@ -205,10 +213,15 @@
         "at": "2026-12-21T09:09:20Z",
         "layer": "verify",
         "run_id": "2026-12-21T09-09-20Z-5f4616"
+      },
+      {
+        "at": "2026-12-24T09:11:07Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-11-07Z-dd2412"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-21T09-09-20Z-5f4616"
+    "last_run_id": "2026-12-24T09-11-07Z-dd2412"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -276,7 +289,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 22 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 23 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

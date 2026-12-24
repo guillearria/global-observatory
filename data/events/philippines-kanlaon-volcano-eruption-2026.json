@@ -48,14 +48,30 @@
       "source_url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15304&lang=en",
       "text": "PHIVOLCS's Kanlaon 24-hour observation bulletin dated 18 December 2026 maintains Alert Level 2 (increased unrest). It records 8 volcanic earthquakes in the preceding 24 hours (none with sufficient data to locate), sulfur dioxide flux of 1,099 tonnes/day measured 17 December, and a roughly 100 m plume of moderate emission drifting west-southwest; the edifice shows inflation with some short-term deflation. The bulletin prohibits entry into the 4km-radius Permanent Danger Zone and warns aircraft against flying close to the volcano, noting sudden phreatic eruptions and precursory magmatic activity remain possible. Re-checked 20 December 2026: this remains the latest bulletin available on PHIVOLCS's wovodat host, with Alert Level 2 and the 4km Permanent Danger Zone unchanged.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-7",
+      "retrieved_date": "2026-12-24",
+      "source_name": "PHIVOLCS",
+      "source_url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15326&lang=en",
+      "text": "PHIVOLCS Kanlaon bulletin (23 December 2026) raises the alert status to Alert Level 3, described as 'Intensified Unrest / Magmatic Unrest,' recommending evacuation from the 6-kilometre radius from the volcano's summit (up from the 4km Permanent Danger Zone at Level 2); 69 volcanic earthquakes were recorded in the preceding 24 hours.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-8",
+      "retrieved_date": "2026-12-24",
+      "source_name": "PHIVOLCS",
+      "source_url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15330&lang=en",
+      "text": "PHIVOLCS Kanlaon bulletin (24 December 2026) maintains Alert Level 3, reporting 249 volcanic earthquakes in the preceding 24-hour period, sulfur dioxide flux of 1,273 tonnes/day (measured 23 December), and the summit plume obscured.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Mount Kanlaon on Negros Island, Philippines, erupted on 10 October 2026, prompting a GDACS Orange alert for potential humanitarian impact. PHIVOLCS's 14 November bulletin, still the latest available as of 17 November, maintains Alert Level 2 for increased unrest and the 4km Permanent Danger Zone. GDACS's October event report estimates about 870,000 people within 30km and 10.79 million within 100km; these are exposure estimates, not counts of people displaced. October civil-defense displacement figures remain unverified in this record. Kanlaon produced a further explosive eruption on 13 December, with a Tokyo VAAC advisory recording an ash plume to about 2,700 m extending southwest; PHIVOLCS's 18 December bulletin maintains Alert Level 2 with no change to the 4km Permanent Danger Zone.",
+  "description": "Kanlaon Volcano on Negros Island, Philippines, has remained in eruptive unrest since 2024, with GDACS estimating about 870,000 people within 30km and 10.79 million within 100km. PHIVOLCS raised the alert status from Level 2 to Level 3 ('Intensified Unrest/Magmatic Unrest') on 23 December 2026 amid a sharp rise in volcanic earthquakes, recommending evacuation from a 6km radius around the summit, up from the 4km Permanent Danger Zone. Volcanic earthquakes rose to 69 on 23 December and 249 on 24 December, from single digits in prior bulletins; sulfur dioxide flux was 1,273 tonnes/day on 23 December and the summit plume was obscured on 24 December. Verified casualty and displacement totals for this unrest are not established in the cited evidence. A prior eruption on 13 December sent an ash plume to about 2,700 m.",
   "event": {
     "impact": {
       "deaths": null,
       "displaced": null,
-      "summary": "GDACS's October event report estimates about 870,000 people within 30km and 10.79 million within 100km. Verified casualty and displacement totals for the October eruption are not established in the cited evidence. PHIVOLCS's 18 December bulletin, the latest available, recorded 8 volcanic earthquakes in the preceding 24 hours and SO2 flux of 1,099 tonnes/day (17 December), with Alert Level 2 and the 4km Permanent Danger Zone unchanged. A further eruption on 13 December sent an ash plume to about 2,700 m (Tokyo VAAC)."
+      "summary": "PHIVOLCS raised Kanlaon's alert status from Level 2 to Level 3 on 23 December 2026, recommending evacuation from a 6km radius around the summit as volcanic earthquakes surged to 69 (23 December) and then 249 (24 December), with sulfur dioxide flux of 1,273 tonnes/day and the summit plume obscured. GDACS's October event report estimates about 870,000 people within 30km and 10.79 million within 100km; GDACS's own event page has not yet reflected this escalation. Verified casualty and displacement totals are not established in the cited evidence."
     },
     "live_source_url": "https://www.gdacs.org/report.aspx?eventid=1000152&eventtype=VO",
     "location": {
@@ -65,11 +81,11 @@
       "region": "Negros Island (Canlaon City and surrounding municipalities)"
     },
     "occurrence_date": "2026-10-10",
-    "scale": "GDACS Orange alert; PHIVOLCS Level 2 (14 Nov)",
+    "scale": "GDACS Orange alert; PHIVOLCS Level 3 (23 Dec), evacuation recommended within 6km of the summit",
     "status": "ongoing"
   },
   "id": "philippines-kanlaon-volcano-eruption-2026",
-  "last_updated": "2026-12-22T09:10:49Z",
+  "last_updated": "2026-12-24T09:14:40Z",
   "name": "Kanlaon Volcano Eruption, Negros Island, Philippines",
   "provenance": {
     "history": [
@@ -77,10 +93,15 @@
         "at": "2026-12-22T09:10:49Z",
         "layer": "verify",
         "run_id": "2026-12-22T09-10-49Z-4faf4f"
+      },
+      {
+        "at": "2026-12-24T09:14:40Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-14-40Z-7f8843"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-22T09-10-49Z-4faf4f"
+    "last_run_id": "2026-12-24T09-14-40Z-7f8843"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -89,6 +110,10 @@
     "recency_rank": 739899
   },
   "updates": [
+    {
+      "date": "2026-12-23",
+      "text": "PHIVOLCS raised Kanlaon's alert status from Level 2 to Level 3 ('Intensified Unrest/Magmatic Unrest'), recommending evacuation from the 6km radius around the summit (up from the 4km Permanent Danger Zone). Volcanic earthquakes rose sharply, to 69 on 23 Dec and 249 on 24 Dec (prior bulletins logged single digits); SO2 flux was 1,273 tonnes/day (23 Dec) and the plume was obscured on 24 Dec."
+    },
     {
       "date": "2026-12-13",
       "text": "Kanlaon erupted again on 13 December; a Tokyo VAAC advisory recorded an ash plume reaching about 2,700 m (FL090) extending southwest. PHIVOLCS's 18 December bulletin maintains Alert Level 2, with 8 volcanic earthquakes in the preceding 24 hours and SO2 flux of 1,099 tonnes/day (17 December); the 4km Permanent Danger Zone is unchanged."
@@ -104,7 +129,7 @@
   ],
   "verification": {
     "confidence": "medium",
-    "notes": "gate: 5 verified, 0 disputed, 1 unverified -> partial",
+    "notes": "gate: 7 verified, 0 disputed, 1 unverified -> partial",
     "status": "partial"
   }
 }

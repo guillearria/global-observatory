@@ -8,14 +8,22 @@
       "source_url": "https://www.elperuano.pe/noticia/310936-gobierno-fortalecera-capacidad-de-respuesta-sanitaria-ante-el-nino",
       "text": "El Peruano reports that Peru's Ministry of Health (Minsa) declared a national health emergency via supreme decree for a period of 90 calendar days, covering all 24 departments of the country and the Constitutional Province of Callao, citing the 2026-2027 El Nino phenomenon's health impacts. The article states the Trujillo-area districts of Florencia de Mora, La Esperanza and El Porvenir -- where La Libertad's regional health authority (Geresa) is running control efforts -- 'registran 17 fallecidos por dengue' (register 17 dengue deaths), describing incidence there as high. No national case count is given.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-24",
+      "source_name": "El Peruano (Official Gazette of Peru)",
+      "source_url": "https://elperuano.pe/noticia/311775-minsa-este-jueves-24-se-inicia-la-vacunacion-contra-el-dengue-en-todo-lima-y-callao",
+      "text": "El Peruano (23 December 2026): Peru's Health Ministry announced nationwide dengue vaccination for people aged 6-20 begins 24 December in Lima and Callao under the national health emergency ('El 24 de diciembre, desde las 8 a.m., ya podemos vacunar en todos los distritos de Lima'), with 350,000 vaccine doses having arrived from Europe on 22 December (about 200,000 remaining from an earlier lot), a further 1,150,000-dose lot en route, a 1,400,000-dose lot requested, and 2,500,000 more doses planned for arrival May-July 2027.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Peru's government declared a 90-day national health emergency on 13 December 2026, covering all 24 departments plus the Constitutional Province of Callao, in response to a dengue surge compounded by the 2026-2027 El Nino. El Peruano, the official state gazette, reports the Ministry of Health's decree followed a sharp rise in dengue incidence, with the hardest-hit districts -- Florencia de Mora, La Esperanza and El Porvenir in Trujillo, La Libertad region -- recording 17 deaths from the disease. The declaration authorizes emergency health-sector spending and response measures nationwide; a precise national case count has not yet been confirmed from an authoritative source.",
+  "description": "El Peruano reports 17 deaths from dengue in three Trujillo-area districts (Florencia de Mora, La Esperanza, El Porvenir) in La Libertad region, where incidence is described as high. The Ministry of Health's 90-day national health emergency decree, covering all 24 departments and Callao, authorizes emergency health-sector spending and response measures nationwide. Nationwide dengue vaccination for ages 6-20 began 24 December in Lima and Callao, with 350,000 doses received from Europe on 22 December and further lots of 1.15 million and 1.4 million doses expected. A confirmed national case or death total has not yet been established from an authoritative source.",
   "event": {
     "impact": {
       "deaths": 17,
       "displaced": null,
-      "summary": "El Peruano reports 17 deaths from dengue in three Trujillo-area districts (Florencia de Mora, La Esperanza, El Porvenir) in La Libertad region, where incidence is described as high. The Ministry of Health's 90-day national health emergency decree, covering all 24 departments and Callao, authorizes emergency health-sector spending and response measures nationwide. A confirmed national case or death total has not yet been established from an authoritative source."
+      "summary": "El Peruano reports 17 deaths from dengue in three Trujillo-area districts (Florencia de Mora, La Esperanza, El Porvenir) in La Libertad region, where incidence is described as high. The Ministry of Health's 90-day national health emergency decree authorizes emergency health-sector spending and response measures nationwide. Nationwide dengue vaccination for ages 6-20 began 24 December in Lima and Callao, with 350,000 doses received from Europe on 22 December and further lots of 1.15 million and 1.4 million doses en route. A confirmed national case or death total has not yet been established from an authoritative source."
     },
     "live_source_url": "https://www.elperuano.pe/noticia/310936-gobierno-fortalecera-capacidad-de-respuesta-sanitaria-ante-el-nino",
     "location": {
@@ -29,7 +37,7 @@
     "status": "ongoing"
   },
   "id": "peru-dengue-outbreak-2026",
-  "last_updated": "2026-12-22T09:32:15Z",
+  "last_updated": "2026-12-24T09:15:35Z",
   "name": "National Health Emergency — Dengue Outbreak, Peru",
   "provenance": {
     "history": [
@@ -37,10 +45,15 @@
         "at": "2026-12-22T09:32:15Z",
         "layer": "verify",
         "run_id": "2026-12-22T09-32-15Z-28cd39"
+      },
+      {
+        "at": "2026-12-24T09:15:35Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-15-35Z-ba709c"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-22T09-32-15Z-28cd39"
+    "last_run_id": "2026-12-24T09-15-35Z-ba709c"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -48,10 +61,15 @@
     "impact_rank": 2,
     "recency_rank": 739963
   },
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-23",
+      "text": "Peru's Health Ministry (El Peruano, 23 Dec) announced nationwide dengue vaccination for ages 6-20 begins 24 December in Lima and Callao under the national health emergency, with 350,000 doses having arrived from Europe on 22 December and further lots of 1.15M and 1.4M en route; a confirmed national case/death total is still not available from an authoritative source."
+    }
+  ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

@@ -1,0 +1,56 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-24",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-21-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report (21 December 2026): media reports citing Ecuador's SNGR (Servicio Nacional de Gestión de Riesgos) put the unofficial toll from mudslides in San Vicente canton, Manabí province, at 19 deaths (up from nine the previous day, with ten more bodies recovered on Sunday 20 December) and one person still missing; at least 250 families from the town have lost everything and remain in shelters. Including earlier events from late November and early December, PAHO reports at least 27 people have died in San Vicente. A separate state of emergency and disaster zone were declared for San Vicente, independent of Ecuador's nationwide El Niño emergency.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "Mudslides struck San Vicente canton, Manabí province, Ecuador, on 19-21 December 2026, part of a wider pattern of deadly slides there since late November linked to Ecuador's 2026-2027 El Niño rains. PAHO's 21 December Natural Hazards Monitoring report cites Ecuador's SNGR for an unofficial toll of 19 deaths from the 19-21 December slides alone (up from nine two days earlier), one person still missing, and at least 250 families who have lost everything and are sheltering in the town. Including the late-November and early-December events, the cumulative San Vicente toll stands at at least 27 deaths. Ecuador's authorities declared a separate state of emergency and disaster zone for San Vicente, independent of the nationwide El Niño emergency already in force across the rest of the country.",
+  "event": {
+    "impact": {
+      "deaths": 27,
+      "displaced": null,
+      "summary": "PAHO's 21 December report puts San Vicente's cumulative mudslide toll (late November through 21 December 2026) at at least 27 deaths, with the most recent 19-21 December slides alone killing 19 and leaving one person missing; at least 250 families have lost everything and are sheltering in the town. Ecuador's authorities have declared a separate state of emergency and disaster zone for San Vicente, distinct from the nationwide El Niño emergency."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Ecuador",
+      "lat": -0.6,
+      "lon": -80.38,
+      "region": "San Vicente canton, Manabí province"
+    },
+    "occurrence_date": "2026-12-19",
+    "scale": "State of emergency and disaster zone declared, San Vicente canton, independent of the nationwide El Niño emergency",
+    "status": "ongoing"
+  },
+  "id": "ecuador-san-vicente-mudslides-2026",
+  "last_updated": "2026-12-24T09:15:54Z",
+  "name": "Mudslides & State of Emergency — San Vicente, Manabí, Ecuador",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-24T09:15:54Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-15-54Z-f31036"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-24T09-15-54Z-f31036"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399692.0,
+    "impact_rank": 2,
+    "recency_rank": 739969
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

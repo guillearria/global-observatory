@@ -75,7 +75,7 @@
     },
     {
       "id": "claim-19",
-      "retrieved_date": "2026-12-22",
+      "retrieved_date": "2026-12-24",
       "source_name": "UNHCR",
       "source_url": "https://data.unhcr.org/en/situations/middle_eastern",
       "text": "UNHCR's Operational Data Portal for the Middle East situation now records, for movements since 28 February 2026: 636,400 Iranian nationals who have crossed into neighbouring countries (31 October 2026, up from 633,500), with 534,800 having crossed back into Iran (unchanged, 28 September 2026); 379,500 Lebanese refugees now in Syria (31 October 2026, up from 325,400) and 304,520 new IDPs within Lebanon (31 October 2026, down from 329,686) -- a combined 1,320,420 people displaced or newly refugees across Iran and Lebanon -- plus 1,107,600 Afghan returnee movements and 1,233,300 Syrian returnee movements (both 31 October 2026), a combined 2,340,900, up from about 2.1 million.",
@@ -169,7 +169,7 @@
       "displaced": 1320420,
       "summary": "UNHCR's Middle East portal (updated 31 October 2026) records 636,400 Iranian nationals who have crossed into neighbouring countries since the war began (534,800 returned to Iran as of 28 September), 379,500 Lebanese refugees now in Syria and 304,520 new IDPs within Lebanon -- a combined 1,320,420 people displaced or newly refugees across Iran and Lebanon -- plus about 2.34 million combined Afghan and Syrian returnee movements (1,107,600 Afghan, 1,233,300 Syrian). No single verified cumulative death toll exists for the war; the opening 28 February strikes killed Iran's Supreme Leader and dozens of officials, and a strike near Bandar Abbas killed about 170 people at a girls' school. Fighting escalated again in early December, with Iran's navy reporting mines striking several oil tankers in the Strait of Hormuz, a US Navy interception of a tanker evading its Iranian-port blockade, and a Houthi strike on a Riyadh skyscraper; the Pentagon's cost estimate for the war remains above $48 billion."
     },
-    "live_source_url": "https://www.unhcr.org/emergencies/middle-east-emergency",
+    "live_source_url": "https://data.unhcr.org/en/situations/middle_eastern",
     "location": {
       "country": "Iran",
       "lat": 35.6892,
@@ -181,7 +181,7 @@
     "status": "ongoing"
   },
   "id": "iran-israel-us-war-2026",
-  "last_updated": "2026-12-22T09:10:55Z",
+  "last_updated": "2026-12-24T09:08:33Z",
   "name": "Iran-Israel-US War",
   "provenance": {
     "history": [
@@ -189,10 +189,15 @@
         "at": "2026-12-22T09:10:55Z",
         "layer": "verify",
         "run_id": "2026-12-22T09-10-55Z-fe55b3"
+      },
+      {
+        "at": "2026-12-24T09:08:33Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-08-33Z-1a0221"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-22T09-10-55Z-fe55b3"
+    "last_run_id": "2026-12-24T09-08-33Z-1a0221"
   },
   "schema_version": "1.0",
   "sort_keys": {

@@ -162,6 +162,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-34",
+      "retrieved_date": "2026-12-24",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "text": "Re-checked 24 December 2026: ecdc.europa.eu's cholera-monthly page returned HTTP 403 Forbidden and reliefweb.int returned HTTP 444 connection errors, both unreachable. WHO's main Sudan country page and global Disease Outbreak News listing were fetched successfully and still carry no Sudan cholera item newer than the 24 September 2026 press release already on file. No new confirmed cholera case or death figure was found.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-07-25",
       "source_name": "ReliefWeb",
@@ -205,7 +213,7 @@
     "status": "ongoing"
   },
   "id": "sudan-cholera-outbreak-2026",
-  "last_updated": "2026-12-21T09:09:20Z",
+  "last_updated": "2026-12-24T09:11:07Z",
   "name": "Cholera Outbreak — Sudan",
   "provenance": {
     "history": [
@@ -213,10 +221,15 @@
         "at": "2026-12-21T09:09:20Z",
         "layer": "verify",
         "run_id": "2026-12-21T09-09-20Z-59e9bc"
+      },
+      {
+        "at": "2026-12-24T09:11:07Z",
+        "layer": "verify",
+        "run_id": "2026-12-24T09-11-07Z-44aa98"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-21T09-09-20Z-59e9bc"
+    "last_run_id": "2026-12-24T09-11-07Z-44aa98"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -248,7 +261,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 23 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 24 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
