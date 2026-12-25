@@ -1,0 +1,64 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-25",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-23-december-2026",
+      "text": "PAHO's Natural Hazards Monitoring report of 23 December 2026, in an entry labeled 'Official' under Floods/Bolivia and citing the Bolivian Information Agency (ABI), states that Bolivia's Minister of Defense confirmed on 23 December that the death toll from flooding in northern La Paz Department 'had risen to seven,' with one person reported missing, a figure authorities said 'was still being verified.' The report further states that, per the Vice Minister of Civil Defense (22 December), more than 450 families were affected and 10 families were evacuated in Mapiri, with at least four bridges damaged in Sorata; per the President (23 December), more than 910 families were 'severely affected,' and 34 miners were trapped in a mine in Sorata.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-25",
+      "source_name": "eju.tv",
+      "source_url": "https://eju.tv/2026/12/mineros-atrapados-en-sorata-comienzan-a-ser-rescatados-gracias-a-dios-estamos-con-vida-me-siento-bien/",
+      "text": "Bolivian outlet eju.tv reports that, after nearly 44 hours trapped inside the flooded San Lorenzo de Luriacani gold mine in Sorata, rescue teams began bringing miners out alive on the night of 23 December 2026, with one of the first rescued miners, named as Paulino Machicado, quoted saying he felt well. This figure/account has not been confirmed by an authoritative government source and is recorded as unverified.",
+      "verification_status": "unverified"
+    }
+  ],
+  "description": "Flash floods linked to El Nino rains hit Sorata, Mapiri and Tipuani municipalities in northern La Paz Department, Bolivia, from around 21 December 2026, killing at least seven people and trapping 34 miners inside a flooded gold mine in Sorata. Bolivia's Minister of Defense confirmed the death toll had risen to seven on 23 December, while one person remained missing and still being verified; officials reported more than 450 families affected on 22 December, rising to more than 910 families severely affected by 23 December, with at least four bridges destroyed in Sorata and 10 families evacuated in Mapiri. The military and other rescue teams, including a deployed helicopter, were working to pump water from the San Lorenzo de Luriacani mine to reach the trapped miners, under the national emergency Bolivia had already declared over El Nino-related flood and drought risk.",
+  "event": {
+    "impact": {
+      "deaths": 7,
+      "displaced": null,
+      "summary": "PAHO's Natural Hazards Monitoring report of 23 December 2026, in an entry labeled 'Official' and citing the Bolivian Information Agency (ABI), reports that Bolivia's Minister of Defense confirmed the flood death toll in northern La Paz Department had risen to seven, with one person still missing and that figure still being verified. Officials reported more than 450 families affected (Vice Minister of Civil Defense, 22 December), rising to more than 910 families severely affected (President Rodrigo Paz, 23 December), with at least four bridges damaged in Sorata and 10 families evacuated in Mapiri. The President reported 34 miners trapped in a gold mine in Sorata, with rescue operations -- including a deployed helicopter -- working to pump floodwater from the mine to reach them."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Bolivia",
+      "lat": -15.78,
+      "lon": -68.65,
+      "region": "Sorata, Mapiri & Tipuani municipalities, La Paz Department"
+    },
+    "occurrence_date": "2026-12-22",
+    "scale": "Flash floods; 34 miners trapped in flooded gold mine; rescue underway",
+    "status": "ongoing"
+  },
+  "id": "bolivia-la-paz-floods-miners-2026",
+  "last_updated": "2026-12-25T09:11:53Z",
+  "name": "Floods & Trapped Miners — Northern La Paz, Bolivia",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-25T09:11:53Z",
+        "layer": "verify",
+        "run_id": "2026-12-25T09-11-53Z-36a4cc"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-25T09-11-53Z-36a4cc"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399721.0,
+    "impact_rank": 1,
+    "recency_rank": 739972
+  },
+  "verification": {
+    "confidence": "medium",
+    "notes": "gate: 1 verified, 0 disputed, 1 unverified -> partial",
+    "status": "partial"
+  }
+}
