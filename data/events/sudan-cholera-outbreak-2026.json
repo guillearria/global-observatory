@@ -170,6 +170,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-35",
+      "retrieved_date": "2026-12-26",
+      "source_name": "WHO",
+      "source_url": "https://www.emro.who.int/images/stories/sudan/Sudan-Health-Spotlight-November-2026.pdf",
+      "text": "WHO's Sudan Health Spotlight, November 2026 edition, reports cholera at 3,408 cumulative cases and 278 deaths (case fatality ratio 8.16%) for weeks 1-47, 2026, as of 23 November, across 7 states and 23 localities; West and North Kordofan account for 96.9% of cumulative cases and 97.1% of deaths. New cases in North Kordofan rose from 82 in October to 263 in November, more than tripling, with a November case fatality ratio of 2.3%, still above WHO's 1% emergency threshold; limited access to safe water in El Obeid following October attacks on water and power infrastructure continued to raise transmission risk.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-07-25",
       "source_name": "ReliefWeb",
@@ -194,12 +202,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "A cholera outbreak declared in Sudan in June 2026 has declined sharply in recent weeks after spreading across Darfur and Kordofan states amid the ongoing conflict. WHO reported on 24 September 2026 that only eight cases and no deaths were recorded in the week ending 11 September, down from a peak of 421 cases in the week ending 3 July; the cumulative toll stands at 2,955 cases and 250 deaths (case fatality ratio 8.4%) across 20 localities in six states. WHO has prepositioned 60 metric tons of supplies and, with UNICEF, run oral cholera vaccination campaigns reaching 915,377 people, but it continues to warn of resurgence risk given insecurity, displacement and the rainy season, and the outbreak has not been declared over.",
+  "description": "A cholera outbreak declared in Sudan in June 2026 spread across Darfur and Kordofan states amid the ongoing conflict, declined sharply by September, but has since resurged in North Kordofan. WHO's November Sudan Health Spotlight puts the cumulative toll at 3,408 cases and 278 deaths (case fatality ratio 8.16%) as of 23 November across 7 states, up from 2,955 cases and 250 deaths in late September; West and North Kordofan account for 96.9% of cases. New cases in North Kordofan more than tripled from October to November (82 to 263), with a monthly case fatality ratio of 2.3%, still above WHO's 1% emergency threshold, as attacks on water and power infrastructure in El Obeid raise transmission risk.",
   "event": {
     "impact": {
-      "deaths": 250,
+      "deaths": 278,
       "displaced": null,
-      "summary": "WHO reported on 24 September 2026 that the Sudan cholera outbreak declared in June -- which began in Al Nuhud, West Kordofan, and spread to 20 localities across six states -- has declined sharply: just eight cases and no deaths in the week ending 11 September 2026, down from a peak of 421 cases in the week ending 3 July. The cumulative toll stands at 2,955 cases and 250 deaths, a case fatality ratio of 8.4%, well above WHO's less-than-1% threshold. WHO has prepositioned 60 metric tons of cholera supplies (enough to treat about 120,000 cases), deployed 60 rapid response teams, trained 120 frontline health workers, and supported 17 treatment centres and 18 oral rehydration points. WHO- and UNICEF-backed oral cholera vaccination campaigns have reached 915,377 people, with near-complete coverage in West Kordofan and South Darfur. WHO says the decline is encouraging but continues to warn of resurgence risk given insecurity, displacement, poor access and the rainy season; the outbreak has not been declared contained."
+      "summary": "WHO's November Sudan Health Spotlight reports 3,408 cumulative cholera cases and 278 deaths (case fatality ratio 8.16%) for weeks 1-47, 2026, as of 23 November, across 7 states and 23 localities, with West and North Kordofan accounting for 96.9% of cases and 97.1% of deaths. This is a resurgence from September's decline: new cases in North Kordofan rose from 82 in October to 263 in November, more than tripling, with a November case fatality ratio of 2.3%, above WHO's 1% emergency threshold. WHO has prepositioned 60 metric tons of cholera supplies and, with UNICEF, run vaccination campaigns reaching over 915,000 people, but continues to warn of resurgence risk from insecurity and displacement."
     },
     "live_source_url": "https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly",
     "location": {
@@ -209,27 +217,22 @@
       "region": "Darfur and Kordofan states, western and central Sudan"
     },
     "occurrence_date": "2026-06-27",
-    "scale": "Case fatality rate 8.4% (WHO, 24 Sept 2026); cases declined sharply from a July peak",
+    "scale": "Cumulative CFR 8.16% (WHO, 23 Nov 2026); North Kordofan cases tripled Oct-Nov, a resurgence",
     "status": "ongoing"
   },
   "id": "sudan-cholera-outbreak-2026",
-  "last_updated": "2026-12-24T09:11:07Z",
+  "last_updated": "2026-12-26T09:14:13Z",
   "name": "Cholera Outbreak — Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-21T09:09:20Z",
+        "at": "2026-12-26T09:14:13Z",
         "layer": "verify",
-        "run_id": "2026-12-21T09-09-20Z-59e9bc"
-      },
-      {
-        "at": "2026-12-24T09:11:07Z",
-        "layer": "verify",
-        "run_id": "2026-12-24T09-11-07Z-44aa98"
+        "run_id": "2026-12-26T09-14-13Z-27cf6f"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-24T09-11-07Z-44aa98"
+    "last_run_id": "2026-12-26T09-14-13Z-27cf6f"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -238,6 +241,10 @@
     "recency_rank": 739794
   },
   "updates": [
+    {
+      "date": "2026-11-23",
+      "text": "WHO's November Sudan Health Spotlight reported cholera resurging: cumulative totals rose to 3,408 cases and 278 deaths (CFR 8.16%) as of 23 November across 7 states, up from 2,955/250 in late September. North Kordofan cases more than tripled from October to November (82 to 263), with a November CFR of 2.3%, still above WHO's 1% emergency threshold."
+    },
     {
       "date": "2026-09-28",
       "text": "A UN daily press briefing (28 September), citing WHO, put the outbreak -- now spread to 20 localities across six states -- at nearly 3,000 cases and 250 deaths, up from 2,900/247 on 9 September; WHO reported a sharp decline in cases in recent weeks, having prepositioned 60 metric tons of supplies and supported vaccination campaigns reaching over 900,000 people."
@@ -261,7 +268,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 24 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 25 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

@@ -2,6 +2,11 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-25 — World Pulse daily refresh (2026-12-25): new Bolivia La Paz floods/trapped miners event; Paraguay nationwide toll to 19 deaths/32,830 displaced families; 5 other ongoing events re-verified (Peru, Serbia, California, Gaza meningitis, Somalia cholera) (`224a148`)
+
+- **Added:** bolivia-la-paz-floods-miners-2026
+- **Updated:** california-atmospheric-river-storm-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, serbia-explosion-baric-2026, somalia-cholera-el-nino-2026
+
 ## 2026-12-24 — Daily World Pulse refresh: 27 ongoing events re-verified, 1 new event (`01f7c4c`)
 
 - **Added:** ecuador-san-vicente-mudslides-2026

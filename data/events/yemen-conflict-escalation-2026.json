@@ -346,6 +346,22 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-54",
+      "retrieved_date": "2026-12-26",
+      "source_name": "WHO",
+      "source_url": "https://www.emro.who.int/images/stories/yemen/Yemen-Conflict-Escalation-Situation-Report-16.pdf",
+      "text": "WHO's Conflict Escalation in Yemen Situation Report #16 (issue date 16 December 2026, reporting period 9-15 December, casualty data 9-14 December) records the MoPHP Health Emergency Operations Centre's provisional cumulative casualty register at 15,826 (13,041 injured, 2,785 deaths) since the escalation began in August, up sharply from 839 casualties (727 injured, 112 deaths) recorded in just the 9-14 December window alone (about 140/day, versus about 56/day the prior week); Taiz accounted for 646 of these (77%), including 234 on 13 December alone. The HEOC's cumulative count of health-sector damage reached 41 health facilities, 13 ambulances and 18 health workers affected (7 killed, 11 injured), with attacks reported this week on Al-Thawrah Hospital in Taiz city and Bajil Hospital in Al-Hodeidah. IOM DTM recorded 4,968 newly displaced people (828 households) from 6-12 December, with cumulative displacement since 1 January at 431,802 (71,967 households), 95% of it after the August escalation; 54% of this week's new arrivals were hosted in Aden. Suspected cholera cases in the five most-affected governorates plateaued at a high level: 392 in week 49, down slightly from 395 in week 48, with Lahj now showing the most change (9 deaths since week 40).",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-55",
+      "retrieved_date": "2026-12-26",
+      "source_name": "UNHCR",
+      "source_url": "https://data.unhcr.org/en/country/yem",
+      "text": "UNHCR's Yemen operational data portal now records 425,932 people newly internally displaced since 1 August 2026 (source: DTM, IOM; figure updated 25 December 2026), up from 396,514 as of the 5 December update, consistent with the continued rise recorded by IOM's own DTM datasets (433,528 individuals for 1 August-22 December 2026).",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-6",
       "retrieved_date": "2026-09-13",
       "source_name": "United Nations",
@@ -378,12 +394,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Houthi (DFA) forces have encircled Taiz and expanded fighting into Marib and Shabwah governorates amid Yemen's conflict escalation that began in June 2026. UNICEF's newest situation update puts the Health Cluster's cumulative casualty count at 9,730 (1,771 deaths, 7,959 injured) as of 3 November; emro.who.int remains unreachable. IOM's DTM now records 433,528 people displaced for the period 1 August-22 December, up from 411,550 as of 15 December; the cumulative-since-June total has risen to 434,584 (Ta'iz the largest governorate at 35%). UNICEF's 18 November update reports at least 64 children killed and 64 injured since the escalation began, plus 28 health facilities and 1,160 schools damaged or closed. A 2 November attack on a UNICEF-supported health centre in Lahj killed five people, and UNFPA reports more than 13,000 pregnant women are in the Taiz area, with only five of 27 maternal/newborn hospitals even partially functioning. The UN human rights chief demanded an investigation after a UN staff member held in Houthi detention since 2024 died in custody; 71 UN personnel remain detained.",
+  "description": "Houthi (DFA) forces have encircled Taiz and expanded fighting into Marib, Shabwah and Lahj governorates amid Yemen's conflict escalation that began in August 2026. WHO's Situation Report #16 (16 December), now reachable again after emro.who.int was blocked since mid-November, puts cumulative casualties since August at 15,826 (13,041 injured, 2,785 deaths) -- a sharp rise from the Health Cluster's 9,730 (1,771 deaths) as of 3 November -- with Taiz accounting for 77% of the latest week's casualties and 41 health facilities, 13 ambulances and 18 health workers affected overall. IOM's DTM now records 434,584 people displaced since the escalation began in June, as of 22 December, while UNHCR's portal separately logs 425,932 newly displaced since 1 August (25 December update). Cholera has plateaued at a high level in the worst-affected governorates; the UN human rights chief previously demanded an investigation after a UN staff member died in Houthi detention, and 71 UN personnel remain detained.",
   "event": {
     "impact": {
-      "deaths": 1771,
+      "deaths": 2785,
       "displaced": 434584,
-      "summary": "UNICEF's Humanitarian Situation Update #2 (covering 18 October-9 November 2026) puts the Health Cluster's cumulative casualty count at 9,730 (1,771 deaths, 7,959 injured) as of 3 November 2026; emro.who.int has remained unreachable (HTTP 502) since 14 November, so WHO's own series could not be checked further. IOM's DTM now records displacement for 1 August-22 December 2026 at 433,528 individuals (72,252 households), up from 411,550 as of 15 December; the cumulative-since-June total has risen to 434,584 individuals (72,428 households), with Ta'iz, Lahj and Aden together accounting for 88%. UNICEF's 18 November update separately reports at least 64 children killed and 64 injured since the escalation began, plus 28 health facilities and 1,160 schools damaged or closed."
+      "summary": "WHO's Situation Report #16 (16 December 2026), from emro.who.int now reachable again after being blocked since 14 November, puts the MoPHP's cumulative casualty register at 15,826 (13,041 injured, 2,785 deaths) since the escalation began in August, up sharply from the Health Cluster's 9,730 (1,771 deaths) as of 3 November; Taiz accounted for 77% of the 839 casualties recorded in the 9-14 December window alone. The HEOC's cumulative health-sector damage count stands at 41 facilities, 13 ambulances and 18 health workers affected. IOM's DTM records displacement since the escalation began in June at 434,584 individuals as of 22 December, while UNHCR separately logs 425,932 newly displaced since 1 August (25 December update). Cholera has plateaued at a high level in the five most-affected governorates."
     },
     "live_source_url": "https://www.emro.who.int/yemen/information-resources/yemen-conflict-escalation-situation-report.html",
     "location": {
@@ -393,27 +409,22 @@
       "region": "Ta'izz Governorate (Mocha, Al-Mokha) and Yemen's West Coast; attacks also in the Bab el-Mandeb Strait and against Saudi Arabia"
     },
     "occurrence_date": "2026-08-07",
-    "scale": "DFA (Houthi) forces control the entire west coast except Midi district and have largely encircled Taiz; Health Cluster records 9,730 cumulative casualties (1,771 deaths) as of 3 November and IOM 434,584 displaced since the escalation began in June, as of 22 December 2026",
+    "scale": "DFA (Houthi) forces control the entire west coast except Midi district and have largely encircled Taiz; WHO records 15,826 cumulative casualties (2,785 deaths) as of 14 December and IOM 434,584 displaced since the escalation began in June, as of 22 December 2026",
     "status": "ongoing"
   },
   "id": "yemen-conflict-escalation-2026",
-  "last_updated": "2026-12-24T09:14:08Z",
+  "last_updated": "2026-12-26T09:14:13Z",
   "name": "Yemen Conflict Escalation",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-22T09:08:25Z",
+        "at": "2026-12-26T09:14:13Z",
         "layer": "verify",
-        "run_id": "2026-12-22T09-08-25Z-9c363e"
-      },
-      {
-        "at": "2026-12-24T09:14:08Z",
-        "layer": "verify",
-        "run_id": "2026-12-24T09-14-08Z-571800"
+        "run_id": "2026-12-26T09-14-13Z-6b42d7"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-24T09-14-08Z-571800"
+    "last_run_id": "2026-12-26T09-14-13Z-6b42d7"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -429,6 +440,10 @@
     {
       "date": "2026-12-18",
       "text": "IOM's DTM update dataset (17 December, tracker through 15 December) put displacement for 1 August-15 December at 411,550 individuals (68,589 households), up from 397,168 as of 8 December; the cumulative-since-June total rose to 412,606 (68,765 households). Ta'iz remains largest (148,698, 36%), followed by Lahj (111,438, 27%) and Aden (99,696, 24%)."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "WHO's emro.who.int became reachable again after being blocked since 14 November. Situation Report #16 (16 December, data to 14 December) put cumulative casualties since August at 15,826 (13,041 injured, 2,785 deaths), up sharply from the Health Cluster's 9,730 (1,771 deaths) as of 3 November; Taiz accounted for 77% of the latest week's casualties."
     },
     {
       "date": "2026-11-26",
@@ -477,7 +492,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 47 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 49 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

@@ -66,6 +66,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-17",
+      "retrieved_date": "2026-12-26",
+      "source_name": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000u18k.geojson",
+      "text": "USGS's event feed impact-text product for the earthquake, updated 11 December 2026 at 06:46 UTC, states: one person killed by a landslide at Macaracas, one killed at Panama City and another at Santiago de Veraguas (3 deaths total); at least 27 people injured; 3,390 homes destroyed and 13,985 damaged; 700 public buildings, 18 roads and 12 bridges damaged; several landslides and power and water outages occurred throughout Panama; 30 buildings damaged in the indigenous regions of Guna Yala and Ngabe-Bugle; some houses and 800m of road damaged in Antioquia, Colombia; maximum observed intensity IX; a small tsunami inundated homes and destroyed agricultural land along the coast of Isla Canas.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-10",
       "source_name": "GDACS",
@@ -130,12 +138,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "A magnitude 7.7 earthquake struck southern Panama on 9 October 2026, centered in Herrera Province on the Azuero Peninsula, about 200 km southwest of Panama City. A tsunami warning covering the Pacific coasts of Panama, Colombia, Ecuador, Nicaragua and Guatemala was issued and later cancelled, and an intense aftershock sequence followed. UNICEF's Situation Report No. 7 (1-13 November 2026) puts 64,747 people affected and 4,478 people in 140 authorized shelters nationwide; the confirmed death toll remains 2, per PAHO's last published count. Panama's national State of Emergency, declared 10 October, remains in force as recovery continues.",
+  "description": "A magnitude 7.7 earthquake struck southern Panama on 9 October 2026, centered in Herrera Province on the Azuero Peninsula, about 200 km southwest of Panama City. A tsunami warning covering the Pacific coasts of Panama, Colombia, Ecuador, Nicaragua and Guatemala was issued and later cancelled, and an intense aftershock sequence followed. USGS's impact summary, updated 11 December 2026, now attributes 3 deaths to the earthquake -- in Macaracas, Panama City and Santiago de Veraguas -- alongside 27+ injuries, 3,390 homes destroyed and 13,985 damaged. UNICEF's Situation Report No. 7 (1-13 November 2026) separately puts 64,747 people affected and 4,478 people in 140 authorized shelters nationwide. Panama's national State of Emergency, declared 10 October, remains in force as recovery continues.",
   "event": {
     "impact": {
-      "deaths": 2,
+      "deaths": 3,
       "displaced": 4478,
-      "summary": "UNICEF's Situation Report No. 7 (reporting period 1-13 November 2026) puts 64,747 people affected (EDAN estimates) and 16,148 children and adolescents affected, up sharply from the 52,874 people affected recorded in late October; 4,478 people remain in temporary shelters among 140 shelters authorized nationwide, roughly steady versus 4,501 people in 141 shelters two weeks earlier. 20,466 houses have been assessed, and 619 schools and 122 health facilities are reported affected. The confirmed death toll remains 2 (27 injured), per PAHO's Situation Report 4, as no newer casualty figure has been published. GDACS's exposure estimate holds at about 130,000 people in MMI VII+ zones (Score 1.4, Overall Orange); Panama's national State of Emergency, declared 10 October, remains in force."
+      "summary": "USGS's event-feed impact summary, updated 11 December 2026, raises the confirmed death toll to 3: one person killed by a landslide at Macaracas, one in Panama City and another at Santiago de Veraguas, with at least 27 injured. It also records 3,390 homes destroyed and 13,985 damaged, 700 public buildings, 18 roads and 12 bridges damaged, and a small tsunami that inundated homes and farmland on Isla Canas. UNICEF's Situation Report No. 7 (1-13 November 2026) separately puts 64,747 people affected (EDAN estimates) and 16,148 children and adolescents affected, with 4,478 people in 140 shelters authorized nationwide; no newer shelter/affected update has been published since. GDACS's exposure estimate holds at about 130,000 people in MMI VII+ zones (Score 1.4, Overall Orange); Panama's national State of Emergency, declared 10 October, remains in force."
     },
     "live_source_url": "https://www.gdacs.org/report.aspx?eventid=1570339&episodeid=1738684&eventtype=EQ",
     "location": {
@@ -145,27 +153,22 @@
       "region": "Herrera Province, Azuero Peninsula; strong shaking also felt in Coclé, Los Santos, Panamá Oeste and Veraguas"
     },
     "occurrence_date": "2026-10-09",
-    "scale": "M7.7; 2 confirmed deaths; GDACS Orange (~130,000 people in MMI VII+ zones)",
+    "scale": "M7.7; 3 confirmed deaths; GDACS Orange (~130,000 people in MMI VII+ zones)",
     "status": "ongoing"
   },
   "id": "panama-earthquake-azuero-2026",
-  "last_updated": "2026-12-24T09:10:26Z",
+  "last_updated": "2026-12-26T09:13:28Z",
   "name": "M7.7 Earthquake, Azuero Peninsula, Panama",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-22T09:09:59Z",
+        "at": "2026-12-26T09:13:28Z",
         "layer": "verify",
-        "run_id": "2026-12-22T09-09-59Z-3bfa94"
-      },
-      {
-        "at": "2026-12-24T09:10:26Z",
-        "layer": "verify",
-        "run_id": "2026-12-24T09-10-26Z-4ece30"
+        "run_id": "2026-12-26T09-13-28Z-226646"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-24T09-10-26Z-4ece30"
+    "last_run_id": "2026-12-26T09-13-28Z-226646"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -174,6 +177,10 @@
     "recency_rank": 739898
   },
   "updates": [
+    {
+      "date": "2026-12-11",
+      "text": "USGS's event-feed impact summary, updated 11 December 2026, raised the confirmed death toll to 3, naming one landslide death at Macaracas and single deaths in Panama City and Santiago de Veraguas; it also recorded 3,390 homes destroyed, 13,985 damaged, and damage to 700 public buildings, 18 roads and 12 bridges, with no change to the 27-injured count."
+    },
     {
       "date": "2026-11-13",
       "text": "UNICEF's Situation Report No. 7 (1-13 November) put people affected at 64,747 (EDAN estimates), up sharply from 52,874 in late October, with 16,148 children affected and 20,466 houses assessed; 4,478 people remain in 140 authorized shelters, roughly steady versus 4,501 in 141 shelters two weeks earlier. No newer casualty figure was reported; the toll remains 2 deaths, 27 injured."
@@ -213,7 +220,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 16 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 17 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
