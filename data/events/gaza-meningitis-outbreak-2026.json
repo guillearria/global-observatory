@@ -35,19 +35,27 @@
     },
     {
       "id": "claim-5",
-      "retrieved_date": "2026-12-25",
+      "retrieved_date": "2026-12-27",
       "source_name": "OCHA oPt",
       "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
       "text": "OCHA's Humanitarian Situation Report of 17 December 2026 states that, per the Health Cluster, '58 probable meningitis cases were reported' (51 viral, 7 bacterial) for the week of 7-13 December, 'a 34 per cent decrease compared with the preceding week'; no deaths are reported for this period.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-6",
+      "retrieved_date": "2026-12-27",
+      "source_name": "UNICEF",
+      "source_url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+      "text": "UNICEF's Gaza Strip and West Bank Winter Situation Update (12 December 2026) states Gaza has recorded 1,781 probable meningitis cases in 2026, four times last year's total, with three-quarters of cases in infants under one year old.",
+      "verification_status": "verified"
     }
   ],
-  "description": "A meningitis outbreak has spread across the Gaza Strip since October 2026, with WHO's Early Warning, Alert and Response System recording 692 suspected cases (476 viral, 216 bacterial) between 1 October and 23 November and four associated deaths since late August, mostly among infants under one. OCHA's weekly Health Cluster reporting shows the outbreak continuing into December — 61 further probable cases in the week of 1-7 December and 58 in the week of 7-13 December, the latter a 34% drop from the week before — with no further deaths reported in that period. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional, while restrictions on fuel, spare parts and dual-use equipment are hampering the lab testing needed to confirm diagnoses.",
+  "description": "A meningitis outbreak has spread across the Gaza Strip since October 2026, with WHO's Early Warning, Alert and Response System recording 692 suspected cases (476 viral, 216 bacterial) between 1 October and 23 November and four associated deaths since late August, mostly among infants under one. OCHA's weekly Health Cluster reporting shows the outbreak continuing into December — 61 further probable cases in the week of 1-7 December and 58 in the week of 7-13 December, the latter a 34% drop from the week before — with no further deaths reported in that period. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional, while restrictions on fuel, spare parts and dual-use equipment are hampering the lab testing needed to confirm diagnoses. UNICEF's 12 December winter update separately puts the cumulative 2026 case count at 1,781 -- four times the 2025 total -- with three-quarters of cases in infants under one.",
   "event": {
     "impact": {
       "deaths": 4,
       "displaced": null,
-      "summary": "WHO's Early Warning, Alert and Response System recorded 692 suspected meningitis cases in Gaza (476 viral, 216 bacterial) between 1 October and 23 November 2026, and four associated deaths since late August, with cases predominantly among infants under one, per OCHA's 26 November Humanitarian Situation Report. OCHA's subsequent weekly reports show the outbreak continuing but easing: 61 further probable cases in the week of 1-7 December, and 58 probable cases (51 viral, 7 bacterial) in the week of 7-13 December — a 34% decrease from the preceding week — with no further deaths reported in either week. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel, no hospital in Gaza remains fully functional, and restrictions on fuel, spare parts and dual-use equipment imports are hampering the lab confirmation of cases."
+      "summary": "WHO's Early Warning, Alert and Response System recorded 692 suspected meningitis cases in Gaza (476 viral, 216 bacterial) between 1 October and 23 November 2026, and four associated deaths since late August, with cases predominantly among infants under one, per OCHA's 26 November Humanitarian Situation Report. OCHA's subsequent weekly reports show the outbreak continuing but easing: 61 further probable cases in the week of 1-7 December, and 58 probable cases (51 viral, 7 bacterial) in the week of 7-13 December — a 34% decrease from the preceding week — with no further deaths reported in either week. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel, no hospital in Gaza remains fully functional, and restrictions on fuel, spare parts and dual-use equipment imports are hampering the lab confirmation of cases. UNICEF's 12 December 2026 winter situation update separately reports 1,781 probable meningitis cases across Gaza for the full year 2026, four times the 2025 total, with three-quarters of cases in infants under one."
     },
     "live_source_url": "https://www.ochaopt.org/",
     "location": {
@@ -61,18 +69,18 @@
     "status": "ongoing"
   },
   "id": "gaza-meningitis-outbreak-2026",
-  "last_updated": "2026-12-25T09:10:18Z",
+  "last_updated": "2026-12-27T09:08:33Z",
   "name": "Meningitis Outbreak — Gaza Strip",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-25T09:10:18Z",
+        "at": "2026-12-27T09:08:33Z",
         "layer": "verify",
-        "run_id": "2026-12-25T09-10-18Z-4a0198"
+        "run_id": "2026-12-27T09-08-33Z-ed961a"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-25T09-10-18Z-4a0198"
+    "last_run_id": "2026-12-27T09-08-33Z-ed961a"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -88,7 +96,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

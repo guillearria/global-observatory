@@ -1,0 +1,65 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-27",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-22-diciembre-2026",
+      "text": "PAHO's Natural Hazards Monitoring report (El Nino/Brazil entry dated 21 December 2026, citing the Mato Grosso do Sul State Government) states that heavy rainfall and flooding had affected approximately 75 municipalities in Mato Grosso do Sul, with 40 of those municipalities having declared states of emergency or public calamity; no fatalities were reported. The entry further states that 61 incidents were recorded across 33 state and federal highways, the State Health Secretariat reactivated its Public Health Emergency Operations Center as part of the El Nino response operation, and four generators were installed in Novo Horizonte do Sul municipality to keep hospital and emergency services running after electricity disruptions.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-27",
+      "source_name": "Government of Mato Grosso do Sul, Brazil",
+      "source_url": "https://agenciadenoticias.ms.gov.br/impactos-do-el-nino-governo-anuncia-decreto-de-emergencia-por-chuvas-extremas-em-ms/",
+      "text": "The Government of Mato Grosso do Sul's official news agency reported on 13 December 2026 that the state was preparing an emergency decree in response to high rainfall linked to El Nino, with 22 municipalities initially under review by State Civil Defense for inclusion; some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, in places exceeding their historical annual averages, and the state government reported no deaths.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "Extreme rainfall linked to the 2026-27 Super El Nino has struck Mato Grosso do Sul, Brazil, since September 2026, affecting roughly 75 of the state's 79 municipalities and prompting Governor Eduardo Riedel to declare a 180-day state of emergency covering the whole state. PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the state government, says 40 of the affected municipalities had declared their own states of emergency or public calamity as of 21 December, with 61 incidents recorded across 33 state and federal highways and no fatalities reported. Some municipalities have recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospitals running after power disruptions.",
+  "event": {
+    "impact": {
+      "deaths": 0,
+      "displaced": null,
+      "summary": "PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the Mato Grosso do Sul State Government, says heavy rainfall and flooding since September 2026 have affected approximately 75 of the state's 79 municipalities, with 40 of them declaring their own states of emergency or public calamity as of 21 December; no fatalities have been reported. The State Government's own news agency reported on 13 December that some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, with 22 municipalities initially under review for the state's emergency decree. Sixty-one incidents have been recorded across 33 state and federal highways, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospital and emergency services running after power disruptions in Novo Horizonte do Sul."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Brazil",
+      "lat": -20.4697,
+      "lon": -54.6201,
+      "region": "Mato Grosso do Sul (statewide, ~75 of 79 municipalities)"
+    },
+    "occurrence_date": "2026-09-01",
+    "scale": "Statewide 180-day state of emergency; ~75 of 79 municipalities affected, 40 declared emergency/calamity",
+    "status": "ongoing"
+  },
+  "id": "brazil-floods-mato-grosso-do-sul-2026",
+  "last_updated": "2026-12-27T09:14:22Z",
+  "name": "El Nino Floods & Statewide Emergency -- Mato Grosso do Sul, Brazil",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-27T09:14:22Z",
+        "layer": "verify",
+        "run_id": "2026-12-27T09-14-22Z-1d01db"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-27T09-14-22Z-1d01db"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7398601.0,
+    "impact_rank": 1,
+    "recency_rank": 739860
+  },
+  "updates": [],
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

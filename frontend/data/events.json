@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T09:14:13Z",
+  "last_updated": "2026-12-27T09:14:22Z",
   "published": [
     {
       "category": "flood",
@@ -558,7 +558,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-23-december-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 23 December 2026, in an entry labeled 'Official' under Floods/Bolivia and citing the Bolivian Information Agency (ABI), states that Bolivia's Minister of Defense confirmed on 23 December that the death toll from flooding in northern La Paz Department 'had risen to seven,' with one person reported missing, a figure authorities said 'was still being verified.' The report further states that, per the Vice Minister of Civil Defense (22 December), more than 450 families were affected and 10 families were evacuated in Mapiri, with at least four bridges damaged in Sorata; per the President (23 December), more than 910 families were 'severely affected,' and 34 miners were trapped in a mine in Sorata.",
@@ -592,18 +592,18 @@
         "status": "ongoing"
       },
       "id": "bolivia-la-paz-floods-miners-2026",
-      "last_updated": "2026-12-25T09:11:53Z",
+      "last_updated": "2026-12-27T09:10:18Z",
       "name": "Floods & Trapped Miners — Northern La Paz, Bolivia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:11:53Z",
+            "at": "2026-12-27T09:10:18Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-11-53Z-36a4cc"
+            "run_id": "2026-12-27T09-10-18Z-477f61"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-11-53Z-36a4cc"
+        "last_run_id": "2026-12-27T09-10-18Z-477f61"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -618,48 +618,121 @@
       }
     },
     {
+      "category": "flood",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-27",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-22-diciembre-2026",
+          "text": "PAHO's Natural Hazards Monitoring report (El Nino/Brazil entry dated 21 December 2026, citing the Mato Grosso do Sul State Government) states that heavy rainfall and flooding had affected approximately 75 municipalities in Mato Grosso do Sul, with 40 of those municipalities having declared states of emergency or public calamity; no fatalities were reported. The entry further states that 61 incidents were recorded across 33 state and federal highways, the State Health Secretariat reactivated its Public Health Emergency Operations Center as part of the El Nino response operation, and four generators were installed in Novo Horizonte do Sul municipality to keep hospital and emergency services running after electricity disruptions.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-12-27",
+          "source_name": "Government of Mato Grosso do Sul, Brazil",
+          "source_url": "https://agenciadenoticias.ms.gov.br/impactos-do-el-nino-governo-anuncia-decreto-de-emergencia-por-chuvas-extremas-em-ms/",
+          "text": "The Government of Mato Grosso do Sul's official news agency reported on 13 December 2026 that the state was preparing an emergency decree in response to high rainfall linked to El Nino, with 22 municipalities initially under review by State Civil Defense for inclusion; some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, in places exceeding their historical annual averages, and the state government reported no deaths.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "Extreme rainfall linked to the 2026-27 Super El Nino has struck Mato Grosso do Sul, Brazil, since September 2026, affecting roughly 75 of the state's 79 municipalities and prompting Governor Eduardo Riedel to declare a 180-day state of emergency covering the whole state. PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the state government, says 40 of the affected municipalities had declared their own states of emergency or public calamity as of 21 December, with 61 incidents recorded across 33 state and federal highways and no fatalities reported. Some municipalities have recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospitals running after power disruptions.",
+      "event": {
+        "impact": {
+          "deaths": 0,
+          "displaced": null,
+          "summary": "PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the Mato Grosso do Sul State Government, says heavy rainfall and flooding since September 2026 have affected approximately 75 of the state's 79 municipalities, with 40 of them declaring their own states of emergency or public calamity as of 21 December; no fatalities have been reported. The State Government's own news agency reported on 13 December that some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, with 22 municipalities initially under review for the state's emergency decree. Sixty-one incidents have been recorded across 33 state and federal highways, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospital and emergency services running after power disruptions in Novo Horizonte do Sul."
+        },
+        "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+        "location": {
+          "country": "Brazil",
+          "lat": -20.4697,
+          "lon": -54.6201,
+          "region": "Mato Grosso do Sul (statewide, ~75 of 79 municipalities)"
+        },
+        "occurrence_date": "2026-09-01",
+        "scale": "Statewide 180-day state of emergency; ~75 of 79 municipalities affected, 40 declared emergency/calamity",
+        "status": "ongoing"
+      },
+      "id": "brazil-floods-mato-grosso-do-sul-2026",
+      "last_updated": "2026-12-27T09:14:22Z",
+      "name": "El Nino Floods & Statewide Emergency -- Mato Grosso do Sul, Brazil",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-27T09:14:22Z",
+            "layer": "verify",
+            "run_id": "2026-12-27T09-14-22Z-1d01db"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-27T09-14-22Z-1d01db"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7398601.0,
+        "impact_rank": 1,
+        "recency_rank": 739860
+      },
+      "updates": [],
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
       "category": "storm",
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "Office of the Governor of California",
           "source_url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
           "text": "Governor's press release, 2 December 2026: 'Governor Newsom today proclaimed a state of emergency in Los Angeles and Ventura counties to help communities recover' from 'the powerful atmospheric river storm that began on December 1,' which caused 'mud and debris flows that damaged infrastructure.' The release states the storm forced seven full and sixteen partial state park closures across the two counties during the storm's peak, and notes additional storms were approaching as the proclamation was issued.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-12-27",
+          "source_name": "Office of the Governor of California",
+          "source_url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-issues-emergency-proclamation-for-storm-impacted-counties-in-southern-california/",
+          "text": "Governor's press release, 24 December 2026: Governor Newsom issued a new emergency proclamation extending the state of emergency for the early-December atmospheric river storm to San Diego and Imperial counties, in addition to the Los Angeles and Ventura counties covered by the 2 December proclamation. The release states the state is working to speed repairs to the Malibu Pier, which was damaged during the storm, under the emergency proclamation.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A powerful atmospheric river storm struck Southern California starting 1 December 2026, prompting California Governor Gavin Newsom to proclaim a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support storm recovery. The storm brought mud and debris flows that damaged infrastructure, forcing seven full and sixteen partial state park closures across the two counties at the storm's peak, and more storms were approaching as the proclamation was issued. The state of emergency remains in effect as recovery continues.",
+      "description": "A powerful atmospheric river storm struck Southern California starting 1 December 2026, prompting California Governor Gavin Newsom to proclaim a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support storm recovery. The storm brought mud and debris flows that damaged infrastructure, forcing seven full and sixteen partial state park closures across the two counties at the storm's peak. On 24 December, Newsom extended the state of emergency to San Diego and Imperial counties, and the state is working to speed repairs to storm-damaged Malibu Pier. The state of emergency remains in effect across all four counties as recovery continues.",
       "event": {
         "impact": {
           "deaths": null,
           "displaced": null,
-          "summary": "California Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support recovery from the atmospheric river storm that began 1 December 2026. The state's own release says the storm caused mud and debris flows that damaged infrastructure, and reports seven full and sixteen partial state park closures across the two counties at the height of the storm, with additional storms approaching at the time of the proclamation. No official death, injury or displacement figure has been published for this storm."
+          "summary": "California Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support recovery from the atmospheric river storm that began 1 December 2026. The state's release says the storm caused mud and debris flows that damaged infrastructure, with seven full and sixteen partial state park closures across the two counties at the height of the storm. On 24 December 2026, Newsom extended the emergency proclamation to San Diego and Imperial counties, and the state is working to speed repairs to the storm-damaged Malibu Pier. No official death, injury or displacement figure has been published for this storm."
         },
         "live_source_url": "https://www.gov.ca.gov/recent-news/",
         "location": {
           "country": "United States",
           "lat": 34.2,
           "lon": -118.8,
-          "region": "Los Angeles and Ventura Counties, California"
+          "region": "Los Angeles, Ventura, San Diego & Imperial Counties, California"
         },
         "occurrence_date": "2026-12-01",
-        "scale": "State of emergency proclaimed for Los Angeles & Ventura counties (Gov. Newsom, 2 Dec 2026)",
+        "scale": "State of emergency extended to 4 SoCal counties (Gov. Newsom, 24 Dec 2026)",
         "status": "ongoing"
       },
       "id": "california-atmospheric-river-storm-2026",
-      "last_updated": "2026-12-25T09:10:18Z",
+      "last_updated": "2026-12-27T09:07:44Z",
       "name": "Atmospheric River Storm & State of Emergency — Los Angeles & Ventura Counties, California",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:10:18Z",
+            "at": "2026-12-27T09:07:44Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-10-18Z-a2981a"
+            "run_id": "2026-12-27T09-07-44Z-9c737c"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-10-18Z-a2981a"
+        "last_run_id": "2026-12-27T09-07-44Z-9c737c"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -667,9 +740,15 @@
         "impact_rank": 1,
         "recency_rank": 739951
       },
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "text": "Governor Newsom issued a new emergency proclamation extending the early-December atmospheric river storm state of emergency to San Diego and Imperial counties, in addition to Los Angeles and Ventura; the state is working to speed repairs to the storm-damaged Malibu Pier."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -4496,19 +4575,27 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "OCHA oPt",
           "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
           "text": "OCHA's Humanitarian Situation Report of 17 December 2026 states that, per the Health Cluster, '58 probable meningitis cases were reported' (51 viral, 7 bacterial) for the week of 7-13 December, 'a 34 per cent decrease compared with the preceding week'; no deaths are reported for this period.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-6",
+          "retrieved_date": "2026-12-27",
+          "source_name": "UNICEF",
+          "source_url": "https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-winter-situation-update-and-humanitarian-response-0",
+          "text": "UNICEF's Gaza Strip and West Bank Winter Situation Update (12 December 2026) states Gaza has recorded 1,781 probable meningitis cases in 2026, four times last year's total, with three-quarters of cases in infants under one year old.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A meningitis outbreak has spread across the Gaza Strip since October 2026, with WHO's Early Warning, Alert and Response System recording 692 suspected cases (476 viral, 216 bacterial) between 1 October and 23 November and four associated deaths since late August, mostly among infants under one. OCHA's weekly Health Cluster reporting shows the outbreak continuing into December — 61 further probable cases in the week of 1-7 December and 58 in the week of 7-13 December, the latter a 34% drop from the week before — with no further deaths reported in that period. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional, while restrictions on fuel, spare parts and dual-use equipment are hampering the lab testing needed to confirm diagnoses.",
+      "description": "A meningitis outbreak has spread across the Gaza Strip since October 2026, with WHO's Early Warning, Alert and Response System recording 692 suspected cases (476 viral, 216 bacterial) between 1 October and 23 November and four associated deaths since late August, mostly among infants under one. OCHA's weekly Health Cluster reporting shows the outbreak continuing into December — 61 further probable cases in the week of 1-7 December and 58 in the week of 7-13 December, the latter a 34% drop from the week before — with no further deaths reported in that period. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel and no hospital in Gaza remains fully functional, while restrictions on fuel, spare parts and dual-use equipment are hampering the lab testing needed to confirm diagnoses. UNICEF's 12 December winter update separately puts the cumulative 2026 case count at 1,781 -- four times the 2025 total -- with three-quarters of cases in infants under one.",
       "event": {
         "impact": {
           "deaths": 4,
           "displaced": null,
-          "summary": "WHO's Early Warning, Alert and Response System recorded 692 suspected meningitis cases in Gaza (476 viral, 216 bacterial) between 1 October and 23 November 2026, and four associated deaths since late August, with cases predominantly among infants under one, per OCHA's 26 November Humanitarian Situation Report. OCHA's subsequent weekly reports show the outbreak continuing but easing: 61 further probable cases in the week of 1-7 December, and 58 probable cases (51 viral, 7 bacterial) in the week of 7-13 December — a 34% decrease from the preceding week — with no further deaths reported in either week. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel, no hospital in Gaza remains fully functional, and restrictions on fuel, spare parts and dual-use equipment imports are hampering the lab confirmation of cases."
+          "summary": "WHO's Early Warning, Alert and Response System recorded 692 suspected meningitis cases in Gaza (476 viral, 216 bacterial) between 1 October and 23 November 2026, and four associated deaths since late August, with cases predominantly among infants under one, per OCHA's 26 November Humanitarian Situation Report. OCHA's subsequent weekly reports show the outbreak continuing but easing: 61 further probable cases in the week of 1-7 December, and 58 probable cases (51 viral, 7 bacterial) in the week of 7-13 December — a 34% decrease from the preceding week — with no further deaths reported in either week. WHO says Gaza's health system is 'at a breaking point': around 40 hospitals are close to losing fuel, no hospital in Gaza remains fully functional, and restrictions on fuel, spare parts and dual-use equipment imports are hampering the lab confirmation of cases. UNICEF's 12 December 2026 winter situation update separately reports 1,781 probable meningitis cases across Gaza for the full year 2026, four times the 2025 total, with three-quarters of cases in infants under one."
         },
         "live_source_url": "https://www.ochaopt.org/",
         "location": {
@@ -4522,18 +4609,18 @@
         "status": "ongoing"
       },
       "id": "gaza-meningitis-outbreak-2026",
-      "last_updated": "2026-12-25T09:10:18Z",
+      "last_updated": "2026-12-27T09:08:33Z",
       "name": "Meningitis Outbreak — Gaza Strip",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:10:18Z",
+            "at": "2026-12-27T09:08:33Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-10-18Z-4a0198"
+            "run_id": "2026-12-27T09-08-33Z-ed961a"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-10-18Z-4a0198"
+        "last_run_id": "2026-12-27T09-08-33Z-ed961a"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -4549,7 +4636,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 5 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -8524,7 +8611,7 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-18-december-2026",
           "text": "PAHO's Natural Hazards Monitoring report of 18 December 2026, in an entry labeled 'Unofficial' and citing media reports (including La República), states that severe weather associated with El Niño had resulted in 19 deaths and 32,830 displaced families across Paraguay. Approximately 95% of Nanawa Municipality's 6,000 inhabitants were evacuated, some to José Falcón and others into Clorinda, Argentina; more than 6,000 families were displaced in Asunción; electricity service disruptions affected more than 700,000 customers, with about 4,000 service complaints remaining unresolved; and the government distributed 620 tons of food and 6,000 housing-assistance kits under the nationwide 30-day state of emergency.",
@@ -8532,7 +8619,7 @@
         },
         {
           "id": "claim-6",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud",
           "text": "PAHO news article of 22 December 2026 ('Paraguay: la emergencia por las inundaciones plantea importantes desafíos para la salud de las comunidades afectadas') reports that, as of 20 December 2026, Paraguay's Ministry of Public Health (MSPBS) counted 34,314 families affected across 49 districts in 16 departments, and the Secretaría de Emergencia Nacional (SEN) reported 11,788 families sheltered, mainly in Asunción and Presidente Hayes; 17,261 medical consultations had been carried out in affected zones. The Paraguay River in Asunción reached 8.50 metres on 21 December 2026, 51 centimetres below the historic record of 9.01 metres set on 29 May 1983.",
@@ -8540,7 +8627,7 @@
         },
         {
           "id": "claim-7",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-22-diciembre-2026",
           "text": "PAHO's Natural Hazards Monitoring report (El Niño entry dated 21 December 2026, citing media reports) states that flooding along the Paraguay River displaced about 850 Indigenous people from Maskoy communities in Puerto Casado District, Alto Paraguay Department, who were evacuated to Vallemí, Concepción Department; approximately 350 further families were displaced across Carmelo Peralta, Isla Margarita and Puerto Sastre, with Isla Margarita (120 families) completely inundated and more than 70% of Carmelo Peralta's urban area flooded.",
@@ -8566,18 +8653,18 @@
         "status": "ongoing"
       },
       "id": "paraguay-storm-asuncion-2026",
-      "last_updated": "2026-12-25T09:10:08Z",
+      "last_updated": "2026-12-27T09:04:29Z",
       "name": "Severe Storm & State of Emergency — Asunción, Paraguay",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:10:08Z",
+            "at": "2026-12-27T09:04:29Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-10-08Z-a30870"
+            "run_id": "2026-12-27T09-04-29Z-18fb39"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-10-08Z-a30870"
+        "last_run_id": "2026-12-27T09-04-29Z-18fb39"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8879,7 +8966,7 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "El Peruano (Official Gazette of Peru)",
           "source_url": "https://elperuano.pe/noticia/311472-cenepred-recomienda-el-reasentamiento-de-las-familias-afectadas-por-deslizamiento-en-huancavelica",
           "text": "El Peruano (18 December 2026, 12:40, citing COER Huancavelica Situation Report No. 09): the Ascension district landslide toll has risen to 21 dead, 6 missing and 9 injured; 190 people are classified as damnificadas (displaced) and 132 as afectadas, with 311 people (60 families) sheltering at the I.E. La Victoria de Ayacucho contingency site. Cenepred has recommended declaring the affected zone 'muy alto riesgo no mitigable' and resettling the exposed families to a safe area.",
@@ -8887,7 +8974,7 @@
         },
         {
           "id": "claim-6",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "El Peruano (Official Gazette of Peru)",
           "source_url": "https://elperuano.pe/noticia/311375-huancavelica-gobierno-declara-estado-de-emergencia-por-60-dias-en-el-distrito-de-ascension-tras-deslizamiento",
           "text": "El Peruano (18 December 2026, 07:01): Peru's government published Decreto Supremo No. 160-2026-PCM in an extraordinary edition of the official gazette, declaring a 60-day state of emergency in the Ascension district of Huancavelica following the landslide.",
@@ -8913,18 +9000,18 @@
         "status": "ongoing"
       },
       "id": "peru-el-nino-floods-2026",
-      "last_updated": "2026-12-25T09:10:17Z",
+      "last_updated": "2026-12-27T09:05:30Z",
       "name": "El Niño Floods, Rains & Wildfires — Peru",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:10:17Z",
+            "at": "2026-12-27T09:05:30Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-10-17Z-358382"
+            "run_id": "2026-12-27T09-05-30Z-0f4d3b"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-10-17Z-358382"
+        "last_run_id": "2026-12-27T09-05-30Z-0f4d3b"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9426,7 +9513,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "Government of Serbia",
           "source_url": "https://www.srbija.gov.rs/vest/1014690/u-eksploziji-u-fabrici-prva-iskra-u-baricu-stradalo-16-osoba.php",
           "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs), on a session of the Republic Emergency Staff chaired by Deputy Prime Minister and Interior Minister Ivica Dačić: the explosion at the 'Prva Iskra' factory in Barič killed 16 people -- \"један ватрогасац-спасилац и 15 грађана\" (\"one firefighter-rescuer and 15 citizens\") -- and that 48 people were pulled from the rubble alive (\"спасено и извучено 48 особа\"), with a total of 979 members of the Sector for Emergency Situations taking part in the response; the fire at the plant, including the area known as 'Sector A,' was extinguished on 16 December.",
@@ -9474,10 +9561,18 @@
         },
         {
           "id": "claim-7",
-          "retrieved_date": "2026-12-23",
+          "retrieved_date": "2026-12-27",
           "source_name": "Government of Serbia",
           "source_url": "https://www.srbija.gov.rs/vest/1015035/osnovana-radna-grupa-za-utvrdjivanje-kriterijuma-za-procenu-stete-u-opstinama-obrenovac-i-cukarica.php",
           "text": "Official Government of Serbia report (22 December 2026, srbija.gov.rs): a working group has been established to define the criteria for assessing damage in the Obrenovac and Cukarica municipalities following the Baric explosion.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-8",
+          "retrieved_date": "2026-12-27",
+          "source_name": "Government of Serbia",
+          "source_url": "https://www.srbija.gov.rs/vest/1015362/sanacija-ostecene-crkve-u-baricu-i-zgrade-suda-u-obrenovcu.php",
+          "text": "Official Government of Serbia report (24 December 2026, srbija.gov.rs): Justice Minister Nenad Vujic, acting in the culture minister's capacity, visited Baric and announced repairs to the Church of the Protection of the Mother of God, damaged in the 12 December explosion, including relocating its protected iconostasis for conservation; funds for repairing the separately damaged Obrenovac court building, which continues to operate, have already been allocated.",
           "verification_status": "verified"
         }
       ],
@@ -9500,18 +9595,18 @@
         "status": "ongoing"
       },
       "id": "serbia-explosion-baric-2026",
-      "last_updated": "2026-12-25T09:10:17Z",
+      "last_updated": "2026-12-27T09:07:12Z",
       "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:10:17Z",
+            "at": "2026-12-27T09:07:12Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-10-17Z-e0da09"
+            "run_id": "2026-12-27T09-07-12Z-222dc0"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-10-17Z-e0da09"
+        "last_run_id": "2026-12-27T09-07-12Z-222dc0"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9539,7 +9634,7 @@
       ],
       "verification": {
         "confidence": "medium",
-        "notes": "gate: 6 verified, 0 disputed, 1 unverified -> partial",
+        "notes": "gate: 7 verified, 0 disputed, 1 unverified -> partial",
         "status": "partial"
       }
     },
@@ -9724,7 +9819,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-25",
+          "retrieved_date": "2026-12-27",
           "source_name": "United Nations",
           "source_url": "https://news.un.org/en/story/2026/12/1168932",
           "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Niño have displaced more than 15,000 people since early October, and WHO expects El Niño's effects on Somalia to continue into early 2027.",
@@ -9750,18 +9845,18 @@
         "status": "ongoing"
       },
       "id": "somalia-cholera-el-nino-2026",
-      "last_updated": "2026-12-25T09:10:18Z",
+      "last_updated": "2026-12-27T09:09:18Z",
       "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-25T09:10:18Z",
+            "at": "2026-12-27T09:09:18Z",
             "layer": "verify",
-            "run_id": "2026-12-25T09-10-18Z-f3f2ec"
+            "run_id": "2026-12-27T09-09-18Z-7a36a6"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-25T09-10-18Z-f3f2ec"
+        "last_run_id": "2026-12-27T09-09-18Z-7a36a6"
       },
       "schema_version": "1.0",
       "sort_keys": {

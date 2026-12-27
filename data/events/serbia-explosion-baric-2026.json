@@ -3,7 +3,7 @@
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-12-25",
+      "retrieved_date": "2026-12-27",
       "source_name": "Government of Serbia",
       "source_url": "https://www.srbija.gov.rs/vest/1014690/u-eksploziji-u-fabrici-prva-iskra-u-baricu-stradalo-16-osoba.php",
       "text": "Official Government of Serbia report (18 December 2026, srbija.gov.rs), on a session of the Republic Emergency Staff chaired by Deputy Prime Minister and Interior Minister Ivica Dačić: the explosion at the 'Prva Iskra' factory in Barič killed 16 people -- \"један ватрогасац-спасилац и 15 грађана\" (\"one firefighter-rescuer and 15 citizens\") -- and that 48 people were pulled from the rubble alive (\"спасено и извучено 48 особа\"), with a total of 979 members of the Sector for Emergency Situations taking part in the response; the fire at the plant, including the area known as 'Sector A,' was extinguished on 16 December.",
@@ -51,10 +51,18 @@
     },
     {
       "id": "claim-7",
-      "retrieved_date": "2026-12-23",
+      "retrieved_date": "2026-12-27",
       "source_name": "Government of Serbia",
       "source_url": "https://www.srbija.gov.rs/vest/1015035/osnovana-radna-grupa-za-utvrdjivanje-kriterijuma-za-procenu-stete-u-opstinama-obrenovac-i-cukarica.php",
       "text": "Official Government of Serbia report (22 December 2026, srbija.gov.rs): a working group has been established to define the criteria for assessing damage in the Obrenovac and Cukarica municipalities following the Baric explosion.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-8",
+      "retrieved_date": "2026-12-27",
+      "source_name": "Government of Serbia",
+      "source_url": "https://www.srbija.gov.rs/vest/1015362/sanacija-ostecene-crkve-u-baricu-i-zgrade-suda-u-obrenovcu.php",
+      "text": "Official Government of Serbia report (24 December 2026, srbija.gov.rs): Justice Minister Nenad Vujic, acting in the culture minister's capacity, visited Baric and announced repairs to the Church of the Protection of the Mother of God, damaged in the 12 December explosion, including relocating its protected iconostasis for conservation; funds for repairing the separately damaged Obrenovac court building, which continues to operate, have already been allocated.",
       "verification_status": "verified"
     }
   ],
@@ -77,18 +85,18 @@
     "status": "ongoing"
   },
   "id": "serbia-explosion-baric-2026",
-  "last_updated": "2026-12-25T09:10:17Z",
+  "last_updated": "2026-12-27T09:07:12Z",
   "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-25T09:10:17Z",
+        "at": "2026-12-27T09:07:12Z",
         "layer": "verify",
-        "run_id": "2026-12-25T09-10-17Z-e0da09"
+        "run_id": "2026-12-27T09-07-12Z-222dc0"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-25T09-10-17Z-e0da09"
+    "last_run_id": "2026-12-27T09-07-12Z-222dc0"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -116,7 +124,7 @@
   ],
   "verification": {
     "confidence": "medium",
-    "notes": "gate: 6 verified, 0 disputed, 1 unverified -> partial",
+    "notes": "gate: 7 verified, 0 disputed, 1 unverified -> partial",
     "status": "partial"
   }
 }
