@@ -279,6 +279,12 @@
     },
     {
       "category": "event",
+      "domain": "unocha.org",
+      "justification": "unocha.org is the UN Office for the Coordination of Humanitarian Affairs' own global website, where OCHA publishes its country situation reports, emergency response plans and the Under-Secretary-General's statements directly; it is the institution's own domain (distinct from reliefweb.int, OCHA's separate crisis-reporting feed, and ochaopt.org, its oPt-specific portal), making it the same institutional tier as those already-allowlisted OCHA channels.",
+      "label": "UN OCHA (unocha.org)"
+    },
+    {
+      "category": "event",
       "domain": "ndma.gov.pk",
       "justification": "Pakistan's National Disaster Management Authority is the national government agency that issues the country's official daily disaster situation reports (casualties, damage, response); the primary source underlying OCHA's own ReliefWeb infographics for this event, the same institutional tier as a national civil-protection agency.",
       "label": "National Disaster Management Authority (Pakistan)"

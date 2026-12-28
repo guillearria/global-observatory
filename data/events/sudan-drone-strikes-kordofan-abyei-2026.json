@@ -106,6 +106,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-21",
+      "retrieved_date": "2026-12-28",
+      "source_name": "United Nations",
+      "source_url": "https://news.un.org/en/story/2026/12/1169038",
+      "text": "UN News (21 December 2026): the UN Human Rights Office said drone strikes killed at least 1,120 civilians in Sudan between January and June 2026, more than 80 percent of documented civilian casualties in that period; the article reports recent drone strikes continuing to hit Nyala, Khartoum, Gedaref and Blue Nile, including an aid hub run by CARE, though without dates or casualty figures for those specific strikes.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-3",
       "retrieved_date": "2026-10-26",
       "source_name": "United Nations",
@@ -162,12 +170,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Drone strikes have hit displacement shelters, a gold-mining site, a transport convoy, markets, power infrastructure and a UN guesthouse across West Kordofan, Blue Nile, Abyei, South Darfur, White Nile and Khartoum state, Sudan, since October 2026, killing hundreds of civilians. OHCHR's newest report (17 November) puts Sudan's confirmed civilian toll at at least 2,230 killed nationally from January through October, with drones causing over 80% of casualties in H1 and Kordofan accounting for more than two-thirds of documented deaths. The 19 October Abyei strikes, the first of their kind there, killed at least 30. IOM's Kordofan Flash Alert (9) puts regional displacement at 439,791 over thirteen months to 30 November; Blue Nile displacement has risen to more than 378,000 since the start of the year (UN News/IOM, 23 December), up from 251,385 as of 25 November, with about 150,000 reaching the Damazine camp in six weeks. On 3 December a drone struck a UN/NGO guesthouse in Nyala -- no casualties, but Guterres called it \"appalling\"; WHO has verified 33 healthcare attacks nationwide this year, with 198 deaths and 330 injuries. This surge is distinct from the El Obeid siege.",
+  "description": "Drone strikes have hit displacement shelters, a gold-mining site, a transport convoy, markets, power infrastructure, a UN guesthouse and aid facilities across West Kordofan, Blue Nile, Abyei, South Darfur, White Nile, Khartoum and Gedaref state, Sudan, since October 2026, killing hundreds of civilians. OHCHR's newest report (17 November) puts Sudan's confirmed civilian toll at at least 2,230 killed nationally from January through October, including at least 1,120 killed by drones alone between January and June -- over 80% of H1 casualties -- and Kordofan accounts for more than two-thirds of documented deaths. The 19 October Abyei strikes, the first of their kind there, killed at least 30. IOM's Kordofan Flash Alert (9) puts regional displacement at 439,791 over thirteen months to 30 November; Blue Nile displacement has risen to more than 378,000 since the start of the year, up from 251,385 as of 25 November. Recent strikes have continued to hit Nyala, Khartoum, Gedaref and Blue Nile, including a CARE-run aid hub; on 3 December a drone struck a UN/NGO guesthouse in Nyala with no casualties. This surge is distinct from the El Obeid siege.",
   "event": {
     "impact": {
       "deaths": 2230,
       "displaced": 439791,
-      "summary": "OHCHR's newest report (UN News, 17 November) puts Sudan's confirmed civilian death toll at at least 2,230 nationally between January and the end of October 2026, with drone strikes causing more than 80% of casualties in the first half of the year; Kordofan accounts for more than two-thirds of documented non-combatant deaths. UN peacekeeping chief Lacroix told the Security Council the 19 October Abyei strikes -- the first of their kind there -- killed at least 30 and injured about 59. IOM's DTM Kordofan Flash Alert (9) puts displacement from the region at 439,791 people over the thirteen months to 30 November, up from 383,252 in Flash Alert (8). Blue Nile displacement has risen to more than 378,000 people since the start of the year (UN News/IOM, 23 December), up from 251,385 as of 25 November, with about 150,000 reaching the Damazine camp over six weeks. On 3 December, a drone struck a UN/NGO guesthouse in Nyala, South Darfur, with no casualties; WHO has verified 33 attacks on healthcare nationwide this year, with 198 deaths and 330 injuries."
+      "summary": "OHCHR's newest report (UN News, 17 November) puts Sudan's confirmed civilian death toll at at least 2,230 nationally between January and the end of October 2026, including at least 1,120 civilians killed by drone strikes alone between January and June (OHCHR, 21 December) -- more than 80% of documented casualties in that period; Kordofan accounts for more than two-thirds of documented non-combatant deaths nationally. UN peacekeeping chief Lacroix told the Security Council the 19 October Abyei strikes -- the first of their kind there -- killed at least 30 and injured about 59. IOM's DTM Kordofan Flash Alert (9) puts displacement from the region at 439,791 people over the thirteen months to 30 November. Blue Nile displacement has risen to more than 378,000 people since the start of the year (UN News/IOM, 23 December), up from 251,385 as of 25 November. Recent drone strikes have continued to hit Nyala, Khartoum, Gedaref and Blue Nile, including a CARE-run aid hub; on 3 December a drone struck a UN/NGO guesthouse in Nyala, South Darfur, with no casualties."
     },
     "live_source_url": "https://reliefweb.int/country/sdn",
     "location": {
@@ -181,18 +189,18 @@
     "status": "ongoing"
   },
   "id": "sudan-drone-strikes-kordofan-abyei-2026",
-  "last_updated": "2026-12-26T09:14:13Z",
+  "last_updated": "2026-12-28T09:10:53Z",
   "name": "Drone-Strike Escalation — West Kordofan, Blue Nile & Abyei, Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-26T09:14:13Z",
+        "at": "2026-12-28T09:10:53Z",
         "layer": "verify",
-        "run_id": "2026-12-26T09-14-13Z-20262e"
+        "run_id": "2026-12-28T09-10-53Z-40641f"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-26T09-14-13Z-20262e"
+    "last_run_id": "2026-12-28T09-10-53Z-40641f"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -204,6 +212,10 @@
     {
       "date": "2026-12-23",
       "text": "UN News reported Blue Nile displacement has risen to more than 378,000 people since the start of the year (IOM), up from about 251,000 as of 25 November; roughly 150,000 people reached the Damazine displacement camp over six weeks, and Blue Nile now hosts more than 553,000 displaced people as of end-November. WHO's Sudan Representative called the scale of humanitarian needs \"colossal.\""
+    },
+    {
+      "date": "2026-12-21",
+      "text": "The UN Human Rights Office said drone strikes killed at least 1,120 civilians in Sudan between January and June 2026 -- more than 80% of documented civilian casualties in that period -- and that recent strikes have continued to hit Nyala, Khartoum, Gedaref and Blue Nile, including a CARE-run aid hub."
     },
     {
       "date": "2026-12-14",
@@ -248,7 +260,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 20 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 21 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

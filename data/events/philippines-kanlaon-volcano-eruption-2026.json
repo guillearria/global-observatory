@@ -18,6 +18,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-11",
+      "retrieved_date": "2026-12-28",
+      "source_name": "PHIVOLCS",
+      "source_url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/activity-kvo?bid=15346&lang=en",
+      "text": "PHIVOLCS's Kanlaon 24-hour observation bulletin dated 28 December 2026 raises the alert status back to Level 3, described as 'Intensified Unrest/Magmatic Unrest.' It records 142 volcanic earthquakes in the preceding 24 hours (none with sufficient data to locate), sulfur dioxide flux of 1,328 tonnes/day measured 27 December (up sharply from 164 tonnes/day on 22 December), the edifice inflating with short-term deflation, and a weak plume rising about 150m and drifting southwest. The bulletin again recommends evacuation from the 6km radius around the summit, up from the 4km Permanent Danger Zone recommended while at Level 1.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-10-22",
       "source_name": "Department of Social Welfare and Development (Philippines)",
@@ -82,12 +90,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Kanlaon Volcano on Negros Island, Philippines, has remained in eruptive unrest since 2024, with GDACS estimating about 870,000 people within 30km and 10.79 million within 100km. PHIVOLCS briefly raised the alert status from Level 2 to Level 3 ('Intensified Unrest/Magmatic Unrest') on 23 December 2026 amid a sharp rise in volcanic earthquakes, recommending evacuation from a 6km radius around the summit, but lowered it again to Level 2 on 25 December and to Level 1 ('Low-level unrest') on 26 December as earthquake activity eased to 7 per day. The evacuation recommendation has reverted to the standard 4km Permanent Danger Zone. Verified casualty and displacement totals for this unrest are not established in the cited evidence.",
+  "description": "Kanlaon Volcano on Negros Island, Philippines, has remained in eruptive unrest since 2024, with GDACS estimating about 870,000 people within 30km and 10.79 million within 100km. PHIVOLCS briefly raised the alert status from Level 2 to Level 3 on 23 December 2026 amid a sharp rise in volcanic earthquakes, lowered it to Level 2 on 25 December and to Level 1 ('Low-level unrest') on 26 December, then raised it back to Level 3 ('Intensified Unrest/Magmatic Unrest') on 28 December as volcanic earthquakes jumped to 142 in 24 hours and sulfur dioxide flux spiked to 1,328 tonnes/day. The evacuation recommendation is again the 6km radius around the summit, up from the standard 4km Permanent Danger Zone. Verified casualty and displacement totals for this unrest are not established in the cited evidence.",
   "event": {
     "impact": {
       "deaths": null,
       "displaced": null,
-      "summary": "PHIVOLCS raised Kanlaon's alert status from Level 2 to Level 3 on 23 December 2026 amid a surge in volcanic earthquakes (69, then 249 on 24 December), recommending evacuation from a 6km radius around the summit, but lowered it to Level 2 ('Decreased Unrest') on 25 December and to Level 1 ('Low-level unrest') on 26 December, with earthquakes falling to 7 in the latest 24-hour window and the evacuation recommendation reverting to the standard 4km Permanent Danger Zone. GDACS's October event report estimates about 870,000 people within 30km and 10.79 million within 100km. Verified casualty and displacement totals are not established in the cited evidence."
+      "summary": "PHIVOLCS's 28 December bulletin raises Kanlaon's alert status back to Level 3 ('Intensified Unrest/Magmatic Unrest'), recommending evacuation from the 6km radius around the summit again; volcanic earthquakes jumped to 142 in the preceding 24 hours (from 7 on 26 December) and sulfur dioxide flux spiked to 1,328 tonnes/day (measured 27 December, up from 164 t/day on 22 December), with the edifice inflating and a weak plume rising about 150m drifting southwest. This follows a 23-26 December cycle in which the alert rose from Level 2 to Level 3 (69, then 249 earthquakes/day), then eased back to Level 2 and Level 1. GDACS's October event report estimates about 870,000 people within 30km and 10.79 million within 100km. Verified casualty and displacement totals are not established in the cited evidence."
     },
     "live_source_url": "https://www.gdacs.org/report.aspx?eventid=1000152&eventtype=VO",
     "location": {
@@ -97,22 +105,22 @@
       "region": "Negros Island (Canlaon City and surrounding municipalities)"
     },
     "occurrence_date": "2026-10-10",
-    "scale": "GDACS Orange alert; PHIVOLCS Alert Level 1 (26 Dec), down from a brief Level 3 spike on 23 Dec",
+    "scale": "GDACS Orange alert; PHIVOLCS Alert Level 3 (28 Dec), re-raised from Level 1 on 26 Dec",
     "status": "ongoing"
   },
   "id": "philippines-kanlaon-volcano-eruption-2026",
-  "last_updated": "2026-12-26T09:14:13Z",
+  "last_updated": "2026-12-28T09:10:29Z",
   "name": "Kanlaon Volcano Eruption, Negros Island, Philippines",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-26T09:14:13Z",
+        "at": "2026-12-28T09:10:29Z",
         "layer": "verify",
-        "run_id": "2026-12-26T09-14-13Z-f11dec"
+        "run_id": "2026-12-28T09-10-29Z-c9d837"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-26T09-14-13Z-f11dec"
+    "last_run_id": "2026-12-28T09-10-29Z-c9d837"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -121,6 +129,10 @@
     "recency_rank": 739899
   },
   "updates": [
+    {
+      "date": "2026-12-28",
+      "text": "PHIVOLCS raised Kanlaon's alert status back to Level 3 ('Intensified Unrest/Magmatic Unrest'), reinstating the 6km evacuation radius around the summit (up from the 4km Permanent Danger Zone at Level 1). Volcanic earthquakes jumped to 142 in the preceding 24 hours (from 7 on 26 December) and SO2 flux spiked to 1,328 tonnes/day (27 December, up from 164 t/day on 22 December)."
+    },
     {
       "date": "2026-12-26",
       "text": "PHIVOLCS lowered Kanlaon's alert status from Level 3 to Level 2 ('Decreased Unrest') on 25 December, then to Level 1 ('Low-level unrest') on 26 December, as volcanic earthquakes fell to 7 in the latest 24-hour window; the evacuation recommendation reverted to the standard 4km Permanent Danger Zone from the 6km radius set on 23 December."
@@ -144,7 +156,7 @@
   ],
   "verification": {
     "confidence": "medium",
-    "notes": "gate: 9 verified, 0 disputed, 1 unverified -> partial",
+    "notes": "gate: 10 verified, 0 disputed, 1 unverified -> partial",
     "status": "partial"
   }
 }

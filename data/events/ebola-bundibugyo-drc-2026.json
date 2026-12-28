@@ -402,6 +402,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-kenya-end",
+      "retrieved_date": "2026-12-28",
+      "source_name": "WHO",
+      "source_url": "https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+      "text": "WHO AFRO news release (23 December 2026), 'Kenya completes 42 days with no new Ebola cases': Kenya completed its 42-day countdown with no new confirmed Bundibugyo virus disease cases after the last confirmed patient was discharged from treatment, closing out its cluster at nine confirmed cases including two deaths (the other seven recovered); WHO says Kenya remains on heightened vigilance, noting Ebola is still active in the region, and continues to advise against travel or trade restrictions on affected countries.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-new-ecdc-dec2",
       "retrieved_date": "2026-12-08",
       "source_name": "ECDC",
@@ -739,19 +747,19 @@
     },
     {
       "id": "claim-who-dec20",
-      "retrieved_date": "2026-12-24",
+      "retrieved_date": "2026-12-28",
       "source_name": "WHO",
       "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
       "text": "WHO news release (20 December 2026): figures current to 18 December show 13,566 confirmed Ebola cases and 6,800 deaths. Since May, 138 attacks on health care have been reported, killing seven people and injuring 42 (up from 119 attacks reported on 11 December). Director-General Tedros, on his third visit to the DRC, renewed his appeal to the UN Security Council for humanitarian truces of 'at least six months' in North Kivu, Ituri and Haut Uele, and welcomed expansion of the Tumaini vaccine trial to a fifth site, in Ituri (Rwampara).",
       "verification_status": "verified"
     }
   ],
-  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria (all now closed). ECDC's 23 December update puts the DRC toll at 13,759 confirmed cases and 6,917 deaths (data to 21-22 December); WHO put the toll at 13,566 cases and 6,800 deaths as of 18 December, during Director-General Tedros's third visit to the DRC. Transmission has halted in four of the eight affected provinces but continues in the other four amid violence. WHO has verified 138 attacks on healthcare since May -- killing 7 and injuring 42 -- and renewed its call for truces of at least six months in North Kivu, Ituri and Haut-Uele; the Tumaini vaccine trial has expanded to a fifth site, in Ituri (Rwampara). Nigeria's single imported case was formally declared over on 8 December 2026; Kenya's cross-border cluster closed out in November, and Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
+  "description": "A Bundibugyo ebolavirus outbreak declared a Public Health Emergency of International Concern on 17 May 2026 has become the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, with cross-border and imported chains in Uganda, Kenya and Nigeria, all now closed. ECDC's 23 December update puts the DRC toll at 13,759 confirmed cases and 6,917 deaths (data to 21-22 December); WHO put the toll at 13,566 cases and 6,800 deaths as of 18 December, during Director-General Tedros's third visit to the DRC. Transmission has halted in four of the eight affected provinces but continues in the other four amid violence. WHO has verified 138 attacks on healthcare since May -- killing 7 and injuring 42 -- and renewed its call for truces of at least six months in North Kivu, Ituri and Haut-Uele; the Tumaini vaccine trial has expanded to a fifth site, in Ituri (Rwampara). Kenya completed its 42-day countdown and declared its linked cluster over on 23 December 2026 (nine cases, two deaths); Nigeria's single imported case was formally declared over on 8 December 2026, and Uganda's linked outbreak was declared over by WHO on 26 August 2026.",
   "event": {
     "impact": {
       "deaths": 6917,
       "displaced": null,
-      "summary": "ECDC's 23 December update puts the DRC toll at 13,759 confirmed cases and 6,917 deaths (data to 21-22 December), up from 13,392/6,710 on 15 December; WHO put the toll at 13,566 cases and 6,800 deaths as of 18 December, during Director-General Tedros's third DRC visit. Transmission has halted in four of the eight affected provinces but continues in the other four amid violence: WHO has verified 138 attacks on healthcare since May (7 killed, 42 injured), and the Tumaini vaccine trial has expanded to a fifth site, in Ituri (Rwampara). Tedros renewed his appeal for truces of at least six months across all parties and provinces. Nigeria's, Kenya's and Uganda's linked outbreaks are all closed."
+      "summary": "ECDC's 23 December update puts the DRC toll at 13,759 confirmed cases and 6,917 deaths (data to 21-22 December), up from 13,392/6,710 on 15 December; WHO put the toll at 13,566 cases and 6,800 deaths as of 18 December, during Director-General Tedros's third DRC visit. Transmission has halted in four of the eight affected provinces but continues in the other four amid violence: WHO has verified 138 attacks on healthcare since May (7 killed, 42 injured), and the Tumaini vaccine trial has expanded to a fifth site, in Ituri (Rwampara). Tedros renewed his appeal for truces of at least six months across all parties and provinces. Kenya's linked cluster was declared over on 23 December 2026 (nine cases, two deaths); Nigeria's and Uganda's linked outbreaks are also closed."
     },
     "live_source_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
     "location": {
@@ -765,18 +773,18 @@
     "status": "ongoing"
   },
   "id": "ebola-bundibugyo-drc-2026",
-  "last_updated": "2026-12-26T09:14:13Z",
+  "last_updated": "2026-12-28T09:11:56Z",
   "name": "Ebola (Bundibugyo virus) — DR Congo & Uganda",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-26T09:14:13Z",
+        "at": "2026-12-28T09:11:56Z",
         "layer": "verify",
-        "run_id": "2026-12-26T09-14-13Z-74a42e"
+        "run_id": "2026-12-28T09-11-56Z-e1b37c"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-26T09-14-13Z-74a42e"
+    "last_run_id": "2026-12-28T09-11-56Z-e1b37c"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -785,6 +793,10 @@
     "recency_rank": 739751
   },
   "updates": [
+    {
+      "date": "2026-12-23",
+      "text": "WHO AFRO: Kenya completed its 42-day countdown with no new confirmed cases and declared its linked Bundibugyo virus cluster over, closing at nine confirmed cases and two deaths (seven recovered). Kenya remains on heightened vigilance; WHO continues to advise against travel or trade restrictions on affected countries."
+    },
     {
       "date": "2026-12-20",
       "text": "WHO's Tedros completed his third DRC visit, renewing his appeal for six-month truces in North Kivu, Ituri and Haut-Uele; WHO reported 138 healthcare attacks since May (7 killed, 42 injured, up from 119) and a fifth Tumaini vaccine-trial site, in Ituri (Rwampara). WHO put the toll at 13,566/6,800 (18 Dec); ECDC's 23 December update puts it higher, at 13,759/6,917 (21-22 Dec), up from 13,392/6,710."
@@ -876,7 +888,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 93 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 94 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

@@ -178,6 +178,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-36",
+      "retrieved_date": "2026-12-28",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "text": "Re-checked 28 December 2026: ecdc.europa.eu's cholera-monthly page returned HTTP 403 Forbidden, reliefweb.int returned HTTP 444 connection error, and emro.who.int (Sudan Health Spotlight series) returned HTTP 502 Bad Gateway, all unreachable. WHO's main Sudan country page (who.int/countries/sdn) and WHO's global Disease Outbreak News listing were fetched successfully and still carry no Sudan cholera item newer than the November Health Spotlight.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-07-25",
       "source_name": "ReliefWeb",
@@ -221,18 +229,18 @@
     "status": "ongoing"
   },
   "id": "sudan-cholera-outbreak-2026",
-  "last_updated": "2026-12-26T09:14:13Z",
+  "last_updated": "2026-12-28T09:13:26Z",
   "name": "Cholera Outbreak — Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-26T09:14:13Z",
+        "at": "2026-12-28T09:13:26Z",
         "layer": "verify",
-        "run_id": "2026-12-26T09-14-13Z-27cf6f"
+        "run_id": "2026-12-28T09-13-26Z-cce644"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-26T09-14-13Z-27cf6f"
+    "last_run_id": "2026-12-28T09-13-26Z-cce644"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -268,7 +276,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 25 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 26 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

@@ -1,0 +1,72 @@
+{
+  "category": "humanitarian",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-28",
+      "source_name": "UNICEF",
+      "source_url": "https://www.unicef.org/press-releases/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+      "text": "The IPC Famine Review Committee projects Famine (IPC Phase 5) with reasonable evidence in Nyirol, Uror and Akobo West counties, Jonglei State, by the end of March 2027, and a Risk of Famine in Akobo East over the same period.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-28",
+      "source_name": "UNICEF",
+      "source_url": "https://www.unicef.org/press-releases/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+      "text": "A record 8.7 million people in South Sudan, more than half the population, are projected to face Crisis levels of acute food insecurity (IPC Phase 3) or worse by July 2027.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-28",
+      "source_name": "FAO",
+      "source_url": "https://www.fao.org/emergencies/where-we-work/SSD/",
+      "text": "FAO's South Sudan emergency page confirms households in Nyirol, Uror and Akobo West counties in Jonglei State are projected to face Famine before the end of March 2027.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "The UN's IPC Famine Review Committee has projected that conflict-driven famine will take hold in three counties of South Sudan's Jonglei State by the end of March 2027. FAO, UNICEF and WFP warned on 21 December 2026 that Nyirol, Uror and Akobo West face Famine (IPC Phase 5) with reasonable evidence, with malnutrition already close to or above the famine threshold in Akobo West and Uror, and flagged a risk of famine in neighboring Akobo East over the same period. Nationally, a record 8.7 million people, more than half of South Sudan's population, are projected to face Crisis-level hunger or worse by July 2027. The agencies are scaling up malnutrition treatment and livelihood support in the three counties but say conditions are unlikely to improve between April and July 2027 without urgent funding and humanitarian access.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": null,
+      "summary": "Famine (IPC Phase 5) is projected with reasonable evidence in Nyirol, Uror and Akobo West counties of Jonglei State by the end of March 2027, with a risk of famine in Akobo East; malnutrition is already close to or above the famine threshold in Akobo West and Uror. Nationally, 8.7 million people are projected to face Crisis-level acute food insecurity or worse by July 2027."
+    },
+    "live_source_url": "https://www.fao.org/emergencies/where-we-work/SSD/",
+    "location": {
+      "country": "South Sudan",
+      "lat": 8.0,
+      "lon": 32.8,
+      "region": "Jonglei State (Nyirol, Uror, Akobo West; risk of famine in Akobo East)"
+    },
+    "occurrence_date": "2026-12-21",
+    "scale": "IPC Phase 5 Famine, reasonable evidence (3 counties)",
+    "status": "ongoing"
+  },
+  "id": "south-sudan-jonglei-famine-2026",
+  "last_updated": "2026-12-28T09:07:55Z",
+  "name": "Famine Projected in Jonglei State, South Sudan",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-28T09:07:55Z",
+        "layer": "verify",
+        "run_id": "2026-12-28T09-07-55Z-cb13c7"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-28T09-07-55Z-cb13c7"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399711.0,
+    "impact_rank": 1,
+    "recency_rank": 739971
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

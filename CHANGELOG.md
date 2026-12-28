@@ -2,6 +2,12 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-27 — World Pulse daily refresh (2026-12-27): new Mato Grosso do Sul, Brazil floods event; California storm emergency extended to San Diego/Imperial; 6 other ongoing events re-verified (`234b77a`)
+
+- **Added:** brazil-floods-mato-grosso-do-sul-2026
+- **Updated:** bolivia-la-paz-floods-miners-2026, california-atmospheric-river-storm-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, serbia-explosion-baric-2026, somalia-cholera-el-nino-2026
+- **Newly allowlisted domains:** ms.gov.br
+
 ## 2026-12-26 — World Pulse daily refresh (2026-12-26): Yemen casualty surge, Sudan cholera resurgence, Kanlaon rapid de-escalation, Panama quake toll to 3; 24 other ongoing events re-verified (`816ebbb`)
 
 - **Updated:** bolivia-drought-el-nino-2026, china-earthquake-gansu-huining-2026, china-earthquake-nagqu-2026, colombia-earthquake-choco-2026, drc-north-kivu-ituri-displacement-2026, ebola-bundibugyo-drc-2026, ecuador-floods-el-nino-2026, ecuador-san-vicente-mudslides-2026, el-obeid-siege-sudan-2026, fiji-drought-el-nino-2026, gaza-floods-2026, haiti-gang-violence-displacement-2026, india-nipah-telangana-2026, indonesia-volcano-krakatau-2026, iran-israel-us-war-2026, japan-volcano-tokachidake-2026, mindanao-earthquake-philippines-2026, panama-earthquake-azuero-2026, peru-dengue-outbreak-2026, peru-earthquake-junin-carhuamayo-2026, philippines-kanlaon-volcano-eruption-2026, somalia-baidoa-clashes-displacement-2026, sudan-cholera-outbreak-2026, sudan-displacement-crisis, sudan-drone-strikes-kordofan-abyei-2026, usa-new-york-measles-outbreak-2026, west-bank-settler-violence-surge-2026, yemen-conflict-escalation-2026
