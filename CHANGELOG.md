@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-28 — Threat refresh (2026-12-28): Ukraine civilian harm at post-2022 high, record world military spending, USGS China mineral-concentration data, first global restoration assessment (`666649f`)
+
+- **Updated:** biodiversity-loss-ecosystem-collapse, critical-mineral-supply-chain-disruption, global-armed-conflict
+
 ## 2026-12-28 — World Pulse daily refresh (2026-12-28): new South Sudan Jonglei famine projection; Sudan drone-strike toll (OHCHR, Kordofan/Abyei), Kanlaon volcano raised to Alert Level 3, Peru dengue vaccination expansion; 24 other ongoing events re-verified (`94e8a40`)
 
 - **Added:** south-sudan-jonglei-famine-2026
