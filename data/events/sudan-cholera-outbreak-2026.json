@@ -186,6 +186,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-37",
+      "retrieved_date": "2026-12-30",
+      "source_name": "WHO",
+      "source_url": "https://www.who.int/countries/sdn",
+      "text": "Checked 30 December 2026: emro.who.int's Sudan Health Spotlight series (where the November 2026 edition, already on file, is the latest issue) returned HTTP 502 Bad Gateway, and reliefweb.int returned an HTTP 444 connection error, both unreachable. WHO's Sudan country page (who.int/countries/sdn) was fetched successfully and lists no cholera-specific update newer than the November Health Spotlight; its most recent dated item is an unrelated 12 October 2026 food-insecurity alert.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-4",
       "retrieved_date": "2026-07-25",
       "source_name": "ReliefWeb",
@@ -229,18 +237,18 @@
     "status": "ongoing"
   },
   "id": "sudan-cholera-outbreak-2026",
-  "last_updated": "2026-12-28T09:13:26Z",
+  "last_updated": "2026-12-30T09:10:40Z",
   "name": "Cholera Outbreak — Sudan",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-28T09:13:26Z",
+        "at": "2026-12-30T09:10:40Z",
         "layer": "verify",
-        "run_id": "2026-12-28T09-13-26Z-cce644"
+        "run_id": "2026-12-30T09-10-40Z-9648d5"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-28T09-13-26Z-cce644"
+    "last_run_id": "2026-12-30T09-10-40Z-9648d5"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -276,7 +284,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 26 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 27 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

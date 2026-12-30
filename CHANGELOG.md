@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-29 — World Pulse event refresh (2026-12-29): Bolivia mine rescue, source re-checks (`77b2237`)
+
+- **Updated:** bolivia-la-paz-floods-miners-2026, brazil-floods-mato-grosso-do-sul-2026, california-atmospheric-river-storm-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, serbia-explosion-baric-2026, somalia-cholera-el-nino-2026
+
 ## 2026-12-28 — Threat refresh (2026-12-28): Ukraine civilian harm at post-2022 high, record world military spending, USGS China mineral-concentration data, first global restoration assessment (`666649f`)
 
 - **Updated:** biodiversity-loss-ecosystem-collapse, critical-mineral-supply-chain-disruption, global-armed-conflict
