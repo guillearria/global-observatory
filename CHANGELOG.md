@@ -2,6 +2,10 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2026-12-30 — World Pulse daily refresh (2026-12-30): US measles toll to 9,934/23 deaths; Peru dengue first national count (~190k); Bolivia drought first death toll (19); 23 other ongoing events re-verified (`4f15dd8`)
+
+- **Updated:** bolivia-drought-el-nino-2026, china-earthquake-gansu-huining-2026, china-earthquake-nagqu-2026, colombia-earthquake-choco-2026, drc-north-kivu-ituri-displacement-2026, ebola-bundibugyo-drc-2026, ecuador-floods-el-nino-2026, ecuador-san-vicente-mudslides-2026, fiji-drought-el-nino-2026, gaza-floods-2026, haiti-gang-violence-displacement-2026, india-nipah-telangana-2026, indonesia-volcano-krakatau-2026, iran-israel-us-war-2026, japan-volcano-tokachidake-2026, mindanao-earthquake-philippines-2026, panama-earthquake-azuero-2026, peru-dengue-outbreak-2026, peru-earthquake-junin-carhuamayo-2026, philippines-kanlaon-volcano-eruption-2026, somalia-baidoa-clashes-displacement-2026, south-sudan-jonglei-famine-2026, sudan-cholera-outbreak-2026, sudan-displacement-crisis, usa-new-york-measles-outbreak-2026, west-bank-settler-violence-surge-2026, yemen-conflict-escalation-2026
+
 ## 2026-12-29 — World Pulse event refresh (2026-12-29): Bolivia mine rescue, source re-checks (`77b2237`)
 
 - **Updated:** bolivia-la-paz-floods-miners-2026, brazil-floods-mato-grosso-do-sul-2026, california-atmospheric-river-storm-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, serbia-explosion-baric-2026, somalia-cholera-el-nino-2026

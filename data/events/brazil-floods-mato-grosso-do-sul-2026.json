@@ -3,7 +3,7 @@
   "claims": [
     {
       "id": "claim-1",
-      "retrieved_date": "2026-12-29",
+      "retrieved_date": "2026-12-31",
       "source_name": "PAHO",
       "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-22-diciembre-2026",
       "text": "PAHO's Natural Hazards Monitoring report (El Nino/Brazil entry dated 21 December 2026, citing the Mato Grosso do Sul State Government) states that heavy rainfall and flooding had affected approximately 75 municipalities in Mato Grosso do Sul, with 40 of those municipalities having declared states of emergency or public calamity; no fatalities were reported. The entry further states that 61 incidents were recorded across 33 state and federal highways, the State Health Secretariat reactivated its Public Health Emergency Operations Center as part of the El Nino response operation, and four generators were installed in Novo Horizonte do Sul municipality to keep hospital and emergency services running after electricity disruptions.",
@@ -16,39 +16,47 @@
       "source_url": "https://agenciadenoticias.ms.gov.br/impactos-do-el-nino-governo-anuncia-decreto-de-emergencia-por-chuvas-extremas-em-ms/",
       "text": "The Government of Mato Grosso do Sul's official news agency reported on 13 December 2026 that the state was preparing an emergency decree in response to high rainfall linked to El Nino, with 22 municipalities initially under review by State Civil Defense for inclusion; some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, in places exceeding their historical annual averages, and the state government reported no deaths.",
       "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-31",
+      "source_name": "Government of Mato Grosso do Sul, Brazil",
+      "source_url": "https://agenciadenoticias.ms.gov.br/governo-de-ms-mantem-acoes-de-assistencia-em-43-municipios-afetados-pelas-chuvas/",
+      "text": "The Government of Mato Grosso do Sul's official news agency reported on 26 December 2026 that 43 of the state's 79 municipalities had decrees in effect for the rain emergency (42 under emergency decree, one -- Miranda -- under a public calamity decree); more than 1,063 families (about 3,990 people) across 39 municipalities were receiving social assistance, 528 families had lost belongings, up to 676 people were displaced and about 300 were in shelters or receiving rental assistance, and more than 400 people had been rescued. Satellite imagery showed 72,543.75 hectares flooded across 62 municipalities, and rainfall since September had topped 900mm at 23 stations and 1,000mm at 16, with Amambai recording the highest total at 1,336mm. The article did not report a death toll. Separately, state highway police recorded 36 road closures and 10 additional trouble points on state and federal roads over the preceding week, and the state requested an additional R$11 million in federal support on top of R$20 million it had already allocated.",
+      "verification_status": "verified"
     }
   ],
-  "description": "Extreme rainfall linked to the 2026-27 Super El Nino has struck Mato Grosso do Sul, Brazil, since September 2026, affecting roughly 75 of the state's 79 municipalities and prompting Governor Eduardo Riedel to declare a 180-day state of emergency covering the whole state. PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the state government, says 40 of the affected municipalities had declared their own states of emergency or public calamity as of 21 December, with 61 incidents recorded across 33 state and federal highways and no fatalities reported. Some municipalities have recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospitals running after power disruptions.",
+  "description": "Extreme rainfall linked to the 2026-27 Super El Nino has struck Mato Grosso do Sul, Brazil, since September 2026, prompting Governor Eduardo Riedel to declare a statewide 180-day state of emergency. The state government's 26 December update puts 43 of the state's 79 municipalities under emergency or calamity decrees (42 emergency, Miranda under calamity), with more than 1,063 families (about 3,990 people) across 39 municipalities receiving social assistance, up to 676 people displaced, roughly 300 people in shelters or receiving rental assistance, and 528 families having lost belongings; more than 400 people have been rescued and satellite imagery shows 72,543.75 hectares flooded across 62 municipalities. The state's own updates have not published a death toll. Rainfall has topped 1,300mm at some stations since September, road crews are still clearing dozens of blockages, and the state has requested additional federal disaster funding on top of state aid already committed.",
   "event": {
     "impact": {
-      "deaths": 0,
-      "displaced": null,
-      "summary": "PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the Mato Grosso do Sul State Government, says heavy rainfall and flooding since September 2026 have affected approximately 75 of the state's 79 municipalities, with 40 of them declaring their own states of emergency or public calamity as of 21 December; no fatalities have been reported. The State Government's own news agency reported on 13 December that some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, with 22 municipalities initially under review for the state's emergency decree. Sixty-one incidents have been recorded across 33 state and federal highways, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospital and emergency services running after power disruptions in Novo Horizonte do Sul."
+      "deaths": null,
+      "displaced": 676,
+      "summary": "The Mato Grosso do Sul state government's 26 December update puts 43 of the state's 79 municipalities under active emergency or calamity decrees (42 emergency, Miranda under calamity). More than 1,063 families (about 3,990 people) across 39 municipalities are receiving social assistance, 528 families have lost belongings, up to 676 people are displaced and about 300 are in shelters or receiving rental assistance, and more than 400 people have been rescued. Satellite imagery shows 72,543.75 hectares flooded across 62 municipalities, and rainfall has exceeded 1,300mm at some stations since September. The state's own updates have not published a death toll. State highway police recorded 36 road closures and 10 further trouble points on state and federal roads over the preceding week, and the state has requested additional federal disaster funding."
     },
-    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "live_source_url": "https://agenciadenoticias.ms.gov.br/",
     "location": {
       "country": "Brazil",
       "lat": -20.4697,
       "lon": -54.6201,
-      "region": "Mato Grosso do Sul (statewide, ~75 of 79 municipalities)"
+      "region": "Mato Grosso do Sul (statewide, 43 of 79 municipalities under decree)"
     },
     "occurrence_date": "2026-09-01",
-    "scale": "Statewide 180-day state of emergency; ~75 of 79 municipalities affected, 40 declared emergency/calamity",
+    "scale": "Statewide 180-day emergency; 43/79 municipalities under decree",
     "status": "ongoing"
   },
   "id": "brazil-floods-mato-grosso-do-sul-2026",
-  "last_updated": "2026-12-29T09:08:20Z",
+  "last_updated": "2026-12-31T09:09:04Z",
   "name": "El Nino Floods & Statewide Emergency -- Mato Grosso do Sul, Brazil",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-29T09:08:20Z",
+        "at": "2026-12-31T09:09:04Z",
         "layer": "verify",
-        "run_id": "2026-12-29T09-08-20Z-f93066"
+        "run_id": "2026-12-31T09-09-04Z-bcab9e"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-29T09-08-20Z-f93066"
+    "last_run_id": "2026-12-31T09-09-04Z-bcab9e"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -56,10 +64,15 @@
     "impact_rank": 1,
     "recency_rank": 739860
   },
-  "updates": [],
+  "updates": [
+    {
+      "date": "2026-12-26",
+      "text": "The state government's 26 December update put 43 of 79 municipalities under emergency or calamity decrees, with more than 1,063 families (3,990 people) affected, up to 676 people displaced, about 300 in shelters or rental assistance, 528 families having lost belongings, over 400 people rescued, and 72,543.75 hectares flooded across 62 municipalities; no official death toll was reported."
+    }
+  ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

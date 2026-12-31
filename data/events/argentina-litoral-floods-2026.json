@@ -1,0 +1,72 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-31",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-28-december-2026",
+      "text": "PAHO Natural Hazards Monitoring, 28 December 2026 (citing media reporting an official 26 December count): flooding linked to El Nino and rising Paraguay River levels evacuated approximately 10,000 people in Clorinda, Formosa Province, and more than 2,800 people in Chaco Province, with 1,600 people left isolated by floodwater there. No deaths, injuries or emergency declarations were reported for Argentina in this update.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2026-12-31",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-15-december-2026",
+      "text": "PAHO Natural Hazards Monitoring, 15 December 2026 (marked unofficial, based on media citing provincial bulletins): in Chaco Province, 1,775 people from 612 households were evacuated, an increase of 80 from the previous day; 164 people from 37 families were in three provincial shelters; 35 houses were flooded in Las Palmas Municipality. No deaths were reported.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2026-12-31",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-8-december-2026",
+      "text": "PAHO Natural Hazards Monitoring, 8 December 2026 (marked unofficial, based on media citing official provincial bulletins): in Chaco, 1,695 people from 592 households remained evacuated, with 121 people from 38 families in provincial containment centres. In Santa Fe, the Parana River fell below its alert level on 7 December for the first time since mid-November, after peaking on 20 November; 318 people remained evacuated and assisted in centres in the Alto Verde and Colastine Sur neighbourhoods.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "El Nino-driven flooding along the Parana and Paraguay rivers has forced thousands of evacuations across Argentina's northern Litoral provinces since November 2026, intensifying through December. The Paraguay River rose above its 1983 record level at Clorinda, Formosa Province, where about 10,000 people have evacuated, while more than 2,800 people have evacuated in Chaco Province with roughly 1,600 left isolated by floodwater; smaller evacuations have also continued in Santa Fe. No deaths have been confirmed through an authoritative source. No national emergency declaration has been confirmed, though provincial authorities have mobilized flood response and shelters.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": 12800,
+      "summary": "PAHO's 28 December Natural Hazards Monitoring report (citing media covering the 26 December official count) puts evacuations at about 10,000 people in Clorinda, Formosa Province, where the Paraguay River rose above its 1983 record level, and more than 2,800 evacuated in Chaco Province with about 1,600 people left isolated by floodwater. Earlier PAHO reports recorded 318 people evacuated in Santa Fe as of 8 December, after the Parana River peaked there on 20 November, and 1,775 people evacuated from 612 households in Chaco as of 15 December. No deaths or emergency declaration specific to Argentina have been confirmed through PAHO's reporting."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Argentina",
+      "lat": -25.28,
+      "lon": -57.72,
+      "region": "Chaco, Formosa & Santa Fe provinces (Litoral region)"
+    },
+    "occurrence_date": "2026-12-24",
+    "scale": "El Nino flooding; Paraguay River record high at Clorinda (24 Dec 2026)",
+    "status": "ongoing"
+  },
+  "id": "argentina-litoral-floods-2026",
+  "last_updated": "2026-12-31T09:15:33Z",
+  "name": "El Nino Floods — Argentina's Litoral Provinces",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-31T09:15:33Z",
+        "layer": "verify",
+        "run_id": "2026-12-31T09-15-33Z-9c206c"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-31T09-15-33Z-9c206c"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399742.0,
+    "impact_rank": 2,
+    "recency_rank": 739974
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

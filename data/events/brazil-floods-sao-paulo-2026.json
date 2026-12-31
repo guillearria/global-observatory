@@ -1,0 +1,56 @@
+{
+  "category": "flood",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2026-12-31",
+      "source_name": "PAHO",
+      "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
+      "text": "PAHO Natural Hazards Monitoring, 17 December 2026 (marked unofficial, citing O Dia and R7 Record): heavy rain on 16 December caused about 80 flooding points in the city of Sao Paulo, 50 of them impassable; 123mm of rain fell over 72 hours, equivalent to about twenty days of accumulated rainfall. About 2,100 people were displaced across municipalities including Monte Mor (96), Guarulhos (80), Mogi das Cruzes (60 families, 10 needing shelter), Itaquaquecetuba (50, sheltered in a municipal school) and Cajamar (44); more than 80 people were in public shelters. The state's death toll since the Civil Defense operation began on 15 October 2026 reached 22, including two women swept away by floodwater in the capital on the night of 15 December.",
+      "verification_status": "verified"
+    }
+  ],
+  "description": "Heavy rain triggered widespread flash flooding across Sao Paulo state, Brazil, on 16 December 2026, displacing thousands of people and adding to a rain-related death toll that has climbed since the state's Civil Defense flood operation began on 15 October 2026. Rainfall of 123mm over 72 hours in Sao Paulo city -- equivalent to about twenty days of accumulated rain -- caused roughly 80 flooding points in the capital, 50 of them impassable. About 2,100 people were displaced across several municipalities and more than 80 were staying in public shelters. The state's confirmed death toll since mid-October reached at least 22, including two women swept away by floodwater in the capital on the night of 15 December.",
+  "event": {
+    "impact": {
+      "deaths": 22,
+      "displaced": 2100,
+      "summary": "PAHO's 17 December Natural Hazards Monitoring report puts Sao Paulo state's rain-related death toll at 22 since the Civil Defense flood operation began on 15 October 2026, including two women swept away by floodwater in the capital on the night of 15 December. Heavy rain on 16 December displaced about 2,100 people across municipalities including Monte Mor (96), Guarulhos (80), Mogi das Cruzes (60 families), Itaquaquecetuba (50, in a municipal school) and Cajamar (44), with more than 80 people in public shelters. No state or national emergency declaration has been confirmed for this event."
+    },
+    "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+    "location": {
+      "country": "Brazil",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "region": "Sao Paulo state (capital, Guarulhos, Mogi das Cruzes, Itaquaquecetuba, Cajamar)"
+    },
+    "occurrence_date": "2026-12-16",
+    "scale": "Flash flooding; 123mm rain in 72h in Sao Paulo city, equal to ~20 days' average",
+    "status": "ongoing"
+  },
+  "id": "brazil-floods-sao-paulo-2026",
+  "last_updated": "2026-12-31T09:16:16Z",
+  "name": "Flash Floods — Sao Paulo State, Brazil",
+  "provenance": {
+    "history": [
+      {
+        "at": "2026-12-31T09:16:16Z",
+        "layer": "verify",
+        "run_id": "2026-12-31T09-16-16Z-eb18f9"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2026-12-31T09-16-16Z-eb18f9"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399662.0,
+    "impact_rank": 2,
+    "recency_rank": 739966
+  },
+  "verification": {
+    "confidence": "high",
+    "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
+    "status": "verified"
+  }
+}

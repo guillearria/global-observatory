@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T09:10:40Z",
+  "last_updated": "2026-12-31T09:16:16Z",
   "published": [
     {
       "category": "flood",
@@ -267,6 +267,78 @@
       "verification": {
         "confidence": "high",
         "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "category": "flood",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-31",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-28-december-2026",
+          "text": "PAHO Natural Hazards Monitoring, 28 December 2026 (citing media reporting an official 26 December count): flooding linked to El Nino and rising Paraguay River levels evacuated approximately 10,000 people in Clorinda, Formosa Province, and more than 2,800 people in Chaco Province, with 1,600 people left isolated by floodwater there. No deaths, injuries or emergency declarations were reported for Argentina in this update.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-2",
+          "retrieved_date": "2026-12-31",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-15-december-2026",
+          "text": "PAHO Natural Hazards Monitoring, 15 December 2026 (marked unofficial, based on media citing provincial bulletins): in Chaco Province, 1,775 people from 612 households were evacuated, an increase of 80 from the previous day; 164 people from 37 families were in three provincial shelters; 35 houses were flooded in Las Palmas Municipality. No deaths were reported.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-31",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-8-december-2026",
+          "text": "PAHO Natural Hazards Monitoring, 8 December 2026 (marked unofficial, based on media citing official provincial bulletins): in Chaco, 1,695 people from 592 households remained evacuated, with 121 people from 38 families in provincial containment centres. In Santa Fe, the Parana River fell below its alert level on 7 December for the first time since mid-November, after peaking on 20 November; 318 people remained evacuated and assisted in centres in the Alto Verde and Colastine Sur neighbourhoods.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "El Nino-driven flooding along the Parana and Paraguay rivers has forced thousands of evacuations across Argentina's northern Litoral provinces since November 2026, intensifying through December. The Paraguay River rose above its 1983 record level at Clorinda, Formosa Province, where about 10,000 people have evacuated, while more than 2,800 people have evacuated in Chaco Province with roughly 1,600 left isolated by floodwater; smaller evacuations have also continued in Santa Fe. No deaths have been confirmed through an authoritative source. No national emergency declaration has been confirmed, though provincial authorities have mobilized flood response and shelters.",
+      "event": {
+        "impact": {
+          "deaths": null,
+          "displaced": 12800,
+          "summary": "PAHO's 28 December Natural Hazards Monitoring report (citing media covering the 26 December official count) puts evacuations at about 10,000 people in Clorinda, Formosa Province, where the Paraguay River rose above its 1983 record level, and more than 2,800 evacuated in Chaco Province with about 1,600 people left isolated by floodwater. Earlier PAHO reports recorded 318 people evacuated in Santa Fe as of 8 December, after the Parana River peaked there on 20 November, and 1,775 people evacuated from 612 households in Chaco as of 15 December. No deaths or emergency declaration specific to Argentina have been confirmed through PAHO's reporting."
+        },
+        "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+        "location": {
+          "country": "Argentina",
+          "lat": -25.28,
+          "lon": -57.72,
+          "region": "Chaco, Formosa & Santa Fe provinces (Litoral region)"
+        },
+        "occurrence_date": "2026-12-24",
+        "scale": "El Nino flooding; Paraguay River record high at Clorinda (24 Dec 2026)",
+        "status": "ongoing"
+      },
+      "id": "argentina-litoral-floods-2026",
+      "last_updated": "2026-12-31T09:15:33Z",
+      "name": "El Nino Floods — Argentina's Litoral Provinces",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-31T09:15:33Z",
+            "layer": "verify",
+            "run_id": "2026-12-31T09-15-33Z-9c206c"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-31T09-15-33Z-9c206c"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7399742.0,
+        "impact_rank": 2,
+        "recency_rank": 739974
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -585,14 +657,22 @@
           "source_url": "https://eju.tv/2026/12/rescatan-con-vida-a-26-mineros-que-estaban-atrapados-en-sorata-confirman-un-muerto/",
           "text": "Bolivian outlet eju.tv reports that the rescue operation at the flooded San Lorenzo de Luriacani gold mine in Sorata concluded on the night of 23 December 2026, with 26 miners brought out alive and the body of one deceased miner recovered; the outlet states President Rodrigo Paz confirmed the miner's death had occurred 'at the start of this emergency.' This account has not been confirmed by an authoritative government source and is recorded as unverified; it has not been matched against the 34-miners-trapped figure in PAHO's 23 December report.",
           "verification_status": "unverified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-31",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-28-december-2026",
+          "text": "PAHO's Natural Hazards Monitoring report of 28 December 2026, citing Bolivia's Vice Ministry of Civil Defense (via El Deber, Agencia de Noticias Fides and UOL): adverse weather events associated with El Nino have resulted in 19 deaths and five missing persons nationwide, of which La Paz Department accounted for 10 deaths; flooding has affected approximately 2,500 families nationwide, while drought separately affected 226,113 families across 216 municipalities (110 with water shortages, about 100 under a declared state of emergency). Three of the 19 national deaths were heat-related, in Villamontes Municipality, Tarija Department -- a different hazard and location from the La Paz floods. The entry does not mention Sorata or the mine rescue.",
+          "verification_status": "verified"
         }
       ],
-      "description": "Flash floods linked to El Nino rains hit Sorata, Mapiri and Tipuani municipalities in northern La Paz Department, Bolivia, from around 21 December 2026, killing at least seven people and trapping miners inside a flooded gold mine in Sorata. Bolivia's Minister of Defense confirmed the flood death toll had risen to seven on 23 December, while officials reported more than 450 families affected on 22 December, rising to more than 910 families severely affected by 23 December, with at least four bridges destroyed in Sorata and 10 families evacuated in Mapiri. Unverified Bolivian media reports say the mine rescue operation concluded on the night of 23 December with 26 miners brought out alive and one miner's death confirmed, though this has not yet been corroborated by an authoritative source; the military and other rescue teams, including a deployed helicopter, had been working to pump water from the San Lorenzo de Luriacani mine to reach the trapped miners, under the national emergency Bolivia had already declared over El Nino-related flood and drought risk.",
+      "description": "Flash floods linked to El Nino rains have hit Sorata, Mapiri, Tipuani, Guanay and La Asunta municipalities in northern La Paz Department, Bolivia, since around 21 December 2026, trapping miners in a flooded gold mine and killing people across the department. PAHO's Natural Hazards Monitoring report of 28 December, citing Bolivia's Vice Ministry of Civil Defense, puts the nationwide toll from this and other El Nino-related severe weather at 19 deaths and 5 missing, with La Paz Department accounting for 10 of those deaths; flooding has affected about 2,500 families nationwide. Unverified Bolivian media reports say the mine rescue operation at the San Lorenzo de Luriacani mine in Sorata concluded on the night of 23 December with 26 miners brought out alive and one miner's death confirmed, though this has not been corroborated by an authoritative source and has not been reconciled with the 34-miners-trapped figure PAHO reported on 23 December. The national emergency Bolivia declared over El Nino-related flood and drought risk remains in force.",
       "event": {
         "impact": {
-          "deaths": 7,
+          "deaths": 10,
           "displaced": null,
-          "summary": "PAHO's Natural Hazards Monitoring report of 23 December 2026, in an entry labeled 'Official' and citing the Bolivian Information Agency (ABI), reports that Bolivia's Minister of Defense confirmed the flood death toll in northern La Paz Department had risen to seven, with one person still missing and that figure still being verified. Officials reported more than 450 families affected (Vice Minister of Civil Defense, 22 December), rising to more than 910 families severely affected (President Rodrigo Paz, 23 December), with at least four bridges damaged in Sorata and 10 families evacuated in Mapiri. Unverified Bolivian media (eju.tv) report that the Sorata mine rescue concluded on the night of 23 December with 26 miners brought out alive and one miner's death confirmed by President Paz, though this has not been corroborated by an authoritative source and has not been reconciled with PAHO's reported figure of 34 miners trapped."
+          "summary": "PAHO's Natural Hazards Monitoring report of 28 December 2026, citing Bolivia's Vice Ministry of Civil Defense (via El Deber, Agencia de Noticias Fides and UOL), puts the nationwide death toll from El Nino-related severe weather at 19, with 5 people missing; La Paz Department -- the location of this event -- accounted for 10 of those deaths. Flooding has affected approximately 2,500 families nationwide (the figure covers flooding generally, not La Paz specifically). Unverified Bolivian media (eju.tv) report that the Sorata mine rescue concluded on the night of 23 December with 26 miners brought out alive and one miner's death confirmed by President Paz, though this has not been corroborated by an authoritative source and has not been reconciled with PAHO's reported figure of 34 miners trapped."
         },
         "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
         "location": {
@@ -606,26 +686,30 @@
         "status": "ongoing"
       },
       "id": "bolivia-la-paz-floods-miners-2026",
-      "last_updated": "2026-12-29T09:08:20Z",
+      "last_updated": "2026-12-31T09:11:23Z",
       "name": "Floods & Trapped Miners — Northern La Paz, Bolivia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:20Z",
+            "at": "2026-12-31T09:11:23Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-20Z-3702ce"
+            "run_id": "2026-12-31T09-11-23Z-fcebf3"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-20Z-3702ce"
+        "last_run_id": "2026-12-31T09-11-23Z-fcebf3"
       },
       "schema_version": "1.0",
       "sort_keys": {
-        "composite": 7399721.0,
-        "impact_rank": 1,
+        "composite": 7399722.0,
+        "impact_rank": 2,
         "recency_rank": 739972
       },
       "updates": [
+        {
+          "date": "2026-12-28",
+          "text": "PAHO, citing Bolivia's Vice Ministry of Civil Defense, reported the death toll in La Paz Department had risen to 10 as of 28 December, within a nationwide toll of 19 deaths and 5 missing from El Nino-related severe weather; the Sorata mine rescue remains unconfirmed by any authoritative source."
+        },
         {
           "date": "2026-12-23",
           "text": "Unverified Bolivian media (eju.tv) report the Sorata mine rescue operation concluded on the night of 23 December: 26 miners were brought out alive and the body of one deceased miner was recovered. Not yet confirmed by an authoritative source or reconciled with PAHO's 34-miners-trapped figure."
@@ -633,7 +717,7 @@
       ],
       "verification": {
         "confidence": "medium",
-        "notes": "gate: 1 verified, 0 disputed, 1 unverified -> partial",
+        "notes": "gate: 2 verified, 0 disputed, 1 unverified -> partial",
         "status": "partial"
       }
     },
@@ -642,7 +726,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-29",
+          "retrieved_date": "2026-12-31",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-22-diciembre-2026",
           "text": "PAHO's Natural Hazards Monitoring report (El Nino/Brazil entry dated 21 December 2026, citing the Mato Grosso do Sul State Government) states that heavy rainfall and flooding had affected approximately 75 municipalities in Mato Grosso do Sul, with 40 of those municipalities having declared states of emergency or public calamity; no fatalities were reported. The entry further states that 61 incidents were recorded across 33 state and federal highways, the State Health Secretariat reactivated its Public Health Emergency Operations Center as part of the El Nino response operation, and four generators were installed in Novo Horizonte do Sul municipality to keep hospital and emergency services running after electricity disruptions.",
@@ -655,39 +739,47 @@
           "source_url": "https://agenciadenoticias.ms.gov.br/impactos-do-el-nino-governo-anuncia-decreto-de-emergencia-por-chuvas-extremas-em-ms/",
           "text": "The Government of Mato Grosso do Sul's official news agency reported on 13 December 2026 that the state was preparing an emergency decree in response to high rainfall linked to El Nino, with 22 municipalities initially under review by State Civil Defense for inclusion; some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, in places exceeding their historical annual averages, and the state government reported no deaths.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-31",
+          "source_name": "Government of Mato Grosso do Sul, Brazil",
+          "source_url": "https://agenciadenoticias.ms.gov.br/governo-de-ms-mantem-acoes-de-assistencia-em-43-municipios-afetados-pelas-chuvas/",
+          "text": "The Government of Mato Grosso do Sul's official news agency reported on 26 December 2026 that 43 of the state's 79 municipalities had decrees in effect for the rain emergency (42 under emergency decree, one -- Miranda -- under a public calamity decree); more than 1,063 families (about 3,990 people) across 39 municipalities were receiving social assistance, 528 families had lost belongings, up to 676 people were displaced and about 300 were in shelters or receiving rental assistance, and more than 400 people had been rescued. Satellite imagery showed 72,543.75 hectares flooded across 62 municipalities, and rainfall since September had topped 900mm at 23 stations and 1,000mm at 16, with Amambai recording the highest total at 1,336mm. The article did not report a death toll. Separately, state highway police recorded 36 road closures and 10 additional trouble points on state and federal roads over the preceding week, and the state requested an additional R$11 million in federal support on top of R$20 million it had already allocated.",
+          "verification_status": "verified"
         }
       ],
-      "description": "Extreme rainfall linked to the 2026-27 Super El Nino has struck Mato Grosso do Sul, Brazil, since September 2026, affecting roughly 75 of the state's 79 municipalities and prompting Governor Eduardo Riedel to declare a 180-day state of emergency covering the whole state. PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the state government, says 40 of the affected municipalities had declared their own states of emergency or public calamity as of 21 December, with 61 incidents recorded across 33 state and federal highways and no fatalities reported. Some municipalities have recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospitals running after power disruptions.",
+      "description": "Extreme rainfall linked to the 2026-27 Super El Nino has struck Mato Grosso do Sul, Brazil, since September 2026, prompting Governor Eduardo Riedel to declare a statewide 180-day state of emergency. The state government's 26 December update puts 43 of the state's 79 municipalities under emergency or calamity decrees (42 emergency, Miranda under calamity), with more than 1,063 families (about 3,990 people) across 39 municipalities receiving social assistance, up to 676 people displaced, roughly 300 people in shelters or receiving rental assistance, and 528 families having lost belongings; more than 400 people have been rescued and satellite imagery shows 72,543.75 hectares flooded across 62 municipalities. The state's own updates have not published a death toll. Rainfall has topped 1,300mm at some stations since September, road crews are still clearing dozens of blockages, and the state has requested additional federal disaster funding on top of state aid already committed.",
       "event": {
         "impact": {
-          "deaths": 0,
-          "displaced": null,
-          "summary": "PAHO's Natural Hazards Monitoring report of 22 December 2026, citing the Mato Grosso do Sul State Government, says heavy rainfall and flooding since September 2026 have affected approximately 75 of the state's 79 municipalities, with 40 of them declaring their own states of emergency or public calamity as of 21 December; no fatalities have been reported. The State Government's own news agency reported on 13 December that some municipalities had recorded more than 1,000mm of rain in the preceding 100 days, exceeding historical annual averages, with 22 municipalities initially under review for the state's emergency decree. Sixty-one incidents have been recorded across 33 state and federal highways, and the state has reactivated its Public Health Emergency Operations Center and installed backup generators to keep hospital and emergency services running after power disruptions in Novo Horizonte do Sul."
+          "deaths": null,
+          "displaced": 676,
+          "summary": "The Mato Grosso do Sul state government's 26 December update puts 43 of the state's 79 municipalities under active emergency or calamity decrees (42 emergency, Miranda under calamity). More than 1,063 families (about 3,990 people) across 39 municipalities are receiving social assistance, 528 families have lost belongings, up to 676 people are displaced and about 300 are in shelters or receiving rental assistance, and more than 400 people have been rescued. Satellite imagery shows 72,543.75 hectares flooded across 62 municipalities, and rainfall has exceeded 1,300mm at some stations since September. The state's own updates have not published a death toll. State highway police recorded 36 road closures and 10 further trouble points on state and federal roads over the preceding week, and the state has requested additional federal disaster funding."
         },
-        "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+        "live_source_url": "https://agenciadenoticias.ms.gov.br/",
         "location": {
           "country": "Brazil",
           "lat": -20.4697,
           "lon": -54.6201,
-          "region": "Mato Grosso do Sul (statewide, ~75 of 79 municipalities)"
+          "region": "Mato Grosso do Sul (statewide, 43 of 79 municipalities under decree)"
         },
         "occurrence_date": "2026-09-01",
-        "scale": "Statewide 180-day state of emergency; ~75 of 79 municipalities affected, 40 declared emergency/calamity",
+        "scale": "Statewide 180-day emergency; 43/79 municipalities under decree",
         "status": "ongoing"
       },
       "id": "brazil-floods-mato-grosso-do-sul-2026",
-      "last_updated": "2026-12-29T09:08:20Z",
+      "last_updated": "2026-12-31T09:09:04Z",
       "name": "El Nino Floods & Statewide Emergency -- Mato Grosso do Sul, Brazil",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:20Z",
+            "at": "2026-12-31T09:09:04Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-20Z-f93066"
+            "run_id": "2026-12-31T09-09-04Z-bcab9e"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-20Z-f93066"
+        "last_run_id": "2026-12-31T09-09-04Z-bcab9e"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -695,10 +787,71 @@
         "impact_rank": 1,
         "recency_rank": 739860
       },
-      "updates": [],
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "The state government's 26 December update put 43 of 79 municipalities under emergency or calamity decrees, with more than 1,063 families (3,990 people) affected, up to 676 people displaced, about 300 in shelters or rental assistance, 528 families having lost belongings, over 400 people rescued, and 72,543.75 hectares flooded across 62 municipalities; no official death toll was reported."
+        }
+      ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
+        "status": "verified"
+      }
+    },
+    {
+      "category": "flood",
+      "claims": [
+        {
+          "id": "claim-1",
+          "retrieved_date": "2026-12-31",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-17-december-2026",
+          "text": "PAHO Natural Hazards Monitoring, 17 December 2026 (marked unofficial, citing O Dia and R7 Record): heavy rain on 16 December caused about 80 flooding points in the city of Sao Paulo, 50 of them impassable; 123mm of rain fell over 72 hours, equivalent to about twenty days of accumulated rainfall. About 2,100 people were displaced across municipalities including Monte Mor (96), Guarulhos (80), Mogi das Cruzes (60 families, 10 needing shelter), Itaquaquecetuba (50, sheltered in a municipal school) and Cajamar (44); more than 80 people were in public shelters. The state's death toll since the Civil Defense operation began on 15 October 2026 reached 22, including two women swept away by floodwater in the capital on the night of 15 December.",
+          "verification_status": "verified"
+        }
+      ],
+      "description": "Heavy rain triggered widespread flash flooding across Sao Paulo state, Brazil, on 16 December 2026, displacing thousands of people and adding to a rain-related death toll that has climbed since the state's Civil Defense flood operation began on 15 October 2026. Rainfall of 123mm over 72 hours in Sao Paulo city -- equivalent to about twenty days of accumulated rain -- caused roughly 80 flooding points in the capital, 50 of them impassable. About 2,100 people were displaced across several municipalities and more than 80 were staying in public shelters. The state's confirmed death toll since mid-October reached at least 22, including two women swept away by floodwater in the capital on the night of 15 December.",
+      "event": {
+        "impact": {
+          "deaths": 22,
+          "displaced": 2100,
+          "summary": "PAHO's 17 December Natural Hazards Monitoring report puts Sao Paulo state's rain-related death toll at 22 since the Civil Defense flood operation began on 15 October 2026, including two women swept away by floodwater in the capital on the night of 15 December. Heavy rain on 16 December displaced about 2,100 people across municipalities including Monte Mor (96), Guarulhos (80), Mogi das Cruzes (60 families), Itaquaquecetuba (50, in a municipal school) and Cajamar (44), with more than 80 people in public shelters. No state or national emergency declaration has been confirmed for this event."
+        },
+        "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
+        "location": {
+          "country": "Brazil",
+          "lat": -23.5505,
+          "lon": -46.6333,
+          "region": "Sao Paulo state (capital, Guarulhos, Mogi das Cruzes, Itaquaquecetuba, Cajamar)"
+        },
+        "occurrence_date": "2026-12-16",
+        "scale": "Flash flooding; 123mm rain in 72h in Sao Paulo city, equal to ~20 days' average",
+        "status": "ongoing"
+      },
+      "id": "brazil-floods-sao-paulo-2026",
+      "last_updated": "2026-12-31T09:16:16Z",
+      "name": "Flash Floods — Sao Paulo State, Brazil",
+      "provenance": {
+        "history": [
+          {
+            "at": "2026-12-31T09:16:16Z",
+            "layer": "verify",
+            "run_id": "2026-12-31T09-16-16Z-eb18f9"
+          }
+        ],
+        "last_layer": "verify",
+        "last_run_id": "2026-12-31T09-16-16Z-eb18f9"
+      },
+      "schema_version": "1.0",
+      "sort_keys": {
+        "composite": 7399662.0,
+        "impact_rank": 2,
+        "recency_rank": 739966
+      },
+      "verification": {
+        "confidence": "high",
+        "notes": "gate: 1 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -707,7 +860,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-29",
+          "retrieved_date": "2026-12-31",
           "source_name": "Office of the Governor of California",
           "source_url": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
           "text": "Governor's press release, 2 December 2026: 'Governor Newsom today proclaimed a state of emergency in Los Angeles and Ventura counties to help communities recover' from 'the powerful atmospheric river storm that began on December 1,' which caused 'mud and debris flows that damaged infrastructure.' The release states the storm forced seven full and sixteen partial state park closures across the two counties during the storm's peak, and notes additional storms were approaching as the proclamation was issued.",
@@ -715,19 +868,27 @@
         },
         {
           "id": "claim-2",
-          "retrieved_date": "2026-12-29",
+          "retrieved_date": "2026-12-31",
           "source_name": "Office of the Governor of California",
           "source_url": "https://www.gov.ca.gov/2026/12/24/governor-newsom-issues-emergency-proclamation-for-storm-impacted-counties-in-southern-california/",
           "text": "Governor's press release, 24 December 2026: Governor Newsom issued a new emergency proclamation extending the state of emergency for the early-December atmospheric river storm to San Diego and Imperial counties, in addition to the Los Angeles and Ventura counties covered by the 2 December proclamation. The release states the state is working to speed repairs to the Malibu Pier, which was damaged during the storm, under the emergency proclamation.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-3",
+          "retrieved_date": "2026-12-31",
+          "source_name": "Office of the Governor of California",
+          "source_url": "https://gov.ca.gov/2026/12/28/governor-newsom-warns-californians-of-dangerous-storms-directs-24-7-state-response/",
+          "text": "Governor's press release, 28 December 2026: ahead of a prolonged series of winter storms forecast to begin that Tuesday and potentially continue into the new year, with the National Weather Service expecting a long-duration atmospheric river bringing repeated heavy rain, 1-3 inches per hour mountain snowfall (6-12 feet possible at higher elevations) and wind gusts over 50-60mph, Governor Newsom directed round-the-clock state readiness; Cal OES is prepositioning resources -- including 40 fire engines, two swift water rescue teams, one local government loader, one Urban Search and Rescue team and one All-Hazards Incident Management Team -- across eight counties: Del Norte, Monterey, Napa, Mendocino, Lake, El Dorado, Nevada and Colusa. CHP and Caltrans are maintaining 24/7 staffing. The release reports no casualty or damage figures and does not mention a new emergency proclamation.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A powerful atmospheric river storm struck Southern California starting 1 December 2026, prompting California Governor Gavin Newsom to proclaim a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support storm recovery. The storm brought mud and debris flows that damaged infrastructure, forcing seven full and sixteen partial state park closures across the two counties at the storm's peak. On 24 December, Newsom extended the state of emergency to San Diego and Imperial counties, and the state is working to speed repairs to storm-damaged Malibu Pier. The state of emergency remains in effect across all four counties as recovery continues.",
+      "description": "A powerful atmospheric river storm struck Southern California starting 1 December 2026, prompting California Governor Gavin Newsom to proclaim a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support storm recovery. The storm brought mud and debris flows that damaged infrastructure, forcing seven full and sixteen partial state park closures across the two counties at the storm's peak. On 24 December, Newsom extended the state of emergency to San Diego and Imperial counties, and the state is working to speed repairs to storm-damaged Malibu Pier. On 28 December, Newsom directed Cal OES to prepositioned resources in eight Northern California counties (Del Norte, Monterey, Napa, Mendocino, Lake, El Dorado, Nevada and Colusa) and ordered round-the-clock state response ahead of a further, long-duration atmospheric river event forecast to bring repeated heavy rain, mountain snow and damaging winds into the new year. The state of emergency remains in effect across Los Angeles, Ventura, San Diego and Imperial counties as recovery continues.",
       "event": {
         "impact": {
           "deaths": null,
           "displaced": null,
-          "summary": "California Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support recovery from the atmospheric river storm that began 1 December 2026. The state's release says the storm caused mud and debris flows that damaged infrastructure, with seven full and sixteen partial state park closures across the two counties at the height of the storm. On 24 December 2026, Newsom extended the emergency proclamation to San Diego and Imperial counties, and the state is working to speed repairs to the storm-damaged Malibu Pier. No official death, injury or displacement figure has been published for this storm."
+          "summary": "California Governor Gavin Newsom proclaimed a state of emergency for Los Angeles and Ventura counties on 2 December 2026 to support recovery from the atmospheric river storm that began 1 December 2026. The state's release says the storm caused mud and debris flows that damaged infrastructure, with seven full and sixteen partial state park closures across the two counties at the height of the storm. On 24 December 2026, Newsom extended the emergency proclamation to San Diego and Imperial counties, and the state is working to speed repairs to the storm-damaged Malibu Pier. On 28 December, with a further long-duration atmospheric river forecast to bring repeated heavy rain, mountain snow and damaging winds, Newsom directed Cal OES to preposition fire, swift-water-rescue and incident-management resources across eight Northern California counties and ordered round-the-clock state readiness. No official death, injury or displacement figure has been published for this storm."
         },
         "live_source_url": "https://www.gov.ca.gov/recent-news/",
         "location": {
@@ -737,22 +898,22 @@
           "region": "Los Angeles, Ventura, San Diego & Imperial Counties, California"
         },
         "occurrence_date": "2026-12-01",
-        "scale": "State of emergency extended to 4 SoCal counties (Gov. Newsom, 24 Dec 2026)",
+        "scale": "State of emergency in 4 SoCal counties; new atmospheric river forecast",
         "status": "ongoing"
       },
       "id": "california-atmospheric-river-storm-2026",
-      "last_updated": "2026-12-29T09:08:20Z",
+      "last_updated": "2026-12-31T09:09:29Z",
       "name": "Atmospheric River Storm & State of Emergency — Los Angeles & Ventura Counties, California",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:20Z",
+            "at": "2026-12-31T09:09:29Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-20Z-01010b"
+            "run_id": "2026-12-31T09-09-29Z-102f4c"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-20Z-01010b"
+        "last_run_id": "2026-12-31T09-09-29Z-102f4c"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -762,13 +923,17 @@
       },
       "updates": [
         {
+          "date": "2026-12-28",
+          "text": "Ahead of a forecast long-duration atmospheric river bringing repeated heavy rain, heavy mountain snow and damaging winds into the new year, Newsom directed round-the-clock state readiness and had Cal OES preposition fire, swift-water-rescue and incident-management resources across eight Northern California counties; no new emergency proclamation or casualty/damage figures were reported."
+        },
+        {
           "date": "2026-12-24",
           "text": "Governor Newsom issued a new emergency proclamation extending the early-December atmospheric river storm state of emergency to San Diego and Imperial counties, in addition to Los Angeles and Ventura; the state is working to speed repairs to the storm-damaged Malibu Pier."
         }
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 2 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 3 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -3799,6 +3964,14 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-30",
+          "retrieved_date": "2026-12-31",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/tags/sudan",
+          "text": "Re-checked 31 December 2026: reliefweb.int (country page and advanced search) again returned HTTP 444 connection errors, unreachable, and ohchr.org returned HTTP 403 Forbidden. UN News' Sudan tag page and its ten most recent items (29 December: WFP funding cuts; 27 December: Gedaref clashes; 24 December: polio drive; 23 December: Blue Nile displacement above 380,000; 21 December: Security Council session on drones and displacement; 14 December: Blue Nile displacement; 3 December: Nyala guesthouse strike) and the UN News Africa region listing were fetched successfully but contain no El Obeid- or North Kordofan-specific casualty or displacement figure newer than the 10 November 2026 Maternity Hospital story already on file. wfp.org/countries/sudan and unocha.org/sudan returned HTTP 403/444 and could not be fetched; unicef.org/sudan was fetched and its newest item (14 December, Blue Nile) does not mention El Obeid.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-4",
           "retrieved_date": "2026-08-30",
           "source_name": "United Nations",
@@ -3850,18 +4023,18 @@
         "status": "ongoing"
       },
       "id": "el-obeid-siege-sudan-2026",
-      "last_updated": "2026-12-28T09:09:21Z",
+      "last_updated": "2026-12-31T09:07:27Z",
       "name": "Siege of El Obeid — North Kordofan, Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-28T09:09:21Z",
+            "at": "2026-12-31T09:07:27Z",
             "layer": "verify",
-            "run_id": "2026-12-28T09-09-21Z-793be2"
+            "run_id": "2026-12-31T09-07-27Z-b23ce0"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-28T09-09-21Z-793be2"
+        "last_run_id": "2026-12-31T09-07-27Z-b23ce0"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -3929,7 +4102,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 23 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 24 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -4612,7 +4785,7 @@
         },
         {
           "id": "claim-5",
-          "retrieved_date": "2026-12-29",
+          "retrieved_date": "2026-12-31",
           "source_name": "OCHA oPt",
           "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
           "text": "OCHA's Humanitarian Situation Report of 17 December 2026 states that, per the Health Cluster, '58 probable meningitis cases were reported' (51 viral, 7 bacterial) for the week of 7-13 December, 'a 34 per cent decrease compared with the preceding week'; no deaths are reported for this period.",
@@ -4646,18 +4819,18 @@
         "status": "ongoing"
       },
       "id": "gaza-meningitis-outbreak-2026",
-      "last_updated": "2026-12-29T09:08:20Z",
+      "last_updated": "2026-12-31T09:07:04Z",
       "name": "Meningitis Outbreak — Gaza Strip",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:20Z",
+            "at": "2026-12-31T09:07:04Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-20Z-b07f30"
+            "run_id": "2026-12-31T09-07-04Z-114f27"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-20Z-b07f30"
+        "last_run_id": "2026-12-31T09-07-04Z-114f27"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8664,7 +8837,7 @@
           "retrieved_date": "2026-12-29",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/es/noticias/22-12-2026-paraguay-emergencia-por-inundaciones-plantea-importantes-desafios-para-salud",
-          "text": "PAHO news article of 22 December 2026 ('Paraguay: la emergencia por las inundaciones plantea importantes desafíos para la salud de las comunidades afectadas') reports that, as of 20 December 2026, Paraguay's Ministry of Public Health (MSPBS) counted 34,314 families affected across 49 districts in 16 departments, and the Secretaría de Emergencia Nacional (SEN) reported 11,788 families sheltered, mainly in Asunción and Presidente Hayes; 17,261 medical consultations had been carried out in affected zones. The Paraguay River in Asunción reached 8.50 metres on 21 December 2026, 51 centimetres below the historic record of 9.01 metres set on 29 May 1983.",
+          "text": "PAHO news article of 22 December 2026 ('Paraguay: la emergencia por las inundaciones plantea importantes desafíos para la salud de las comunidades afectadas') reports that, as of 20 December 2026, Paraguay's Ministry of Public Health (MSPBS) counted 34,314 families affected across 49 districts in 16 departments, and the Secretaría de Emergencia Nacional (SEN) reported 11,788 families sheltered, mainly in Asunción and Presidente Hayes; 17,261 medical consultations had been carried out in affected zones. The Paraguay River in Asunción reached 8.50 metres on 21 December 2026, 51 centimeters below the historic record of 9.01 metres set on 29 May 1983.",
           "verification_status": "verified"
         },
         {
@@ -8674,14 +8847,22 @@
           "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-22-diciembre-2026",
           "text": "PAHO's Natural Hazards Monitoring report (El Niño entry dated 21 December 2026, citing media reports) states that flooding along the Paraguay River displaced about 850 Indigenous people from Maskoy communities in Puerto Casado District, Alto Paraguay Department, who were evacuated to Vallemí, Concepción Department; approximately 350 further families were displaced across Carmelo Peralta, Isla Margarita and Puerto Sastre, with Isla Margarita (120 families) completely inundated and more than 70% of Carmelo Peralta's urban area flooded.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-8",
+          "retrieved_date": "2026-12-31",
+          "source_name": "PAHO",
+          "source_url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-28-december-2026",
+          "text": "PAHO's Natural Hazards Monitoring report of 28 December 2026, citing EFE (26 December), states Paraguay's nationwide El Nino-driven flood toll has risen to at least 28 deaths, with 45,475 families affected across 16 of the country's 17 departments, 11,793 families relocated to 166 shelters, and 41,276 people displaced in Asuncion after the Paraguay River overflowed; the government declared a new 120-day climate disaster emergency on 23 December 2026.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A severe storm and nationwide El Nino-driven flooding have killed at least 19 people and displaced tens of thousands of families across Paraguay since 8 December 2026, prompting a 30-day national state of emergency. PAHO's Natural Hazards Monitoring report of 18 December, citing media reports, put the nationwide toll at 19 deaths and 32,830 displaced families, with about 95% of Nanawa municipality's 6,000 residents evacuated and more than 6,000 families displaced in Asuncion alone; over 700,000 electricity customers lost power. Official Paraguayan government data (MSPBS/SEN, via a PAHO report of 22 December) puts 34,314 families affected and 11,788 families sheltering across 49 districts in 16 departments as of 20 December, with 17,261 medical consultations recorded in affected areas; the Paraguay River reached 8.50m in Asuncion on 21 December, just 51cm below its 1983 record. Flooding has also displaced about 850 Indigenous Maskoy residents of Puerto Casado, Alto Paraguay, to Vallemi, and left Isla Margarita and Carmelo Peralta largely underwater.",
+      "description": "A severe storm and nationwide El Nino-driven flooding have killed at least 28 people and displaced tens of thousands across Paraguay since 8 December 2026, prompting a new 120-day national climate disaster emergency. PAHO's Natural Hazards Monitoring report of 28 December, citing EFE (26 December), puts the nationwide toll at 28 deaths and 45,475 families affected across 16 of the country's 17 departments, with 11,793 families relocated to 166 shelters and 41,276 people displaced in Asuncion after the Paraguay River overflowed; the government declared the new 120-day emergency on 23 December, superseding the initial 30-day declaration. Earlier official Paraguayan government data (MSPBS/SEN, via a PAHO report of 22 December) had put 34,314 families affected and 11,788 families sheltering across 49 districts in 16 departments as of 20 December, with the Paraguay River reaching 8.50m in Asuncion on 21 December, just 51cm below its 1983 record. Flooding has also displaced about 850 Indigenous Maskoy residents of Puerto Casado, Alto Paraguay, to Vallemi, and left Isla Margarita and Carmelo Peralta largely underwater.",
       "event": {
         "impact": {
-          "deaths": 19,
-          "displaced": 32830,
-          "summary": "PAHO's Natural Hazards Monitoring report of 18 December 2026, citing media reports, puts the nationwide toll at 19 deaths and 32,830 displaced families, with roughly 95% of Nanawa municipality's 6,000 residents evacuated and more than 6,000 families displaced in Asuncion alone; over 700,000 electricity customers lost power. Official Paraguayan government data (Ministry of Public Health/MSPBS and Secretaria de Emergencia Nacional/SEN, reported by PAHO on 22 December) puts 34,314 families affected and 11,788 families sheltering across 49 districts in 16 departments as of 20 December, with 17,261 medical consultations recorded in affected areas; the Paraguay River reached 8.50m in Asuncion on 21 December, 51cm below its 1983 record of 9.01m. Flooding has also displaced about 850 Indigenous Maskoy people from Puerto Casado (Alto Paraguay department) to Vallemi, and left Isla Margarita and Carmelo Peralta largely submerged."
+          "deaths": 28,
+          "displaced": 45475,
+          "summary": "PAHO's Natural Hazards Monitoring report of 28 December 2026, citing EFE (26 December), puts the nationwide toll at at least 28 deaths, with 45,475 families affected across 16 of Paraguay's 17 departments, 11,793 families relocated to 166 shelters, and 41,276 people displaced in Asuncion after the Paraguay River overflowed; the government declared a new 120-day climate disaster emergency on 23 December. Earlier official government data (Ministry of Public Health/MSPBS and Secretaria de Emergencia Nacional/SEN, reported by PAHO on 22 December) had put 34,314 families affected and 11,788 families sheltering across 49 districts in 16 departments as of 20 December, with 17,261 medical consultations recorded in affected areas; the Paraguay River reached 8.50m in Asuncion on 21 December, 51cm below its 1983 record of 9.01m. Flooding has also displaced about 850 Indigenous Maskoy people from Puerto Casado (Alto Paraguay department) to Vallemi, and left Isla Margarita and Carmelo Peralta largely submerged."
         },
         "live_source_url": "https://www.paho.org/en/health-emergencies/natural-hazards-monitoring",
         "location": {
@@ -8691,22 +8872,22 @@
           "region": "Asuncion and nationwide (16 departments), including Alto Paraguay"
         },
         "occurrence_date": "2026-12-08",
-        "scale": "National state of emergency; river 51cm below 1983 record (8.50m, 21 Dec)",
+        "scale": "National 120-day climate disaster emergency (from 23 Dec 2026)",
         "status": "ongoing"
       },
       "id": "paraguay-storm-asuncion-2026",
-      "last_updated": "2026-12-29T09:08:19Z",
+      "last_updated": "2026-12-31T09:07:58Z",
       "name": "Severe Storm & State of Emergency — Asunción, Paraguay",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:19Z",
+            "at": "2026-12-31T09:07:58Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-19Z-45e951"
+            "run_id": "2026-12-31T09-07-58Z-8badfc"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-19Z-45e951"
+        "last_run_id": "2026-12-31T09-07-58Z-8badfc"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -8715,6 +8896,10 @@
         "recency_rank": 739958
       },
       "updates": [
+        {
+          "date": "2026-12-26",
+          "text": "PAHO's 28 Dec bulletin (EFE, 26 Dec) raised the nationwide toll to at least 28 deaths and 45,475 families affected across 16 of 17 departments, with 11,793 families in 166 shelters and 41,276 displaced in Asuncion; the government declared a new 120-day disaster emergency on 23 December, superseding the initial 30-day declaration."
+        },
         {
           "date": "2026-12-22",
           "text": "PAHO's 18 Dec bulletin (media-sourced) raised the toll to 19 deaths and 32,830 displaced families nationwide, including ~6,000 families in Asuncion and 95% of Nanawa evacuated. Official MSPBS/SEN data (PAHO, 22 Dec) put 34,314 families affected and 11,788 sheltering as of 20 Dec across 49 districts; the river hit 8.50m on 21 Dec, 51cm below the 1983 record."
@@ -8726,7 +8911,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 7 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -9011,7 +9196,7 @@
           "retrieved_date": "2026-12-09",
           "source_name": "PAHO",
           "source_url": "https://www.paho.org/sites/default/files/2026/11/monitoreo-elnino-informe3-ops-18nov2026-es.pdf",
-          "text": "The same PAHO report cites Peru's Presidencia de la Republica, Decreto Supremo No. 149-2026-PCM, which 'declara el Estado de Emergencia en varios distritos de algunas provincias de 24 departamentos y de la Provincia Constitucional del Callao, por peligro inminente ante intensas precipitaciones pluviales asociadas al Fenomeno El Nino 2026-2027', published in the Diario Oficial El Peruano on 3 November 2026. It also reports that Peru's ENFEN committee (Comunicado Oficial No. 20-2026, 13 November 2026) 'mantiene la alerta de El Nino costero, que conservaria una magnitud extraordinaria hasta febrero de 2027 y se debilitaria progresivamente hasta julio de 2027', and that Senamhi registered 'nivel inedito' rainfall in Tumbes and Piura in early November, with a field hospital installed and 80 additional beds at the Tumbes regional hospital.",
+          "text": "The same PAHO report cites Peru's Presidencia de la Republica, Decreto Supremo No. 149-2026-PCM, which 'declara el Estado de Emergencia en varios distritos de algunas provincias de 24 departamentos y de la Provincia Constitucional del Callao, por peligro inminente ante intensas precipitaciones pluviales asociadas al Fenomeno El Nino 2026-2027', published in the Diario Oficial El Peruano on 3 November 2026. It also reports that Peru's ENFEN committee (Comunicado Oficial No. 20-2026, 13 November 2026) 'mantiene la alerta de El Nino costero, que conservaria una magnitud extraordinaria hasta febrero de 2027 y se debilitaria progresivamente hasta julio de 2027', and that Senamhi registered 'nivel inedito' rainfall in Tumbes y Piura in early November, with a field hospital installed and 80 additional beds at the Tumbes regional hospital.",
           "verification_status": "verified"
         },
         {
@@ -9045,47 +9230,67 @@
           "source_url": "https://elperuano.pe/noticia/311375-huancavelica-gobierno-declara-estado-de-emergencia-por-60-dias-en-el-distrito-de-ascension-tras-deslizamiento",
           "text": "El Peruano (18 December 2026, 07:01): Peru's government published Decreto Supremo No. 160-2026-PCM in an extraordinary edition of the official gazette, declaring a 60-day state of emergency in the Ascension district of Huancavelica following the landslide.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-7",
+          "retrieved_date": "2026-12-31",
+          "source_name": "El Peruano (Official Gazette of Peru)",
+          "source_url": "https://elperuano.pe/noticia/311761-tragedia-en-san-gaban-fallecidos-por-huaico-suman-54-y-hay-60-desaparecidos-reporta-coer",
+          "text": "El Peruano (23 December 2026, 14:50), citing COER Puno's Reporte Complementario de Emergencia N.º 1007: a landslide (huaico) at Thiuni, Chacaneque, in San Gaban district, Carabaya province, Puno region -- which struck the Interoceanic Highway overnight on 21 December, burying two interprovincial buses and other vehicles -- had killed 54 people, with 60 people missing and 60 injured. The report records 19 homes destroyed and 1 rendered uninhabitable, about 2 km of the Interoceanic Highway blocked, roughly 10 hectares of crops lost, and loss of potable water, electricity, telephone and internet service in the area.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-8",
+          "retrieved_date": "2026-12-31",
+          "source_name": "Andina (Agencia Peruana de Noticias)",
+          "source_url": "https://andina.pe/Agencia/noticia-tragedia-san-gaban-numero-fallecidos-asciende-a-73-1105085.aspx",
+          "text": "Andina (25 December 2026, 11:37): San Gaban district mayor Antonio Escobar told Canal N the death toll from the landslide had reached 73, with 71 people injured (15 taken to Hospital Santa Rosa in Puerto Maldonado, 5 to Antonio Llerena in Cusco, the rest treated at the Macusani health center). The article separately reports that Carabaya's Fiscalia Provincial Penal counted 64 confirmed dead and 50 people still missing, while the Policia Nacional had recovered 59 bodies (26 men, 23 women, 10 minors) -- figures from the three sources were not reconciled in the report.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A coastal El Nino event has brought heavy rain, flooding and landslides across Peru since February 2026, prompting a series of nationwide states of emergency. PAHO's official count stood at 70 deaths from rains and floods between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco, under the ongoing 2026-2027 coastal El Nino; Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026, covering 1,380 districts at risk from intense rainfall. Rain-triggered disasters have continued since: a late-November flooding episode in Piura city affected more than 2,000 families and caused one death, and a landslide that hit Ascension district, Huancavelica, on the night of 16 December 2026 has killed at least 21 people, injured 9 and left 6 missing, prompting a 60-day state of emergency in the district; Peru's ENFEN committee expects the extraordinary-magnitude El Nino to persist through February 2027.",
+      "description": "A coastal El Nino event has brought heavy rain, flooding and landslides across Peru since February 2026, triggering nationwide states of emergency. The government has declared a 90-day national health emergency, an emergency decree for the national power grid through May 2027, and extraordinary economic measures running through 2027, covering 1,380 districts at flood risk. The nationwide death toll from El Nino-linked rains, floods, wildfires and landslides now exceeds 150: PAHO recorded at least 70 deaths from rains/floods (Dec 2025-Aug 2026) and 5 from Cusco wildfires, a 16 December landslide in Ascension, Huancavelica killed at least 21, and a separate landslide that swept the Interoceanic Highway at San Gaban, Puno, on 21-22 December has killed at least 54 confirmed by COER Puno (23 December), with Carabaya's Fiscalia separately reporting 64 confirmed dead and 50 missing and the district mayor citing 73 dead as of 25 December. Peru's ENFEN committee expects the extraordinary-magnitude El Nino to persist through February 2027 before gradually weakening.",
       "event": {
         "impact": {
-          "deaths": 91,
+          "deaths": 155,
           "displaced": null,
-          "summary": "PAHO's Regional Situation Report #3 (18 November 2026) recorded at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from wildfires in Cusco as of 10 October, under the ongoing 2026-2027 coastal El Nino. Peru's government declared a state of emergency in parts of 24 departments and Callao on 3 November 2026 (Supreme Decree 149-2026-PCM), covering 1,380 districts at risk from intense rainfall. A late-November flooding episode in Piura city (PAHO, 30 November) affected more than 2,000 families, triggered over 400 rescues/evacuations and caused one additional death. Heavy rain then triggered a landslide in Ascension district, Huancavelica, on the night of 16 December 2026; the toll has since risen to at least 21 dead, 9 injured and 6 missing, with 190 people displaced and 132 affected (El Peruano/COER Huancavelica Situation Report No. 09, 18 December), and the government declared a 60-day state of emergency in the district (Decreto Supremo 160-2026-PCM, 18 December). Peru's ENFEN committee says the event will retain extraordinary magnitude through February 2027 before gradually weakening."
+          "summary": "PAHO recorded at least 70 deaths from rains and floods in Peru between December 2025 and August 2026, plus 5 deaths from Cusco wildfires, under the ongoing 2026-2027 coastal El Nino; the government has declared emergencies covering 1,380 districts, a 90-day national health emergency, and an emergency decree for the national power grid through May 2027. A 16 December landslide in Ascension district, Huancavelica, killed at least 21, injured 9 and left 6 missing, displacing 190 people (El Peruano/COER Huancavelica, 18 December). A separate landslide swept the Interoceanic Highway at San Gaban, Carabaya province, Puno, on 21-22 December 2026: COER Puno's Reporte Complementario N. 1007 (23 December) recorded 54 dead, 60 missing and 60 injured with 19 homes destroyed, while by 25 December Carabaya's Fiscalia Provincial Penal reported 64 confirmed dead and 50 missing, and the district mayor cited 73 dead and 71 injured -- the toll remains unreconciled among sources."
         },
         "live_source_url": "https://www.paho.org/es/temas/fenomeno-nino",
         "location": {
           "country": "Peru",
           "lat": -5.0,
           "lon": -80.5,
-          "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts across 24 departments nationwide, including Huancavelica"
+          "region": "Northern coast (Tumbes, Piura, Lambayeque, La Libertad) and districts nationwide, incl. Huancavelica and Puno (San Gaban)"
         },
         "occurrence_date": "2026-02-01",
         "scale": "Nationwide El Niño emergency; 1,380 districts under rain state of emergency (Supreme Decree 149-2026-PCM, 3 Nov 2026)",
         "status": "ongoing"
       },
       "id": "peru-el-nino-floods-2026",
-      "last_updated": "2026-12-29T09:08:19Z",
+      "last_updated": "2026-12-31T09:09:52Z",
       "name": "El Niño Floods, Rains & Wildfires — Peru",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:19Z",
+            "at": "2026-12-31T09:09:52Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-19Z-f6f672"
+            "run_id": "2026-12-31T09-09-52Z-9a7231"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-19Z-f6f672"
+        "last_run_id": "2026-12-31T09-09-52Z-9a7231"
       },
       "schema_version": "1.0",
       "sort_keys": {
-        "composite": 7396482.0,
-        "impact_rank": 2,
+        "composite": 7396483.0,
+        "impact_rank": 3,
         "recency_rank": 739648
       },
       "updates": [
+        {
+          "date": "2026-12-25",
+          "text": "A separate landslide hit the Interoceanic Highway at San Gaban, Carabaya, Puno, overnight 21-22 December, burying vehicles including two buses. COER Puno (23 Dec) put the toll at 54 dead, 60 missing, 60 injured, 19 homes destroyed. By 25 Dec, Carabaya's Fiscalia reported 64 confirmed dead/50 missing; the mayor cited 73 dead/71 injured -- figures remained unreconciled."
+        },
         {
           "date": "2026-12-18",
           "text": "The Ascension/Huancavelica landslide toll rose to at least 21 dead, 9 injured and 6 missing, with 190 people displaced to shelters; the government declared a 60-day state of emergency in the district (Decreto Supremo 160-2026-PCM) and Cenepred recommended permanently resettling exposed families (El Peruano, 18 December)."
@@ -9101,7 +9306,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 6 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 8 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
@@ -9652,14 +9857,22 @@
           "source_url": "https://www.srbija.gov.rs/vest/1015362/sanacija-ostecene-crkve-u-baricu-i-zgrade-suda-u-obrenovcu.php",
           "text": "Official Government of Serbia report (24 December 2026, srbija.gov.rs): Justice Minister Nenad Vujic, acting in the culture minister's capacity, visited Baric and announced repairs to the Church of the Protection of the Mother of God, damaged in the 12 December explosion, including relocating its protected iconostasis for conservation; funds for repairing the separately damaged Obrenovac court building, which continues to operate, have already been allocated.",
           "verification_status": "verified"
+        },
+        {
+          "id": "claim-9",
+          "retrieved_date": "2026-12-31",
+          "source_name": "Government of Serbia",
+          "source_url": "https://www.srbija.gov.rs/vest/1015917/potvrdjena-21-zrtva-tragedije-u-baricu.php",
+          "text": "Official Government of Serbia report (30 December 2026, srbija.gov.rs): Deputy Prime Minister and Interior Minister Ivica Dacic announced that the confirmed death toll from the Baric tragedy has risen to 21, after a person identified only as M.M. died in hospital following an autopsy; the Prosecutor's Office for Organized Crime's on-site investigation into the explosion's cause continues.",
+          "verification_status": "verified"
         }
       ],
-      "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Baric, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. Serbia's Republic Emergency Staff reported on 18 December that the blast killed 16 people -- a firefighter-rescuer and 15 civilians -- and that 48 people were pulled from the rubble alive, with 979 Sector for Emergency Situations personnel deployed; widely reported injury counts run into the thousands but have not been confirmed by an authoritative government figure. Serbia formally activated the EU Civil Protection Mechanism on 14 December, and the EU is providing a 60 million euro aid package plus 75 experts, specialized vehicles and laboratories to help clear and rebuild the affected zone. Serbia's Council for National Security decided on 19 December to internationalize the investigation into the blast's cause, inviting foreign forensic assistance alongside the domestic probe by the organized-crime prosecutor's office, which has not ruled out sabotage.",
+      "description": "A series of explosions tore through the Prva Iskra explosives and ammunition plant in Baric, in Belgrade's Obrenovac municipality, in the early hours of 12 December 2026, devastating the nearby village and prompting a caretaker-government declaration of disaster. The confirmed death toll has risen to 21, Deputy PM/Interior Minister Ivica Dacic announced on 30 December, after a victim identified only as M.M. died in hospital following an autopsy; Serbia's Republic Emergency Staff had earlier reported 16 dead and 48 pulled from the rubble alive, with 979 emergency personnel deployed. Widely reported injury counts run into the thousands but remain officially unconfirmed. Serbia activated the EU Civil Protection Mechanism on 14 December; the EU is providing a 60 million euro aid package plus foreign experts, vehicles and laboratories. The Council for National Security decided on 19 December to internationalize the investigation, and the organized-crime prosecutor's office continues its on-site inspection, with sabotage not ruled out.",
       "event": {
         "impact": {
-          "deaths": 16,
+          "deaths": 21,
           "displaced": null,
-          "summary": "Serbia's Republic Emergency Staff, chaired by Deputy PM/Interior Minister Ivica Dacic, reported on 18 December 2026 that the 12 December explosions at the Prva Iskra plant in Baric killed 16 people -- one firefighter-rescuer and 15 civilians -- and that 48 people were rescued from the rubble, with 979 emergency-services personnel deployed; the fire at the plant was extinguished on 16 December. News media have widely reported more than 1,700 injuries and large-scale evacuations, but no authoritative government injury total has been confirmed. Serbia formally activated the EU Civil Protection Mechanism on 14 December -- receiving a 60 million euro EU aid package, 75 foreign experts, 25 specialized vehicles and three laboratories -- and more than 919 million dinars in public donations for affected residents had been received as of 18 December; the Council for National Security decided on 19 December to internationalize the blast investigation, and the cause remains under investigation with sabotage not ruled out."
+          "summary": "The confirmed death toll from the 12 December explosions at the Prva Iskra plant in Baric has risen to 21, Deputy PM/Interior Minister Ivica Dacic announced on 30 December 2026, after a victim identified only as M.M. died in hospital following an autopsy. Serbia's Republic Emergency Staff had earlier reported 16 dead (a firefighter-rescuer and 15 civilians) and 48 rescued from the rubble, with 979 emergency personnel deployed; the fire was extinguished on 16 December. Media have widely reported over 1,700 injuries, not officially confirmed. Serbia activated the EU Civil Protection Mechanism on 14 December -- receiving a 60 million euro EU aid package, 75 foreign experts, 25 vehicles and three laboratories -- and more than 919 million dinars in public donations had been received as of 18 December; the Council for National Security decided on 19 December to internationalize the investigation, which the organized-crime prosecutor's office continues, with sabotage not ruled out."
         },
         "live_source_url": "https://www.srbija.gov.rs/vesti/en/",
         "location": {
@@ -9669,22 +9882,22 @@
           "region": "Barič, Obrenovac municipality, Belgrade"
         },
         "occurrence_date": "2026-12-12",
-        "scale": "16 confirmed deaths; national disaster declaration; EU Civil Protection Mechanism activated",
+        "scale": "21 confirmed deaths; national disaster declaration; EU Civil Protection Mechanism activated",
         "status": "ongoing"
       },
       "id": "serbia-explosion-baric-2026",
-      "last_updated": "2026-12-29T09:08:19Z",
+      "last_updated": "2026-12-31T09:08:17Z",
       "name": "Prva Iskra Explosives Factory Blast — Barič, Serbia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:19Z",
+            "at": "2026-12-31T09:08:17Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-19Z-eb4f80"
+            "run_id": "2026-12-31T09-08-17Z-c306d0"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-19Z-eb4f80"
+        "last_run_id": "2026-12-31T09-08-17Z-c306d0"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -9693,6 +9906,10 @@
         "recency_rank": 739962
       },
       "updates": [
+        {
+          "date": "2026-12-30",
+          "text": "The confirmed death toll rose to 21 after a person identified only as M.M. died in hospital following an autopsy, Interior Minister Ivica Dacic announced; the Prosecutor's Office for Organized Crime's on-site investigation into the cause continues."
+        },
         {
           "date": "2026-12-22",
           "text": "The identities of 14 of the 16 dead have been confirmed (two still being determined); site cleanup in Baric is proceeding under strictly defined procedures, and a government working group has been set up to define criteria for assessing property damage in the Obrenovac and Cukarica municipalities."
@@ -9712,7 +9929,7 @@
       ],
       "verification": {
         "confidence": "medium",
-        "notes": "gate: 7 verified, 0 disputed, 1 unverified -> partial",
+        "notes": "gate: 8 verified, 0 disputed, 1 unverified -> partial",
         "status": "partial"
       }
     },
@@ -9902,7 +10119,7 @@
       "claims": [
         {
           "id": "claim-1",
-          "retrieved_date": "2026-12-29",
+          "retrieved_date": "2026-12-31",
           "source_name": "United Nations",
           "source_url": "https://news.un.org/en/story/2026/12/1168932",
           "text": "UN News (4 December 2026), reporting WHO's Somalia Representative Dr Humphrey Karamagi speaking to journalists in Geneva: Somalia recorded 2,514 suspected cholera and acute watery diarrhoea cases in the week before 4 December 2026, the highest weekly total this year, with cases rising by more than 60% over three weeks and the surge centred on Galkayo; nine people died of the disease in a single week in Baidoa. More than 42,000 suspected AWD cases and fewer than 60 deaths have been reported nationwide so far in 2026. Flash floods linked to the strong 2026-27 El Niño have displaced more than 15,000 people since early October, and WHO expects El Niño's effects on Somalia to continue into early 2027.",
@@ -9928,18 +10145,18 @@
         "status": "ongoing"
       },
       "id": "somalia-cholera-el-nino-2026",
-      "last_updated": "2026-12-29T09:08:20Z",
+      "last_updated": "2026-12-31T09:07:04Z",
       "name": "Cholera & Acute Watery Diarrhoea Surge — Somalia",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-29T09:08:20Z",
+            "at": "2026-12-31T09:07:04Z",
             "layer": "verify",
-            "run_id": "2026-12-29T09-08-20Z-bfd3f7"
+            "run_id": "2026-12-31T09-07-04Z-e24540"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-29T09-08-20Z-bfd3f7"
+        "last_run_id": "2026-12-31T09-07-04Z-e24540"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -11369,6 +11586,30 @@
           "verification_status": "verified"
         },
         {
+          "id": "claim-22",
+          "retrieved_date": "2026-12-31",
+          "source_name": "IOM Displacement Tracking Matrix (DTM)",
+          "source_url": "https://dtm.iom.int/reports/dtm-focused-flash-alert-blue-nile-state-update-007",
+          "text": "IOM's DTM Focused Flash Alert: Blue Nile State (Update 007), published 22 December 2026, estimates 378,439 individuals (76,155 households) displaced by heightened insecurity across Blue Nile state between 11 January and 12 December 2026, with 370,087 IDPs recorded within Blue Nile State itself and smaller numbers across seven other states -- up from 251,385 in Update 006 (period to 25 November).",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-23",
+          "retrieved_date": "2026-12-31",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/12/1169076",
+          "text": "UN News (27 December 2026), 'Escalating violence forces thousands to flee in Sudan': UN Resident and Humanitarian Coordinator for Sudan Denise Brown warned of escalating fighting between rival militaries in Gedaref state, eastern Sudan, which has forced thousands of civilians to flee in recent days and puts more than 55,000 refugees and 150,000 people already displaced in Gedaref at risk; recent drone/other strikes have also hit Gedaref. Brown said: \"Civilians are not a legitimate target of war,\" adding it is a \"legal responsibility to protect them.\" Nationwide, the article puts total forced displacement since the war began in April 2023 at about 13 million (8.7 million internally displaced, over 4.7 million refugees in neighbouring countries), and repeats that drone strikes killed at least 1,120 civilians between January and June 2026, more than 80% of documented civilian casualties in that period.",
+          "verification_status": "verified"
+        },
+        {
+          "id": "claim-24",
+          "retrieved_date": "2026-12-31",
+          "source_name": "United Nations",
+          "source_url": "https://news.un.org/en/story/2026/12/1169086",
+          "text": "UN News (29 December 2026), 'Sudan: WFP reaches fewer people as funding falls short': funding shortfalls cut the World Food Programme's reach in November 2026 to its lowest monthly level in Sudan this year -- 1.1 million people with food assistance, down from 3.4 million in October -- alongside $5.6 million in cash transfers to 897,000 people and nutrition support to 297,000 children and pregnant/breastfeeding women across 17 states; school feeding reached over 232,000 children, the year's highest monthly figure. The article cites intensified fighting and a surge in drone strikes on civilian areas and infrastructure in Kordofan and Blue Nile, assistance halted about three months earlier at a River Nile state displacement site, and the Gedaref escalation risking more than 55,000 refugees and 150,000 displaced people; nationwide, more than 34 million people require life-saving assistance.",
+          "verification_status": "verified"
+        },
+        {
           "id": "claim-3",
           "retrieved_date": "2026-10-26",
           "source_name": "United Nations",
@@ -11425,37 +11666,37 @@
           "verification_status": "verified"
         }
       ],
-      "description": "Drone strikes have hit displacement shelters, a gold-mining site, a transport convoy, markets, power infrastructure, a UN guesthouse and aid facilities across West Kordofan, Blue Nile, Abyei, South Darfur, White Nile, Khartoum and Gedaref state, Sudan, since October 2026, killing hundreds of civilians. OHCHR's newest report (17 November) puts Sudan's confirmed civilian toll at at least 2,230 killed nationally from January through October, including at least 1,120 killed by drones alone between January and June -- over 80% of H1 casualties -- and Kordofan accounts for more than two-thirds of documented deaths. The 19 October Abyei strikes, the first of their kind there, killed at least 30. IOM's Kordofan Flash Alert (9) puts regional displacement at 439,791 over thirteen months to 30 November; Blue Nile displacement has risen to more than 378,000 since the start of the year, up from 251,385 as of 25 November. Recent strikes have continued to hit Nyala, Khartoum, Gedaref and Blue Nile, including a CARE-run aid hub; on 3 December a drone struck a UN/NGO guesthouse in Nyala with no casualties. This surge is distinct from the El Obeid siege.",
+      "description": "Drone strikes have hit displacement shelters, a gold-mining site, a transport convoy, markets, power infrastructure, a UN guesthouse and aid facilities across West Kordofan, Blue Nile, Abyei, South Darfur, Gedaref, White Nile and Khartoum state, Sudan, since October 2026, killing hundreds of civilians. OHCHR's newest national report (17 November) puts Sudan's confirmed civilian toll at at least 2,230 killed from January through October, including at least 1,120 killed by drones alone between January and June -- over 80% of H1 casualties -- and Kordofan accounts for more than two-thirds of documented deaths. IOM's Kordofan Flash Alert (9) puts regional displacement at 439,791 over thirteen months to 30 November; a Blue Nile Flash Alert (Update 007, 22 December) puts cumulative Blue Nile displacement at 378,439 people as of 12 December. Fighting has now escalated into Gedaref state in eastern Sudan, putting more than 55,000 refugees and 150,000 already-displaced people there at risk, and funding shortfalls cut WFP's November reach to its lowest monthly level of 2026 (1.1 million people, down from 3.4 million in October). This surge is distinct from the El Obeid siege.",
       "event": {
         "impact": {
           "deaths": 2230,
           "displaced": 439791,
-          "summary": "OHCHR's newest report (UN News, 17 November) puts Sudan's confirmed civilian death toll at at least 2,230 nationally between January and the end of October 2026, including at least 1,120 civilians killed by drone strikes alone between January and June (OHCHR, 21 December) -- more than 80% of documented casualties in that period; Kordofan accounts for more than two-thirds of documented non-combatant deaths nationally. UN peacekeeping chief Lacroix told the Security Council the 19 October Abyei strikes -- the first of their kind there -- killed at least 30 and injured about 59. IOM's DTM Kordofan Flash Alert (9) puts displacement from the region at 439,791 people over the thirteen months to 30 November. Blue Nile displacement has risen to more than 378,000 people since the start of the year (UN News/IOM, 23 December), up from 251,385 as of 25 November. Recent drone strikes have continued to hit Nyala, Khartoum, Gedaref and Blue Nile, including a CARE-run aid hub; on 3 December a drone struck a UN/NGO guesthouse in Nyala, South Darfur, with no casualties."
+          "summary": "OHCHR's most recent national report (UN News, 17 November) puts Sudan's confirmed civilian death toll at at least 2,230 between January and October 2026, including at least 1,120 killed by drone strikes alone between January and June (OHCHR, 21 December) -- over 80% of documented casualties in that period; Kordofan accounts for more than two-thirds of documented non-combatant deaths nationally. IOM's DTM Kordofan Flash Alert (9) puts displacement from that region at 439,791 people over the thirteen months to 30 November. A Blue Nile Flash Alert (Update 007, published 22 December) puts cumulative Blue Nile displacement at 378,439 people (76,155 households) as of 12 December, up from 251,385 as of 25 November. Fighting has escalated into Gedaref state, putting more than 55,000 refugees and 150,000 already-displaced residents at risk, per UN Resident Coordinator Denise Brown; funding shortfalls cut WFP's November reach to its lowest monthly level in 2026, 1.1 million people, down from 3.4 million in October."
         },
         "live_source_url": "https://reliefweb.int/country/sdn",
         "location": {
           "country": "Sudan",
           "lat": 12.0,
           "lon": 28.15,
-          "region": "West Kordofan, Blue Nile, Abyei & South Darfur"
+          "region": "West Kordofan, Blue Nile, Abyei, South Darfur & Gedaref"
         },
         "occurrence_date": "2026-10-06",
-        "scale": "OHCHR: at least 2,230 civilians killed nationally Jan-Oct 2026, >80% by drones in H1; 306+ killed in the first three weeks of October alone, hundreds injured",
+        "scale": "OHCHR: at least 2,230 civilians killed nationally Jan-Oct 2026, >80% by drones in H1",
         "status": "ongoing"
       },
       "id": "sudan-drone-strikes-kordofan-abyei-2026",
-      "last_updated": "2026-12-28T09:10:53Z",
+      "last_updated": "2026-12-31T09:08:31Z",
       "name": "Drone-Strike Escalation — West Kordofan, Blue Nile & Abyei, Sudan",
       "provenance": {
         "history": [
           {
-            "at": "2026-12-28T09:10:53Z",
+            "at": "2026-12-31T09:08:31Z",
             "layer": "verify",
-            "run_id": "2026-12-28T09-10-53Z-40641f"
+            "run_id": "2026-12-31T09-08-31Z-706e44"
           }
         ],
         "last_layer": "verify",
-        "last_run_id": "2026-12-28T09-10-53Z-40641f"
+        "last_run_id": "2026-12-31T09-08-31Z-706e44"
       },
       "schema_version": "1.0",
       "sort_keys": {
@@ -11465,8 +11706,16 @@
       },
       "updates": [
         {
+          "date": "2026-12-29",
+          "text": "Funding shortfalls cut WFP's November reach to its lowest monthly level in Sudan this year -- 1.1 million people, down from 3.4 million in October -- amid intensified fighting and a drone-strike surge in Kordofan and Blue Nile, an aid halt at a River Nile displacement site, and an escalation in Gedaref state risking more than 55,000 refugees and 150,000 already-displaced people."
+        },
+        {
           "date": "2026-12-23",
           "text": "UN News reported Blue Nile displacement has risen to more than 378,000 people since the start of the year (IOM), up from about 251,000 as of 25 November; roughly 150,000 people reached the Damazine displacement camp over six weeks, and Blue Nile now hosts more than 553,000 displaced people as of end-November. WHO's Sudan Representative called the scale of humanitarian needs \"colossal.\""
+        },
+        {
+          "date": "2026-12-22",
+          "text": "IOM's Blue Nile Flash Alert (Update 007) put cumulative Blue Nile displacement at 378,439 people (76,155 households) as of 12 December, up from 251,385 as of 25 November; separately, fighting escalated into Gedaref state in eastern Sudan, forcing thousands to flee and putting more than 55,000 refugees and 150,000 already-displaced residents there at risk."
         },
         {
           "date": "2026-12-21",
@@ -11515,7 +11764,7 @@
       ],
       "verification": {
         "confidence": "high",
-        "notes": "gate: 21 verified, 0 disputed, 0 unverified -> verified",
+        "notes": "gate: 24 verified, 0 disputed, 0 unverified -> verified",
         "status": "verified"
       }
     },
