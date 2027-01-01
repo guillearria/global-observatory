@@ -146,6 +146,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-29",
+      "retrieved_date": "2027-01-01",
+      "source_name": "GDACS",
+      "source_url": "https://gdacs.org/report.aspx?eventid=1544720&eventtype=EQ",
+      "text": "Re-checked 1 January 2027: reliefweb.int (this record's live_source_url) again returned HTTP 444 connection errors and dromic.dswd.gov.ph returned HTTP 503, both unreachable across multiple attempts. GDACS's report page was fetched successfully and remains unchanged (Overall Orange alert, score 1.8, about 4.4 million people exposed at MMI VII or greater, 0.83m maximum tsunami wave, most recent episode still 11 June 2026); GDACS's automated exposure estimate does not supersede the OCHA/DSWD casualty and displacement figures already on file. No new confirmed casualty or displacement figure was found.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-3",
       "retrieved_date": "2026-07-07",
       "source_name": "ReliefWeb",
@@ -221,18 +229,18 @@
     "status": "ongoing"
   },
   "id": "mindanao-earthquake-philippines-2026",
-  "last_updated": "2026-12-30T09:07:10Z",
+  "last_updated": "2027-01-01T09:08:39Z",
   "name": "Mindanao M7.8 Earthquake & Tsunami — Philippines",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-30T09:07:10Z",
+        "at": "2027-01-01T09:08:39Z",
         "layer": "verify",
-        "run_id": "2026-12-30T09-07-10Z-e471cc"
+        "run_id": "2027-01-01T09-08-39Z-ae5a1b"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-30T09-07-10Z-e471cc"
+    "last_run_id": "2027-01-01T09-08-39Z-ae5a1b"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -284,7 +292,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 25 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 26 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }

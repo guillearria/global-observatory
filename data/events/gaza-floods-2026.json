@@ -10,6 +10,14 @@
       "verification_status": "verified"
     },
     {
+      "id": "claim-10",
+      "retrieved_date": "2027-01-01",
+      "source_name": "OCHA oPt",
+      "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "text": "OCHA oPt's Humanitarian Situation Report (31 December 2026, covering 15-28 December): rainfall on 16-17 December caused widespread flooding at displacement sites, with the Site Management Cluster reporting damage at 63 sites in Khan Younis and Deir al-Balah, about 1,370 shelters destroyed and 5,750 damaged, roughly 7,900 households affected, and about 140 households sleeping outside; more than 31,700 learners were unable to attend school during the 16-17 December storms. UNICEF reports that five babies have died from hypothermia since the rainy season began, with seven other children dying from severe weather and unsafe living conditions. Nearly 295,000 households still need winter shelter assistance, with only 14% of the $283 million requirement covered.",
+      "verification_status": "verified"
+    },
+    {
       "id": "claim-2",
       "retrieved_date": "2026-11-20",
       "source_name": "OCHA oPt",
@@ -74,12 +82,12 @@
       "verification_status": "verified"
     }
   ],
-  "description": "Heavy rain and flash flooding have struck the Gaza Strip repeatedly since 6 November 2026, flooding displacement camps, collapsing shelters and disrupting services already strained by the ongoing war. An early-November episode killed seven people (a sandy-hill collapse near Deir al-Balah, a drowned infant, and an infant who died of hypothermia); UN OCHA's Site Management Cluster had tracked roughly 46,000 households (226,000 people) affected by that episode, with more than 40,000 shelters damaged. A further severe-weather episode in December brought the Health Ministry's rolling toll to 14 deaths, after an 11-day-old baby died of extreme cold exposure on 10 December -- the second child cold death of the winter. A Joint Distribution Mechanism assessment found more than 45,400 households affected by severe weather during 2-15 December, with emergency assistance reaching about 10,800 of them. IOM assesses 811 displacement sites hosting nearly 899,000 people as at risk of further flooding, and humanitarian funding for the winter shelter response remains well short of the $283 million identified need.",
+  "description": "Heavy rain and flash flooding have struck the Gaza Strip repeatedly since 6 November 2026, flooding displacement camps, collapsing shelters and disrupting services already strained by the ongoing war. An early-November episode killed seven people, and the Health Ministry's rolling weather-death toll reached 14 by 17 December after a second child died of cold exposure. UNICEF now separately reports five babies have died of hypothermia since the rainy season began, plus seven other children from severe weather and unsafe living conditions; a further storm on 16-17 December damaged 63 displacement sites, destroying about 1,370 shelters and damaging 5,750 more across roughly 7,900 households. IOM assesses 811 displacement sites hosting nearly 899,000 people as at risk of further flooding, and humanitarian funding for the winter shelter response remains well short of the $283 million identified need (just 14% covered as of late December).",
   "event": {
     "impact": {
       "deaths": 14,
       "displaced": null,
-      "summary": "Gaza's Health Ministry tallied 13 deaths from severe winter weather through 8 December; an 11-day-old baby then died of extreme cold exposure at Nasser Medical Complex on 10 December, bringing to two the number of children reported to have died of cold this winter and the broader rolling toll to 14. A Joint Distribution Mechanism assessment found more than 45,400 households affected by severe weather during 2-15 December, with emergency assistance reaching about 10,800 of them; nearly 29,500 students had been unable to attend classes as of 15 December (partial reporting). Winter shelter funding ($283m identified need) remains well short, per prior OCHA reporting."
+      "summary": "Gaza's Health Ministry had tallied a rolling toll of 14 deaths from severe winter weather through 17 December (13 deaths through 8 December plus an 11-day-old baby who died of cold on 10 December). OCHA's 31 December report adds that UNICEF now counts five babies who have died of hypothermia since the rainy season began, plus seven other children who died from severe weather and unsafe living conditions -- a cumulative pediatric toll UNICEF tracks separately from the Health Ministry's all-ages weather-death count. A further flooding episode on 16-17 December damaged 63 displacement sites in Khan Younis and Deir al-Balah, destroying about 1,370 shelters and damaging 5,750 more, affecting roughly 7,900 households. Nearly 295,000 households still need winter shelter assistance, with only 14% of the $283 million requirement covered."
     },
     "live_source_url": "https://www.ochaopt.org/page/updates",
     "location": {
@@ -93,18 +101,18 @@
     "status": "ongoing"
   },
   "id": "gaza-floods-2026",
-  "last_updated": "2026-12-30T09:10:34Z",
+  "last_updated": "2027-01-01T09:10:53Z",
   "name": "Heavy Rain & Flooding — Gaza Strip",
   "provenance": {
     "history": [
       {
-        "at": "2026-12-30T09:10:34Z",
+        "at": "2027-01-01T09:10:53Z",
         "layer": "verify",
-        "run_id": "2026-12-30T09-10-34Z-957057"
+        "run_id": "2027-01-01T09-10-53Z-156a7b"
       }
     ],
     "last_layer": "verify",
-    "last_run_id": "2026-12-30T09-10-34Z-957057"
+    "last_run_id": "2027-01-01T09-10-53Z-156a7b"
   },
   "schema_version": "1.0",
   "sort_keys": {
@@ -113,6 +121,10 @@
     "recency_rank": 739926
   },
   "updates": [
+    {
+      "date": "2026-12-31",
+      "text": "OCHA's 31 December report covers 16-17 December flooding that damaged 63 displacement sites in Khan Younis/Deir al-Balah, destroying ~1,370 shelters and damaging 5,750 more across ~7,900 households. UNICEF separately reports 5 babies have died of hypothermia since the rainy season began, plus 7 other children from severe weather/unsafe conditions -- tracked apart from the Ministry's 14-death toll."
+    },
     {
       "date": "2026-12-18",
       "text": "An 11-day-old baby died of extreme cold exposure at Nasser Medical Complex on 10 December, the second child cold death this winter, bringing the Health Ministry's rolling weather-death toll to 14. JDM assessed over 45,400 weather-affected households (2-15 Dec); ~29,500 students missed classes as of 15 Dec (partial reporting)."
@@ -152,7 +164,7 @@
   ],
   "verification": {
     "confidence": "high",
-    "notes": "gate: 9 verified, 0 disputed, 0 unverified -> verified",
+    "notes": "gate: 10 verified, 0 disputed, 0 unverified -> verified",
     "status": "verified"
   }
 }
