@@ -1,0 +1,80 @@
+{
+  "category": "other",
+  "claims": [
+    {
+      "id": "claim-1",
+      "retrieved_date": "2027-01-02",
+      "source_name": "Office of the Governor of Maryland",
+      "source_url": "https://governor.maryland.gov/media/1165",
+      "text": "Executive Order 01.01.2026.23, signed by Governor Wes Moore in Annapolis on 11 December 2026: citing 'an overwhelming wave of cybersecurity incidents powered by artificial intelligence ('AI') targeting critical infrastructure, public-benefits systems, and financial services' in Maryland and nationally, the Governor proclaims a state of emergency, directs the Maryland Department of Emergency Management to coordinate the state response, designates the Department of Information Technology as lead technical agency, authorizes other state agencies to activate emergency preparedness plans, and calls the Maryland National Guard into state service to support the cybersecurity response. The order does not itself name the BEACON unemployment system or give casualty, data-exposure or duration figures.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-2",
+      "retrieved_date": "2027-01-02",
+      "source_name": "Office of the Governor of Maryland",
+      "source_url": "https://governor.maryland.gov/news",
+      "text": "Fetched 2 January 2027: the Governor's news page carries a persistent site-wide banner stating 'The Maryland Unemployment Insurance Portal is temporarily unavailable,' directing users to the Department of Labor's Unemployment Insurance page for details; no restoration date is given.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-3",
+      "retrieved_date": "2027-01-02",
+      "source_name": "Office of the Governor of Missouri",
+      "source_url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+      "text": "Governor's press release, 15 December 2026, Jefferson City: Governor Mike Kehoe signed Executive Order 26-23 declaring a state of emergency 'in light of recent artificial intelligence (AI)-driven cybersecurity incidents' affecting public and private networks nationwide, directing the Office of Cyber Security to evaluate steps and resources needed to defend Missouri's critical cyber infrastructure and authorizing it to protect state information systems, consolidated networks and the State Data Center; the order took effect immediately and expires 31 March 2027. The release separately states the Division of Employment Security's UInteract unemployment-insurance application detected suspicious activity and an attempted unauthorized access, leading to some functions and links on its home page being disabled, and that Missouri state government systems have not experienced any recent data breaches.",
+      "verification_status": "verified"
+    },
+    {
+      "id": "claim-4",
+      "retrieved_date": "2027-01-02",
+      "source_name": "GovTech",
+      "source_url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency",
+      "text": "GovTech (22 December 2026): Kansas Governor Laura Kelly issued a state-of-disaster declaration and executive order on 21 December 2026 after the Kansas Department of Labor's unemployment insurance system was taken offline on 8 December following an AI-driven cyberattack; the order suspends the normal two-week deadline for filing unemployment claims so claimants can file backdated ones. This account has not been independently confirmed against an official governor.ks.gov or KDOL primary source, which returned repeated errors when fetched directly, and is recorded here as unverified.",
+      "verification_status": "unverified"
+    }
+  ],
+  "description": "A wave of AI-driven cybersecurity incidents has hit state government systems across the United States since early December 2026, disabling unemployment-insurance portals in several states and prompting a series of gubernatorial states of emergency. Maryland Governor Wes Moore declared a state of emergency on 11 December after the cyberattacks, taking the state's BEACON unemployment insurance system offline and activating the Maryland National Guard for cybersecurity support. Missouri Governor Mike Kehoe followed on 15 December with Executive Order 26-23, declaring a state of emergency after the Division of Employment Security's UInteract unemployment system detected suspicious activity and disabled some of its functions; that order runs through 31 March 2027. News reporting describes Kansas as a third state to declare an emergency, on 21 December, after its Department of Labor's unemployment system was taken offline, though that declaration has not been independently confirmed here against an official Kansas government source.",
+  "event": {
+    "impact": {
+      "deaths": null,
+      "displaced": null,
+      "summary": "Maryland's 11 December 2026 executive order declares a state of emergency over 'an overwhelming wave of cybersecurity incidents powered by artificial intelligence' targeting critical infrastructure, public-benefits systems and financial services; it directs the Maryland Department of Emergency Management to coordinate the state response, designates the Department of Information Technology as lead technical agency, and calls the Maryland National Guard into state service for cybersecurity support. The state's BEACON unemployment insurance portal has been offline since the incident, per the Governor's office. Missouri's Executive Order 26-23 (15 December, effective through 31 March 2027) similarly declares a state of emergency after the Division of Employment Security's UInteract system detected suspicious activity and disabled some functions; it directs the state's Office of Cyber Security to evaluate resources needed to defend critical cyber infrastructure. No official death, injury or data-breach confirmation has been published by either state; Missouri's release states its government systems have not experienced any recent data breaches."
+    },
+    "live_source_url": "https://governor.maryland.gov/news/press-releases",
+    "location": {
+      "country": "United States",
+      "lat": 39.0,
+      "lon": -90.0,
+      "region": "Maryland, Missouri, Kansas and other states (nationwide)"
+    },
+    "occurrence_date": "2026-12-04",
+    "scale": "State emergency declarations: Maryland (11 Dec), Missouri (15 Dec); unemployment portals offline",
+    "status": "ongoing"
+  },
+  "id": "usa-state-ai-cyberattacks-2026",
+  "last_updated": "2027-01-02T09:16:56Z",
+  "name": "AI-Driven Cyberattacks on State Government Systems, United States",
+  "provenance": {
+    "history": [
+      {
+        "at": "2027-01-02T09:16:56Z",
+        "layer": "verify",
+        "run_id": "2027-01-02T09-16-56Z-ce7f7f"
+      }
+    ],
+    "last_layer": "verify",
+    "last_run_id": "2027-01-02T09-16-56Z-ce7f7f"
+  },
+  "schema_version": "1.0",
+  "sort_keys": {
+    "composite": 7399541.0,
+    "impact_rank": 1,
+    "recency_rank": 739954
+  },
+  "verification": {
+    "confidence": "medium",
+    "notes": "gate: 3 verified, 0 disputed, 1 unverified -> partial",
+    "status": "partial"
+  }
+}
