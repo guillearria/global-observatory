@@ -2,6 +2,16 @@
 
 _Generated from git history over `data/threats/`, `data/quarantine/`, `data/events/`, `data/quarantine-events/`, `data/historical/`, `data/quarantine-historical/`, and `data/source-allowlist.json` by `pipeline.changelog`. Do not edit by hand._
 
+## 2027-01-02 — World Pulse daily refresh (2027-01-02): new US state AI-cyberattack emergency event (MD/MO/KS), Gedaref drone strike and CA federal disaster-aid request, Peru Huancavelica toll to 24; 9 other ongoing events re-verified (`9db5e19`)
+
+- **Added:** usa-state-ai-cyberattacks-2026
+- **Updated:** argentina-litoral-floods-2026, bolivia-la-paz-floods-miners-2026, brazil-floods-mato-grosso-do-sul-2026, brazil-floods-sao-paulo-2026, california-atmospheric-river-storm-2026, el-obeid-siege-sudan-2026, gaza-meningitis-outbreak-2026, paraguay-storm-asuncion-2026, peru-el-nino-floods-2026, serbia-explosion-baric-2026, somalia-cholera-el-nino-2026, sudan-cholera-outbreak-2026, sudan-drone-strikes-kordofan-abyei-2026
+- **Newly allowlisted domains:** governor.maryland.gov, governor.mo.gov
+
+## 2027-01-01 — World Pulse daily refresh (2027-01-01): West Bank toll to 99, Yemen/DRC/Haiti displacement updates, Peru Junín earthquake figures revised; 19 other ongoing events re-verified (`6b6d137`)
+
+- **Updated:** bolivia-drought-el-nino-2026, china-earthquake-gansu-huining-2026, china-earthquake-nagqu-2026, colombia-earthquake-choco-2026, drc-north-kivu-ituri-displacement-2026, ebola-bundibugyo-drc-2026, ecuador-floods-el-nino-2026, ecuador-san-vicente-mudslides-2026, gaza-floods-2026, haiti-gang-violence-displacement-2026, india-nipah-telangana-2026, indonesia-volcano-krakatau-2026, iran-israel-us-war-2026, japan-volcano-tokachidake-2026, mindanao-earthquake-philippines-2026, panama-earthquake-azuero-2026, peru-dengue-outbreak-2026, peru-earthquake-junin-carhuamayo-2026, philippines-kanlaon-volcano-eruption-2026, somalia-baidoa-clashes-displacement-2026, south-sudan-jonglei-famine-2026, sudan-displacement-crisis, usa-new-york-measles-outbreak-2026, west-bank-settler-violence-surge-2026, yemen-conflict-escalation-2026
+
 ## 2026-12-31 — World Pulse daily refresh (2026-12-31): 2 new Argentina/Sao Paulo flood events; Paraguay toll to 28, Serbia Baric toll to 21, Sudan drone-strike displacement updates; 6 other ongoing events re-verified (`1dc5573`)
 
 - **Added:** argentina-litoral-floods-2026, brazil-floods-sao-paulo-2026
